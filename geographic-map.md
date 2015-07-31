@@ -16,8 +16,8 @@ You can reach the [Geographic-Map](Geographic-Map) via
 * If you swipe left/right/up/down you can change the current map area
 * The "Zoombar" below the map can be used to change the current zoom level.
 * The "Ok" button takes the current visible map area/zoomlevel to update 
-** which photos are visible in the [Gallery-View](Gallery-View)
-** lat/lon values are used in the [Filter-View](Filter-View)
+  * which photos are visible in the [Gallery-View](Gallery-View)
+  * lat/lon values are used in the [Filter-View](Filter-View)
 * The "Cancel" button or the back button closes the map without affecting [Gallery-View](Gallery-View) or [Filter-View](Filter-View)
 
 
