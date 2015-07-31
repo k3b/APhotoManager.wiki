@@ -1,4 +1,4 @@
-Note: The geograpic data in the map come from [openstreetmap servers](http://www.openstreetmap.org) and are cached on the android device. You need an internet connection to download the data.
+Note: The geograpic data in the map come from [openstreetmap servers](http://www.openstreetmap.org) and is cached on the android device. You need an internet connection to download the data.
 
 You can reach the [Geographic-Map](Geographic-Map) via
 
