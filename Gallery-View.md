@@ -46,6 +46,6 @@ The [Gallery-View](Gallery-View) has these elements:
     * The resultset contains 79 folders with 1166 photos.
 * If you open the [Current geo area picker](Geographic-Map) the map will show markers of photos taken in 2007.
     * The resultset contains 584 photos that contain geo-data.
-* If you [pick the current Folder](Folder-Picker) "Job" the gallery will show only photos from folder "Job" or subfolder of "Job" from 2007.
+* If you [pick the current Folder](Folder-Picker) "Job" the gallery will show only photos from folder "Job" or subfolders of "Job" from 2007.
     * Photos from other years are not visible - they are filtered out.
 
