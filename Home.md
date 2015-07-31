@@ -9,16 +9,16 @@ Features
 * Can handle big image collections (15000+ images in 1000+ folders)
 * Uses Android's image content-provider. No initial image scan neccessary.
 * Find images via
-    * folder (with hirachical picker)
+    * folder (with hirachical [Folder-Picker](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker))
     * wildcards that match folder/filename
     * date
-    * area in geographic map (if image has gps-exif info)
-* Show results in a scrollable gallery view
-* Detail view features
+    * area in [geografic map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) (if image has gps-exif info)
+* Show results in a scrollable [gallery view](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View)
+* [Detail view](https://github.com/k3b/AndroFotoFinder/wiki/Image-View) features
     * image zoom
     * swiping for next/previous image
     * show extended image info (Exif, IPTC, XMP, ICC)
-* The geografic map shows markers at places where fotos were taken.
+* The [geografic map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) shows markers at places where photos were taken.
 
 ### Screenshots
 
