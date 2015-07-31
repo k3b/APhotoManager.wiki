@@ -5,7 +5,7 @@ You can reach the [Folder-Picker](Folder-Picker) via
 
 In the top area is the **"path bar"** a list of button where each button represent a folder in the current path.
 
-Below you find a **list** of folders and subb-folders.
+Below you find a **list** of folders and sub-folders.
 
 In the button area you have buttons **OK**, **Cancel** and a **preview image**
 
@@ -24,4 +24,4 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
   * which photos are visible in the [Gallery-View](Gallery-View)
   * path values are used in the [Filter-View](Filter-View)
 * The "Cancel" button or the back button closes the picker without affecting [Gallery-View](Gallery-View) or [Filter-View](Filter-View)
-* you can swipe the **path bar** to left/right to buttons that are currently not visible.
+* You can swipe the **path bar** to left/right to scroll the path-buttons that are currently not visible.
