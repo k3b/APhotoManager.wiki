@@ -20,8 +20,8 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
   * the **current folder path** is updated
   * the folder picker navigates to that path 
   * and a photo belonging to the folder is displayed in the lower right corner.
-* The "Ok" button takes the current folder-path to update 
-  * which photos are visible in the [Gallery-View](Gallery-View)
-  * path values are used in the [Filter-View](Filter-View)
+* The "Ok" button takes the current folder-path and updates the caller:
+  * [Gallery-View](Gallery-View): to update which photos are visible.
+  * [Filter-View](Filter-View): set the path value.
 * The "Cancel" button or the back button closes the picker without affecting [Gallery-View](Gallery-View) or [Filter-View](Filter-View)
-* You can swipe the **path bar** to left/right to scroll the path-buttons that are currently not visible.
+* You can swipe the **path bar** to left/right to scroll to path-buttons on the right or left.
