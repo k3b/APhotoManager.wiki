@@ -56,10 +56,10 @@ The [Gallery-View](Gallery-View) has these elements:
 
 ## Multiselection Mode (Since Version 0.4)
 
-* If you long-tap on a photo the app enters **multiselection mode:** with different menu itmes and symbols in the actionbar:
+* If you long-tap on a photo the app enters **multiselection mode:** with different menu items and symbols in the actionbar:
 	* ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_cancel.png) ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_unchecked.png) ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_checked.png) ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_share.png) ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_delete.png)
 * Taping on any photo toggles selection of that photo. A Selected photo contains a [X] symbol.
-* Long-tap on a photo it will be opend in the [Image-View](Image-View).
+* Long-tap on a photo it will open it in the [Image-View](Image-View).
 * Additional symbols in the Actionbar (or overflow menu):
     * taping on the cancel symbol ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_cancel.png) exits the multiselection mode.
     * taping on the **selected only** symbol ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_unchecked.png) will show only the seleceted photos. The symbol changes to ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_checked.png) 
