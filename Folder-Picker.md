@@ -1,8 +1,8 @@
-# ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_map.png) [Folder-Picker](Folder-Picker)
+# ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_folder.png) [Folder-Picker](Folder-Picker)
 
 You can reach the [Folder-Picker](Folder-Picker) via
 
-* the "folder symbol" ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_map.png) or menu "Select Folder" in the [Gallery-View](Gallery-View)
+* the "folder symbol" ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_folder.png) or menu "Select Folder" in the [Gallery-View](Gallery-View)
 * the menu "Copy" or "Move" in the [Gallery-View](Gallery-View) in multiselection mode
 * the "folder picker" in the [Filter-View](Filter-View)
 
