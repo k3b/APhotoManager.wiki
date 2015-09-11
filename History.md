@@ -1,50 +1,41 @@
-# AndroFotoFinder ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/app/src/main/res/drawable-hdpi/foto_gallery.png)
+## next version not released yet
 
-Manage photos in local media store: find, sort, view, copy, delete, set gps exif data, send, ... .
+## v0.4.2.* (not released yet)
 
-Fast find local photos by (sub-)folder, date and/or geographic map.
+* [Geografic-Map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) :
+	* menu to open [Filter-View](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View)
+		* purpose: Filter the photos that are visible in the map.
+		* if [Geografic-Map](geographic-map) is opened without [intent-extra-de.k3b.extra.FILTER parameter](intentapi#filter) the map is opend with the last used filter.
+	* [Intent API](https://github.com/k3b/AndroFotoFinder/wiki/intentapi): support for [de.k3b.extra.FILTER string](intentapi#filter)
+* [Intent API](https://github.com/k3b/AndroFotoFinder/wiki/intentapi): intent VIEW mime="image/*" + data=file:xxx or android.intent.extra.STREAM=file:xxx
+	* [Image-View](https://github.com/k3b/AndroFotoFinder/wiki/Image-View) if xxx is an existing image file. 
+	* else [Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) where xxx is used as a path filter
+	
+## [v0.4.1.150910](https://github.com/k3b/AndroFotoFinder/releases/tag/v0.4.1.150910)
 
-Features
+* [Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) :
+	* [Selection](Gallery-View#Multiselection): add/remove [all visible](Gallery-View#CurrentSet)
+	* [#4 change geo: modify photo-s gps-location using a map view](https://github.com/k3b/AndroFotoFinder/issues/4)
+* [Image-View](https://github.com/k3b/AndroFotoFinder/wiki/Image-View) : 
+	* [#2 Share/Edit](https://github.com/k3b/AndroFotoFinder/issues/2)/Rename/Delete/Copy/Move
+	* Open [Image-View](https://github.com/k3b/AndroFotoFinder/wiki/Image-View) when [#3 clicking a photo file in a filemanager](https://github.com/k3b/AndroFotoFinder/issues/3) or in android-s "gallery-send menu"
+	* [#4 change geo: modify photo-s gps-location using a map view](https://github.com/k3b/AndroFotoFinder/issues/4)
+* [Geografic-Map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) : 
+	* [#5 Show selected items as blue markers in map](https://github.com/k3b/AndroFotoFinder/issues/5)
+	* [#6 Implemented a geo-picker](https://github.com/k3b/AndroFotoFinder/issues/6) that can be used by other apps via the [Intent API](https://github.com/k3b/AndroFotoFinder/wiki/intentapi)
+	* current selected photo is visible as red marker
+	* long tap on marker opens context menu 
+		* to open a new gallery instance filtering the area of the current marker.
+		* to zoom to fit the area of the current marker.
+* [Filter-View](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) :
+	* New filter option : only photos with no geo infos.
+* App can be installed on SD-Card
 
-* Can handle big image collections (15000+ images in 1000+ folders)
-* Uses Android's image content-provider. No initial image scan neccessary.
-* The [Filter-View](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) can find images via
-    * folder (with hirachical [Folder-Picker](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker))
-    * wildcards that match folder/filename
-    * date
-    * area in [geografic map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) (if image has gps-exif info)
-* Show results in a scrollable [gallery view](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) with 
-	* support for multible photo selection
-	* file operations copy, move, delete, share, change geo info (since 0.4.1)
-* [Image view](https://github.com/k3b/AndroFotoFinder/wiki/Image-View) features
-    * image zoom
-    * swiping for next/previous image
-    * show extended image info (Exif, IPTC, XMP, ICC)
-	* file operations copy, move, delete, rename, share, change geo info (since 0.4.1)
-	* can be opened from any filemanager or android-s gallery (since 0.4.1)
-* The [geografic map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) 
-    * shows markers at places where photos were taken.
-	* can be opened as a map-viewer from any app that support "geo:"-uri-s (since 0.4.1)
-	* can be opened as a "geo:" picker to select a location from a map or photo (since 0.4.1)
-* File operations 
-	* will also update Android's image content-provider-database
-	* update xmp-sidecar-files
-	* preserve file date if local android supports it.
+## [v0.4.0.150816](https://github.com/k3b/AndroFotoFinder/releases/tag/v0.4.0.150816)
 
-You can install AndroFotoFinder via
+* [Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) : Implemented [#1 Multi selection and share/send image](https://github.com/k3b/AndroFotoFinder/issues/1)
+* [Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) in multi selection mode : Implemented Delete/Copy/Move/CreateFolder/Write-Log
 
-* [f-droid.org installer](https://f-droid.org/) or via
-* internet download from [f-droid.org repository](https://f-droid.org/repository/browse/?fdid=de.k3b.android.androFotoFinder)
+## [v0.3.4.150728](https://github.com/k3b/AndroFotoFinder/releases/tag/v0.3.4.150728)
 
-### Screenshots
-
-![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/Gallery.png)
-
-![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/Gallery-MultiSelection.png)
-
-![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/SelectArea.png)
-
-![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/FolderPicker.png)
-
-![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/Filter.png) 
- 
+* Initial public release on FDroid
