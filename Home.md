@@ -1,6 +1,4 @@
-# A Photo Manager ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/app/src/main/res/drawable-hdpi/foto_gallery.png)
-# A Photo Map ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/app/src/main/res/drawable/ic_foto_map.png)
-# AndroFotoFinder
+# A Photo Manager ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/app/src/main/res/drawable-hdpi/foto_gallery.png), A Photo Map, AndroFotoFinder
 
 Manage photos in local media store: find, sort, view, copy, delete, set gps exif data, send, ... .
 
