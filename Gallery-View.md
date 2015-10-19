@@ -1,7 +1,10 @@
 You can reach the [Gallery-View](Gallery-View) via
 
 * opening from android-s app manager
-* the [Geografic-Map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map)'s contextmenu by long tapping a marker.
+* the [Geografic-Map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map)'s contextmenu by long tapping a marker and selecting menu "Show in new Gallery".
+* the [Folder- or Date-Picker](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker)'s contextmenu by long tapping a folder and selecting menu "Show in new Gallery".
+
+Note: [Gallery-View](Gallery-View) is started with the [last used filter-settings](Gallery-View#CurrentSet) if it was started without [intent-extra-de.k3b.extra.FILTER parameter](intentapi#filter) .
 
 The [Gallery-View](Gallery-View) show photos in a scrollable view:
 
@@ -11,6 +14,7 @@ The [Gallery-View](Gallery-View) show photos in a scrollable view:
 * The Symbol(s) in the actionbar and the menu item(s)
     * ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_unchecked.png) ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_filter.png) ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_folder.png) ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_map.png)
     * define which photos you want to see (see [Current Visible Photos](Gallery-View#CurrentSet) below).
+	* Allows you to load (or manage) a [Bookmark](Filter-View#Bookmarks) file.
 
 ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/Gallery.png)
 
@@ -27,7 +31,10 @@ This visibility is either the result of
 
 The **[Search Fiter](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View)**
 ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_filter.png)
-is used to find a set of photos by search criteria.
+is used to find a set of photos by search criteria and can be saved to and loaded from a [Bookmark](Filter-View#Bookmarks) file.
+
+Note: If opened from a parent activity via the menu "Show in new Gallery" the 
+[Search Fiter](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) of the [Gallery-View](Gallery-View) is is prepopulated with values from the parent´s context.
 
 The **CurrentFolder** ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_folder.png) or **CurrentGeoArea** ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_map.png) 
 is used to navigate in the SearchFiter`s resultset.
@@ -48,7 +55,9 @@ The [Gallery-View](Gallery-View) has these elements:
     * If you click on the "Sort xxx" menuitem you get a submenu with the different sort criteria.
     * If you select the same sort criteria again you toggle between ascending and descending.
         * Example: if current sort is "Sort: Name ^" and you select "Name" again the sort will become "Sort: Name v".
-
+* [Load Bookmark from](Filter-View#Bookmarks) opens a file chooser to load a previously saved filter or bookmark file.
+* "Selection: Add all visible" add items to [selection](Gallery-View#Multiselection)
+		
 ###Example Usecase
 
 * The device contains 15000 photos.
@@ -75,6 +84,7 @@ The [Gallery-View](Gallery-View) has these elements:
     * taping on the **Selection: remove all visible** will unselect all [Current Visible Photos](Gallery-View#CurrentSet). (Since Version 0.4.1)
 	* taping on the **delete** symbol ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_delete.png) or the "Delete" menu will delete the selected photo(s).
 	* the **move/copy** menu will move/copy the selected photo(s) to a different folder.
+		* Move is blocked while Media Scanner is active to avoid conflicts/inconsistent data.
 	    * Pressing the "..." button or long pressing a folder in the [foder picker](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker) allows you to create a new folder.
 	* the **change geo** menu allow you to change the photos geo location (latitude/longitude).  (Since Version 0.4.1)
     * you can send/share the selected photos via the share symbol ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/s_share.png).
@@ -83,6 +93,15 @@ The [Gallery-View](Gallery-View) has these elements:
 
 ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/Gallery-MultiSelection.png)
 
-The [Intent API](https://github.com/k3b/AndroFotoFinder/wiki/intentapi) for [Gallery-View](Gallery-View)  support
+## <a name='api'>Intent-API</a> (since 0.4.2)
 
-* [de.k3b.extra.FILTER string](intentapi#filter) (optional)
+* action=VIEW/SEND/SENDTO
+	* mime="image/*"
+	* data=file:{xxx} or extra [android.intent.extra.STREAM]=file:{xxx}
+	  * opens [Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) with pathfilter={xxx} if {xxx} is not an image file
+	  * examle file:*kreta*
+		* opens [Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) showing all files that contain "kreta" in its full path
+	* optional extra [android.intent.extra.TITLE string](intentapi#EXTRA_TITLE) to define the title 
+	* optional extra [de.k3b.extra.FILTER](intentapi#filter) to define which data is visible
+	* optional extra [de.k3b.extra.SQL string string](intentapi#EXTRA_SQL) to define which data is visible
+	* optional extra [de.k3b.extra.SELECTED_ITEMS string](intentapi#SelectedItems) to define the [selected items](Gallery-View#Multiselection)
