@@ -189,7 +189,7 @@ Purpose: show only panorama pictures
 
 <pre>
 Where 
-  ((1.0*width/height<0.3) or (1.0*width/height>3))
+  ((1.0*width/height &lt; 0.3) or (1.0*width/height &gt; 3))
 </pre>
  
 This cannot be done in the [Filter-View](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View)
