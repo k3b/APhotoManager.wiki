@@ -1,6 +1,6 @@
 The [Settings View](settings) is used to configure the behaviour of "a Photo Manager". 
 
-You can reach the [Settings View](settings) via the menu of 
+You can reach the [Settings View](settings) via the **settings** menu of 
 
 * [Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View)
 * [Geografic-Map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map)
