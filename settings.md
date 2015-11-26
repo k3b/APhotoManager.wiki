@@ -1,4 +1,4 @@
-The [Settings View](settings) is used to configure the behaviour of "a Photo Manager". 
+The [Settings View](settings) (since v0.4.3) is used to configure the behaviour of "a Photo Manager".
 
 You can reach the [Settings View](settings) via the **settings** menu of 
 
@@ -13,7 +13,12 @@ You can reach the [Settings View](settings) via the **settings** menu of
 * **Clear Multi-Selelection**: If checked [multi selection mode](Gallery-View#Multiselection) in [Gallery-View](Gallery-View) is canceled after a command from Actionbar or Menu
 * **Max. Sel-Markers in Map**: The maximum number of **Blue selection markers** in the [Geografic-Map](geographic-map).
 	* Note: This value is limited for performance/memory reason.
+* History Settings for the **Set geo** command available in [Gallery-View](Gallery-View) and [Image-View](Image-View)
+    * The History shows last picked geo-s as additional **blue selection markers** in the picker
+    * **Set Geo History Max**: The maximum number of items of the geo-pick history
+    * **Set Geo History File**: The file where the geo-pick history ist stored.
 * **Slide Show Intervall in millisecs**: defines the [Image-View's](Image-View) timing of menu command **slideshow**
+* **Auto Hide Actionbar after millisecs**: After this time the actionbar of the [Image-View](Image-View) is automaticaly hidden. "0" means do not hide.
 * **Report Folder** defines the filesystem's directory where [Bookmark files](Bookmarks) are stored and loaded from.
 
 ##Diagnostics
@@ -29,4 +34,5 @@ There are these diagnostics settings:
 * **LogCat SQL**: Logs Database activity.
 * **LogCat Grid/Listview**: Logs Grid View Items of Gallery and other lists.
 * **LogCat Memory Consumption**: Logs Memory Consumption.
-* **LogCat Misc.**: Other Logs
+* **LogCat libs**: Logs of 3rd paty libs.
+* **LogCat Misc.**: Other Logs.
