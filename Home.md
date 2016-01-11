@@ -4,7 +4,7 @@
 * Shows photos in a [geografic map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) from [openstreetmap](http://www.openstreetmap.org)
 * Buildin file manager for photos: find, sort, view, copy, delete, set gps exif data, send, ... .
 * Fast find local photos by (sub-)folder, date and/or geographic map.
-* [Translations](https://crowdin.com/project/androFotoFinder): English, German
+* [Translations](https://crowdin.com/project/androFotoFinder): English, German, (since 0.4.4 :) Japanese, French
 
 [... features more detailed](https://github.com/k3b/AndroFotoFinder/wiki/features)
 
