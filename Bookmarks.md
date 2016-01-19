@@ -1,9 +1,9 @@
 [Bookmarks](Bookmarks)  
 
-* are used to store parameters for a [Filter-View](Filter-View)
-* are used to define the complete content of a [Gallery-View](Gallery-View)
-* are stored as [.query files](intentapi#sql) in folder /storage/sdcard0/databases/sql/ 
-	* Note: You can change this folder through **Report Folder** in the [Settings View](settings).
-* are created in [Filter-View](Filter-View) via menu "Save bookmark as ..."
-* are loaded into [Filter-View](Filter-View) via menu "Load bookmark from ..."
-* are loaded into [Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) via menu "Load bookmark from ..."
+* sunt utilizate pentru a stoca parametri de vizualizare [Filtru-Vizualizare](Filtru-Vizualizare)
+* sunt utilizate pentru a defini continutul complet al Galeriei [Vizualizare-Galerie](Vizualizare-Galerie)
+* sunt stocate ca [.cerere fisiere](atentapi#sql) in fisierul /stocare/sdcard0/bazededate/sql/ 
+	* Observatie: Poti schimba acest fisier prin **Raporteaza Fisierul** aflat in [Setarea Vizualizarii](setari).
+* sunt construite in [Filtru-Vizualizare](Filtru-Vizualizare) din meniul "Salveaza semn de carte ca ..."
+* sunt incarcate in [Filtru-Vizualizare](Filtru-Vizualizare) din meniul "Incarca semn de carte de la ..."
+* sunt incarcate in [Vizualizare-Galerie](https://github.com/k3b/AndroFotoFinder/wiki/Vizualizare-Galerie) din meniul "Incarca semn de carte de la ..."
