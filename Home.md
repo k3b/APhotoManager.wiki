@@ -1,4 +1,4 @@
-# Organizator de fotografii Android  ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/app/src/main/res/drawable-hdpi/foto_gallery.png), Harta aplicatiei Android pentru organizarea fotografiilor , Aplicatie Android pentru fotografii 
+# Organizator de fotografii cu Aplicatia Android  ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/app/src/main/res/drawable-hdpi/foto_gallery.png), Harta aplicatiei Android pentru organizarea fotografiilor , Aplicatie Android pentru fotografii 
 
 * Numai aplicatiile android consolidate [Galerie de aplicatii](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) pentru imagini localizate pe harta au suport cu [f-droid](https://f-droid.org/)
 * Afiseaza fotografiile intro  [harta geografica ](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) de la [openstreetmap](http://www.openstreetmap.org)
