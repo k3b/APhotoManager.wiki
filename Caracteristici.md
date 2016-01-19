@@ -4,16 +4,16 @@
 
 **Ajutor dorit in continuare [Traducere](https://crowdin.com/project/androFotoFinder)**
 
-* Numai varianta imbunatatita android [Aplicatie Galerie ](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) cu sustinere  pentru imagini localizate pe harta  [f-droid](https://f-droid.org/)
-* Shows photos in a [geographic map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) from [openstreetmap](http://www.openstreetmap.org)
-* Buildin file manager for photos: find, sort, view, copy, delete, Show in map, set gps exif data, send, ... .
-* Fast find local photos by (sub-)folder, date and/or geographic map.
-* [Translations](https://crowdin.com/project/androFotoFinder): English, (since 0.4.3 :) German, (since 0.4.4 :) Japanese, French
+* Numai varianta imbunatatita android [Aplicatie Galerie ](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) are sustinere  pentru imagini localizate pe harta cu [f-droid](https://f-droid.org/)
+* Arata fotografiile din [Harta Geografica](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) in meniul [openstreetmap](http://www.openstreetmap.org)
+* Construieste directorul fisierului pentru fotografii: gaseste, sorteaza, vizualizeaza, copiaza, sterge, arata pe harta, seteaza datele pentru gps , trimite, ... .
+* Gaseste rapid fotografiile localizate in (sub-)fisierul de date, si/sau pe harta geografica .
+* [Tradu in](https://crowdin.com/project/androFotoFinder): Engleza, (varianta 0.4.3 :) Germana, (varianta 0.4.4 :) Japoneza, Franceza
 
-* Can handle big image collections (15000+ images in 1000+ folders)
-* Uses Android's image content-provider. No initial image scan neccessary.
-* The [Filter-View](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) can find images via
-    * folder (with hierarchical [Folder-Picker](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker)). 
+* Poti manui mari colectii de imagini (15000+ images in 1000+ folders)
+* Utilizeaza furnizorul de continut imagini Android. Nu trebuie sa scanezi initial imaginea .
+* Cu [Filtru-Vizualizare](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) poti gasi imagini in 
+    * fisier (ierarhic [Fisier-Urmaritor](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker)). 
 		* Non-relevant folders are hidden from folder picker (i.e. they have no images inside) .
     * wildcards that match folder/filename
     * date
