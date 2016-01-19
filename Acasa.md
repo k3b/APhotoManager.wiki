@@ -14,7 +14,7 @@
 Ultima varianta stabila : v0.4.3 (branch FDroid)
 
 * disponibila aici [f-droid.org installer](https://f-droid.org/) sau [apk internet download](https://f-droid.org/repository/browse/?fdid=de.k3b.android.androFotoFinder) sau [sourcecode at github](https://github.com/k3b/AndroFotoFinder/tree/FDroid)
-* Schimbarile Recente le poti vedea in [Istorie](https://github.com/k3b/AndroFotoFinder/wiki/History)
+* Schimbarile Recente le poti vedea in meniul [Istorie](https://github.com/k3b/AndroFotoFinder/wiki/History)
 * Licenta sub GPLv3 [Licenta Publica Generala versiunea 3] sau ulterioara.
 
 ## Tabel de Continut
