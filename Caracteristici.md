@@ -13,31 +13,31 @@
 * Poti manui mari colectii de imagini (15000+ images in 1000+ folders)
 * Utilizeaza furnizorul de continut imagini Android. Nu trebuie sa scanezi initial imaginea .
 * Cu [Filtru-Vizualizare](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) poti gasi imagini in 
-    * fisier (ierarhic) [Fisier-Urmaritor](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker)). 
-		* Non-relevant folders are hidden from folder picker (i.e. they have no images inside) .
-    * wildcards that match folder/filename
+    * fisier (ierarhic [Fisierul-Colector](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker)). 
+		* Fisierele nerelevant sunt ascunse in fisierul colector (i.e. fisierul este gol) .
+    * Metacaracterele care armonizeaza fisierul/numele fisierului
     * date
-    * area in [geographic map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) (if image has GPS Exif info)
-	* Searchcriteria can be saved to and later be retrieved from [Bookmarks](Bookmarks) (since 0.4.2).
-* Show results in a scrollable [gallery view](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) with 
-	* support for multiple photo selection
-	* file operations copy, move, delete, share, show in map, set geo
-* [Image view](https://github.com/k3b/AndroFotoFinder/wiki/Image-View) features
-    * image zoom
-    * swiping for next/previous image
-    * show extended image info (Exif, IPTC, XMP, ICC)
-	* file operations copy, move, delete, rename, share, show in map, set geo
-	* can be opened from any filemanager or android-s gallery 
-* The [geographic map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) 
-    * shows markers at places where photos were taken.
-	* can be opened as a map-viewer from any app that support "geo:"-uri-s 
-	* can be opened as a "geo:" picker to select a location from a map or photo 
-* File operations 
-	* will also update Android's image content-provider-database
-	* update xmp-sidecar-files
-	* preserve file date if local android supports it.
+    * in zona [harta geografica ](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) (daca imaginea are fixate informatii GPS )
+	* Criteriul de cautare poate fi salvat si accesat oricand din [Marcaje](Marcaje) (varianta 0.4.2).
+*  Rezultate aratate in meniul desfasurabil [Vizualizare Galerie](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) cu 
+	* posibilitatea selectarii multiple a fotografiilor
+	* operatii de copiere, mutare, stergere, distribuire, afisare pe harta, setare geo in fisier
+* [Vizualizare imagine](https://github.com/k3b/AndroFotoFinder/wiki/Image-View) caracteristici
+    * marire imagine
+    * trecand la urmatoarea/precedenta imagine
+    * arata informatiile imaginii desfasurate (Exif, IPTC, XMP, ICC)
+	* operatiuni de copiere, mutare, stergere, redenumire, distribuire, afisare pe harta, setare geo in fisier
+	* poate fi deschis din oricare fisier director sau galerie android 
+*  [Harta geografica](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) 
+    * Arata marcherii la locurile unde au fost facute fotografiile.
+	* poate fi deschisa ca o harta de vizualizare din oricare aplicatie care are suport "geo:" 
+	* poate fi deschisa ca un "geo:" colector ca sa selectezi o locatie pe o harta sau fotografie 
+* Operatii in fisier  
+	* v-a face de asemenea apdatare a imaginii bazei de date a furnizorului de continut Android
+	* apdateaza fisierele xmp-sidecar
+	* rezerva fisierul de date are sustinere android pentru acesta.
 
-### Screenshots
+### Capturi de ecran
 
 ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/Gallery.png)
 
