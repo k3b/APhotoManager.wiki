@@ -1,7 +1,7 @@
 # Organizator de fotografii cu Aplicatia Android  ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/app/src/main/res/drawable-hdpi/foto_gallery.png), Harta aplicatiei Android pentru organizarea fotografiilor , Aplicatie Android pentru fotografii 
 
 * Numai aplicatia android imbunatatita  [Galerie-aplicatie](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) pentru imagini localizate pe harta are suport cu [f-droid](https://f-droid.org/)
-* Afiseaza fotografiile intro  [Harta-Geografica](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) de la [openstreetmap](http://www.openstreetmap.org)
+* Afiseaza fotografiile intro  [Harta-Geografica](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) din meniul [openstreetmap](http://www.openstreetmap.org)
 * Construieste fisierul Organizatorul de fotografii: gaseste, sorteaza, studiaza, copiaza, sterge, seteaza datele gps , trimite, ... .
 * Gaseste rapid fotografiile locale in (sub-)fisier de date si/sau pe harta geografica .
 * [Traduceti](https://crowdin.com/project/androFotoFinder): Engleza, Germana, (de la 0.4.4 :) Japoneza, Franceza
