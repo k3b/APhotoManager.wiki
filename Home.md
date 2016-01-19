@@ -1,33 +1,33 @@
-# A Photo Manager ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/app/src/main/res/drawable-hdpi/foto_gallery.png), A Photo Map, AndroFotoFinder
+# Organizator de fotografii Android  ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/app/src/main/res/drawable-hdpi/foto_gallery.png), Harta aplicatiei Android pentru organizarea fotografiilor , Aplicatie Android pentru fotografii 
 
-* The only enhanced android [Gallery app](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) for local images with map support on [f-droid](https://f-droid.org/)
-* Shows photos in a [geografic map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) from [openstreetmap](http://www.openstreetmap.org)
-* Buildin file manager for photos: find, sort, view, copy, delete, set gps exif data, send, ... .
-* Fast find local photos by (sub-)folder, date and/or geographic map.
-* [Translations](https://crowdin.com/project/androFotoFinder): English, German, (since 0.4.4 :) Japanese, French
+* Numai aplicatiile android consolidate [Galerie de aplicatii](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) pentru imagini localizate pe harta au suport cu [f-droid](https://f-droid.org/)
+* Afiseaza fotografiile intro  [harta geografica ](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) de la [openstreetmap](http://www.openstreetmap.org)
+* Construieste fisierul Organizatorul de fotografii: gaseste, sorteaza, studiaza, copiaza, sterge, seteaza datele gps , trimite, ... .
+* Gaseste rapid fotografiile locale in (sub-)fisier de date si/sau pe harta geografica .
+* [Traduceti](https://crowdin.com/project/androFotoFinder): Engleza, Germana, (de la 0.4.4 :) Japoneza, Franceza
 
-[... features more detailed](https://github.com/k3b/AndroFotoFinder/wiki/features)
+[... seteaza mai multe detalii](https://github.com/k3b/AndroFotoFinder/wiki/features)
 
-**Help wanted for further [Translations](https://crowdin.com/project/androFotoFinder)**
+** Ajuta-i mai departe pe cei care doresc [Traduceri](https://crowdin.com/project/androFotoFinder)**
 
-## Current Project Status
-Latest stable release: v0.4.3 (branch FDroid)
+## Starea Curenta a Proiectului 
+Ultima varianta stabila : v0.4.3 (branch FDroid)
 
-* available via [f-droid.org installer](https://f-droid.org/) or [apk internet download](https://f-droid.org/repository/browse/?fdid=de.k3b.android.androFotoFinder) or [sourcecode at github](https://github.com/k3b/AndroFotoFinder/tree/FDroid)
-* Recent changes see [History](https://github.com/k3b/AndroFotoFinder/wiki/History)
-* License under GPLv3 or later.
+* disponibila aici [f-droid.org installer](https://f-droid.org/) sau [apk internet download](https://f-droid.org/repository/browse/?fdid=de.k3b.android.androFotoFinder) sau [sourcecode at github](https://github.com/k3b/AndroFotoFinder/tree/FDroid)
+* Schimbarile Recente le poti vedea [Istorie](https://github.com/k3b/AndroFotoFinder/wiki/History)
+* Licenta sub GPLv3 [Licenta Publica Generala versiunea 3] sau ulterioara.
 
-## Table of Contents
+## Tabel de Continut
 
-* [Overview](https://github.com/k3b/AndroFotoFinder/wiki/features)
-* [Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View)
-* [Geografic-Map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map)
-* [Image-View](https://github.com/k3b/AndroFotoFinder/wiki/Image-View)
-* [Filter-View](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View)
-* [Bookmarks](https://github.com/k3b/AndroFotoFinder/wiki/Bookmarks)
-* [Folder-Picker](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker)
-* [Settings](https://github.com/k3b/AndroFotoFinder/wiki/settings)
-* [Intent API](https://github.com/k3b/AndroFotoFinder/wiki/intentapi)
+* [Previzualizare](https://github.com/k3b/AndroFotoFinder/wiki/features)
+* [Vezi-Galerie](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View)
+* [Harta-Geografica](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map)
+* [Vezi-Imagine](https://github.com/k3b/AndroFotoFinder/wiki/Image-View)
+* [Filtreaza-Ce vezi](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View)
+* [Pune semn de carte](https://github.com/k3b/AndroFotoFinder/wiki/Bookmarks)
+* [Fisier-Cu fotografii](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker)
+* [Seteaza](https://github.com/k3b/AndroFotoFinder/wiki/settings)
+* [Atent la API[Interfata Aplicatiei de Programare]](https://github.com/k3b/AndroFotoFinder/wiki/intentapi)
 
 
 ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/SelectArea.png)
@@ -37,9 +37,9 @@ Latest stable release: v0.4.3 (branch FDroid)
 ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/FolderPicker.png)
 
 
-## Contributing and Bugreports
+## Contributie si Raportare defecte
 
-Feedback, translation and contributions are welcomed. 
+Raspunsuri cu observatii , contributia si traducerea sunt binevenite. 
 
-* [Issue tracker](https://github.com/k3b/AndroFotoFinder/issues)
-* You can help to translate this app via https://crowdin.com/project/androFotoFinder
+* [Urmarire rezultate](https://github.com/k3b/AndroFotoFinder/issues)
+* Poti ajuta la traducerea acestei aplicatii aici: https://crowdin.com/project/androFotoFinder
