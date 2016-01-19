@@ -13,7 +13,7 @@
 * Poti manui mari colectii de imagini (15000+ images in 1000+ folders)
 * Utilizeaza furnizorul de continut imagini Android. Nu trebuie sa scanezi initial imaginea .
 * Cu [Filtru-Vizualizare](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) poti gasi imagini in 
-    * fisier (ierarhic [Fisier-Urmaritor](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker)). 
+    * fisier (ierarhic) [Fisier-Urmaritor](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker)). 
 		* Non-relevant folders are hidden from folder picker (i.e. they have no images inside) .
     * wildcards that match folder/filename
     * date
