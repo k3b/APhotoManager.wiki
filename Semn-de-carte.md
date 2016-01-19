@@ -1,4 +1,4 @@
-[Bookmarks](Bookmarks)  
+ 
 
 * sunt utilizate pentru a stoca parametri de vizualizare [Filtru-Vizualizare](Filtru-Vizualizare)
 * sunt utilizate pentru a defini continutul complet al Galeriei [Vizualizare-Galerie](Vizualizare-Galerie)
