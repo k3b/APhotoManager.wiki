@@ -10,7 +10,7 @@
 * Gaseste rapid fotografiile localizate in (sub-)fisierul de date, si/sau pe harta geografica .
 * [Tradu in](https://crowdin.com/project/androFotoFinder): Engleza, (varianta 0.4.3 :) Germana, (varianta 0.4.4 :) Japoneza, Franceza
 
-* Poti manui mari colectii de imagini (15000+ images in 1000+ folders)
+* Poti manui mari colectii de imagini (15000+ imagini in 1000+ fisiere)
 * Utilizeaza furnizorul de continut imagini Android. Nu trebuie sa scanezi initial imaginea .
 * Cu [Filtru-Vizualizare](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) poti gasi imagini in 
     * fisier (ierarhic [Fisierul-Colector](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker)). 
