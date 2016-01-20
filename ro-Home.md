@@ -6,7 +6,7 @@
 * Gaseste rapid fotografiile localizate in (sub-)fisier de date si/sau pe harta geografica .
 * [Engleză: Traduceti](https://crowdin.com/project/androFotoFinder): [Engleza](https://github.com/k3b/AndroFotoFinder/wiki/home), [Germana](https://github.com/k3b/AndroFotoFinder/wiki/de-home), [Japoneza](https://github.com/k3b/AndroFotoFinder/wiki/ja-home), [Franceza](https://github.com/k3b/AndroFotoFinder/wiki/fr-home), [Român]()
 
-[Român: ... seteaza mai multe detalii](https://github.com/k3b/AndroFotoFinder/wiki/ro-Features) [Engleză](https://github.com/k3b/AndroFotoFinder/wiki/Features)
+[Român: ... seteaza mai multe detalii](https://github.com/k3b/AndroFotoFinder/wiki/ro-Features) [(Engleză)](https://github.com/k3b/AndroFotoFinder/wiki/Features)
 
 ** Ajuta-i mai departe pe cei care doresc [Engleză: Traduceri](https://crowdin.com/project/androFotoFinder)**
 
@@ -19,12 +19,12 @@ Ultima varianta stabila : v0.4.3 (branch FDroid)
 
 ## Tabel de Continut
 
-* [Român: Previzualizare](https://github.com/k3b/AndroFotoFinder/wiki/ro-Features)  [Engleză](https://github.com/k3b/AndroFotoFinder/wiki/ro-Features)
+* [Român: Previzualizare](https://github.com/k3b/AndroFotoFinder/wiki/ro-Features)  [(Engleză)](https://github.com/k3b/AndroFotoFinder/wiki/ro-Features)
 * [Engleză: Vezi-Galerie](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View)
 * [Engleză: Harta-Geografica](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map)
 * [Engleză: Vezi-Imagine](https://github.com/k3b/AndroFotoFinder/wiki/Image-View)
-* [Român: Filtreaza-Ce vezi](https://github.com/k3b/AndroFotoFinder/wiki/ro-Filter-View)  [Engleză](https://github.com/k3b/AndroFotoFinder/wiki/ro-Filter-View)
-* [Român: Pune semn de carte](https://github.com/k3b/AndroFotoFinder/wiki/ro-Bookmarks)  [Engleză](https://github.com/k3b/AndroFotoFinder/wiki/ro-Bookmarks)
+* [Român: Filtreaza-Ce vezi](https://github.com/k3b/AndroFotoFinder/wiki/ro-Filter-View)  [(Engleză)](https://github.com/k3b/AndroFotoFinder/wiki/ro-Filter-View)
+* [Român: Pune semn de carte](https://github.com/k3b/AndroFotoFinder/wiki/ro-Bookmarks)  [(Engleză)](https://github.com/k3b/AndroFotoFinder/wiki/ro-Bookmarks)
 * [Engleză: Fisier-Cu fotografii](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker)
 * [Engleză: Seteaza](https://github.com/k3b/AndroFotoFinder/wiki/settings)
 * [Engleză: Atent la API[Interfata Aplicatiei de Programare]](https://github.com/k3b/AndroFotoFinder/wiki/intentapi)
