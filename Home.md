@@ -15,7 +15,7 @@
 **Help wanted for further [Translations](https://crowdin.com/project/androFotoFinder)**
 
 ## Current Project Status
-Latest stable release: v0.4.3 (branch FDroid)
+Latest stable release: v0.4.4 (branch FDroid)
 
 * available via [f-droid.org installer](https://f-droid.org/) or [apk internet download](https://f-droid.org/repository/browse/?fdid=de.k3b.android.androFotoFinder) or [sourcecode at github](https://github.com/k3b/AndroFotoFinder/tree/FDroid)
 * Recent changes see [History](https://github.com/k3b/AndroFotoFinder/wiki/History)
