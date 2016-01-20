@@ -13,9 +13,10 @@ English:
 
 ro romanian Român
 
-* [Acasa](https://github.com/k3b/AndroFotoFinder/wiki/Acasa)
-* [Caracteristici](https://github.com/k3b/AndroFotoFinder/wiki/Caracteristici)
-* [Filtru de Vizualizare](https://github.com/k3b/AndroFotoFinder/wiki/Filtru de Vizualizare)
+* [Acasa](https://github.com/k3b/AndroFotoFinder/wiki/ro-Home)
+* [Caracteristici](https://github.com/k3b/AndroFotoFinder/wiki/ro-features)
+* [Filtru de Vizualizare](https://github.com/k3b/AndroFotoFinder/wiki/ro-Filter-View)
+* [Marcaje](https://github.com/k3b/AndroFotoFinder/wiki/ro-Bookmarks)
 
 de german Deutsch
 
