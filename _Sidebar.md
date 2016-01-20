@@ -11,8 +11,20 @@ English:
 * [Settings](https://github.com/k3b/AndroFotoFinder/wiki/settings)
 * [Intent API](https://github.com/k3b/AndroFotoFinder/wiki/intentapi)
 
-Român
+ro romanian Român
 
 * [Acasa](https://github.com/k3b/AndroFotoFinder/wiki/Acasa)
 * [Caracteristici](https://github.com/k3b/AndroFotoFinder/wiki/Caracteristici)
 * [Filtru de Vizualizare](https://github.com/k3b/AndroFotoFinder/wiki/Filtru de Vizualizare)
+
+de german Deutsch
+
+* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki/de_home)
+
+fr french Français
+
+* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki/fr_homee)
+
+ja japanese 日本人
+
+* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki/ja_homee)
