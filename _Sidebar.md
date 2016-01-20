@@ -1,5 +1,6 @@
 English:
 
+* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki)
 * [Overview](https://github.com/k3b/AndroFotoFinder/wiki/features)
 * [Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View)
 * [Geographic-Map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map)
