@@ -19,12 +19,12 @@ ro romanian Român
 
 de german Deutsch
 
-* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki/de_home)
+* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki/de-home)
 
 fr french Français
 
-* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki/fr_homee)
+* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki/fr-home)
 
 ja japanese 日本人
 
-* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki/ja_homee)
+* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki/ja-home)
