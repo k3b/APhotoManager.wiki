@@ -1,4 +1,13 @@
 <h1>A Photo Manager</h1>with &#39;A Photo Map&#39; sur &#39;AndroFotoFinder&#39;
+
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/de-home">de german Deutsch</a>,  
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/home">en english</a>, 
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/fr-home">fr french Français</a>, 
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/ja-home">ja japanese 日本人</a>, 
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/fr-home">ro romanian Român</a>
+
+---
+
   <br />Caractéristiques:
   <ul>
     <li>Can handle big image collections (15000+ images in 1000+ folders)</li>

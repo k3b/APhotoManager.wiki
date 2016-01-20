@@ -1,10 +1,15 @@
-# A Photo Manager ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/app/src/main/res/drawable-hdpi/foto_gallery.png), A Photo Map, AndroFotoFinder
+# A Photo Manager ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/app/src/main/res/drawable-hdpi/foto_gallery.png)
+with A Photo Map, AndroFotoFinder
 
-* For Romanian thanslation [see here](https://github.com/k3b/androFotoFinder/wiki/Acasa)
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/de-home">de german Deutsch</a>,  
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/home">en english</a>, 
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/fr-home">fr french Français</a>, 
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/ja-home">ja japanese 日本人</a>, 
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/fr-home">ro romanian Român</a>
 
 ---
 
-* The only enhanced android [Gallery app](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) for local images on [f-droid](https://f-droid.org/)
+The only enhanced android [Gallery app](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) for local images on [f-droid](https://f-droid.org/)
 * Shows photos in a [geographic map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) from [openstreetmap](http://www.openstreetmap.org)
 * Buildin file manager for photos: find, sort, view, copy, delete, set gps exif data, send, ... .
 * Fast find local photos by (sub-)folder, date and/or geographic map.

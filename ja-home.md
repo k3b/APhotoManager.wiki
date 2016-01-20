@@ -1,5 +1,14 @@
-<h1> Photo Manager </h1>
-と 'AndroFotoFinder' に '写真地図' <br/>
+<h1>A Photo Manager </h1>
+と 'A Photo Map'  'AndroFotoFinder' に '写真地図' <br/>
+
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/de-home">de german Deutsch</a>,  
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/home">en english</a>, 
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/fr-home">fr french Français</a>, 
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/ja-home">ja japanese 日本人</a>, 
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/fr-home">ro romanian Român</a>
+
+---
+
 </p>
 機能:
 <ul>
