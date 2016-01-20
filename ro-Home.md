@@ -4,7 +4,7 @@
 * Afiseaza fotografiile intro  [Engleză: Harta-Geografica](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) din meniul [Engleză: openstreetmap](http://www.openstreetmap.org)
 * Construieste fisierul Organizatorul de fotografii: gaseste, sorteaza, studiaza, copiaza, sterge, seteaza datele gps , trimite, ... .
 * Gaseste rapid fotografiile localizate in (sub-)fisier de date si/sau pe harta geografica .
-* [Engleză: Traduceti](https://crowdin.com/project/androFotoFinder): [Engleza](https://github.com/k3b/AndroFotoFinder/wiki/home), [Germana](https://github.com/k3b/AndroFotoFinder/wiki/de-home), [Japoneza](https://github.com/k3b/AndroFotoFinder/wiki/ja-home), [Franceza](https://github.com/k3b/AndroFotoFinder/wiki/fr-home), [Român]()
+* [Engleză: Traduceti](https://crowdin.com/project/androFotoFinder): [Engleza](https://github.com/k3b/AndroFotoFinder/wiki/home), [Germana](https://github.com/k3b/AndroFotoFinder/wiki/de-home), [Japoneza](https://github.com/k3b/AndroFotoFinder/wiki/ja-home), [Franceza](https://github.com/k3b/AndroFotoFinder/wiki/fr-home), [Român](https://github.com/k3b/AndroFotoFinder/wiki/ro-home)
 
 [Român: ... seteaza mai multe detalii](https://github.com/k3b/AndroFotoFinder/wiki/ro-Features) [(Engleză)](https://github.com/k3b/AndroFotoFinder/wiki/Features)
 
