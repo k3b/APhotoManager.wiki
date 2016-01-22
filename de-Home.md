@@ -1,11 +1,15 @@
 <h1>A Photo Manager</h1>
 mit &#39;A Photo Map&#39; und &#39;AndroFotoFinder&#39;
 
-<a href="https://github.com/k3b/AndroFotoFinder/wiki/de-home">de german Deutsch</a>,  
-<a href="https://github.com/k3b/AndroFotoFinder/wiki/home">en english</a>, 
-<a href="https://github.com/k3b/AndroFotoFinder/wiki/fr-home">fr french Français</a>, 
-<a href="https://github.com/k3b/AndroFotoFinder/wiki/ja-home">ja japanese 日本人</a>, 
-<a href="https://github.com/k3b/AndroFotoFinder/wiki/fr-home">ro romanian Român</a>
+App and internet homepage available in these languages:<ul>
+		<li>
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/de-home">de<img alt="Homepage de" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_de.png"></img></a>,&nbsp;
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/home"   >en<img alt="Homepage en" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_en.png"></img></a>,&nbsp;
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/fr-home">fr<img alt="Homepage fr" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_fr.png"></img></a>,&nbsp;
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/ja-home">ja<img alt="Homepage ja" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_ja.png"></img></a>,&nbsp;
+<a href="https://github.com/k3b/AndroFotoFinder/wiki/ro-home">ro<img alt="Homepage ro" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_ro.png"></img></a>
+		<li><a href="https://github.com/k3b/AndroFotoFinder/issues/21">Help us to translate into other languages.</a></li>
+		</ul>
 
 ---
   <br />Merkmale:
