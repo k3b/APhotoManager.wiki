@@ -32,7 +32,7 @@ App et page d'accueil Internet disponibles dans ces langues: <ul>
       <ul>
         <li> glisser pour aller à l'image suivante / précédente </li>
         <li> les opérations de fichiers copier, déplacer, supprimer, renommer, partagez </li>
-      </ ul>
+      </ul>
     </li>
     <li> Le
     <a href="https://github.com/k3b/AndroFotoFinder/wiki/geographic-map"> carte géographique </a> montre marqueurs à des endroits où les photos
