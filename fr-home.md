@@ -41,8 +41,8 @@ App et page d'accueil Internet disponibles dans ces langues: <ul>
       <ul>
         <li> va également mettre à jour la base de données image de fournisseur de contenu d'Android </li>
         <li>Préserve la date des fichiers si la version installée d&#39;Android le permet.</li>
-        <li> va également mettre à jour la base de données image de fournisseur de contenu d'Android </ li>
-        <li> les fichiers XMP sidecar-mise à jour </ li> 		
+        <li> va également mettre à jour la base de données image de fournisseur de contenu d'Android </li>
+        <li> les fichiers XMP sidecar-mise à jour </li> 		
       </ul>
     </li>
   </ul>
