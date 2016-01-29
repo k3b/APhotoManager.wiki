@@ -8,7 +8,7 @@
 * Shows photos in a [geographic map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) from [openstreetmap](http://www.openstreetmap.org)
 * Buildin file manager for photos: find, sort, view, copy, delete, Show in map, set gps exif data, send, ... .
 * Fast find local photos by (sub-)folder, date and/or geographic map.
-* [Translations](https://crowdin.com/project/androFotoFinder): English, (since 0.4.3 :) German, (since 0.4.4 :) Japanese, French
+* [Translations](https://crowdin.com/project/androFotoFinder): &nbsp;<a href="https://github.com/k3b/AndroFotoFinder/wiki/de-home">german<img alt="Homepage de" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_de.png"></img></a>,&nbsp; <a href="https://github.com/k3b/AndroFotoFinder/wiki/home"   >english<img alt="Homepage en" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_en.png"></img></a>,&nbsp; <a href="https://github.com/k3b/AndroFotoFinder/wiki/fr-home">french<img alt="Homepage fr" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_fr.png"></img></a>,&nbsp; <a href="https://github.com/k3b/AndroFotoFinder/wiki/ja-home">japanese<img alt="Homepage ja" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_ja.png"></img></a>,&nbsp; <a href="https://github.com/k3b/AndroFotoFinder/wiki/ro-home">romanian<img alt="Homepage ro" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_ro.png"></img></a>
 
 * Can handle big image collections (15000+ images in 1000+ folders)
 * Uses Android's image content-provider. No initial image scan neccessary.
