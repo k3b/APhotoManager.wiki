@@ -4,7 +4,7 @@
 
 **Help wanted for further [Translations](https://crowdin.com/project/androFotoFinder)**
 
-* The only enhanced android [Gallery app](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) with map support for local images on [f-droid](https://f-droid.org/)
+* Enhanced android [Gallery app](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) with map support for local images on [f-droid](https://f-droid.org/)
 * Shows photos in a [geographic map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) from [openstreetmap](http://www.openstreetmap.org)
 * Buildin file manager for photos: find, sort, view, copy, delete, Show in map, set gps exif data, send, ... .
 * Fast find local photos by (sub-)folder, date and/or geographic map.
