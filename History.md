@@ -22,7 +22,7 @@
 	* The previous geo-picks for "Set Geo" are shown as blue markers if you select the geo from a map.
 * [#17: Image View auto-hide Actionbar](https://github.com/k3b/APhotoManager/issues/17).
 * [#20 Add german translations](https://github.com/k3b/APhotoManager/issues/20)
-	* Registered app for online crowd translation service [Crowdin Project](https://crowdin.com/project/APhotoManager)
+	* Registered app for online crowd translation service [Crowdin Project](https://crowdin.com/project/AndroFotoFinder)
 * [#19 Add Settings dialog](https://github.com/k3b/APhotoManager/issues/19)
     * Added More debug support for 3rd party libs
 

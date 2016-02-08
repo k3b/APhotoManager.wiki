@@ -2,13 +2,13 @@
 
 ## Features
 
-**Help wanted for further [Translations](https://crowdin.com/project/androFotoFinder)**
+**Help wanted for further [Translations](https://crowdin.com/project/AndroFotoFinder)**
 
 * Enhanced android [Gallery app](https://github.com/k3b/APhotoManager/wiki/Gallery-View) with map support for local images on [f-droid](https://f-droid.org/)
 * Shows photos in a [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) from [openstreetmap](http://www.openstreetmap.org)
 * Buildin file manager for photos: find, sort, view, copy, delete, Show in map, set gps exif data, send, ... .
 * Fast find local photos by (sub-)folder, date and/or geographic map.
-* [Translations](https://crowdin.com/project/androFotoFinder): &nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/de-home">german<img alt="Homepage de" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_de.png"></img></a>,&nbsp; <a href="https://github.com/k3b/APhotoManager/wiki/home"   >english<img alt="Homepage en" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_en.png"></img></a>,&nbsp; <a href="https://github.com/k3b/APhotoManager/wiki/fr-home">french<img alt="Homepage fr" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_fr.png"></img></a>,&nbsp; <a href="https://github.com/k3b/APhotoManager/wiki/ja-home">japanese<img alt="Homepage ja" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ja.png"></img></a>,&nbsp; <a href="https://github.com/k3b/APhotoManager/wiki/ro-home">romanian<img alt="Homepage ro" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ro.png"></img></a>
+* [Translations](https://crowdin.com/project/AndroFotoFinder): &nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/de-home">german<img alt="Homepage de" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_de.png"></img></a>,&nbsp; <a href="https://github.com/k3b/APhotoManager/wiki/home"   >english<img alt="Homepage en" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_en.png"></img></a>,&nbsp; <a href="https://github.com/k3b/APhotoManager/wiki/fr-home">french<img alt="Homepage fr" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_fr.png"></img></a>,&nbsp; <a href="https://github.com/k3b/APhotoManager/wiki/ja-home">japanese<img alt="Homepage ja" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ja.png"></img></a>,&nbsp; <a href="https://github.com/k3b/APhotoManager/wiki/ro-home">romanian<img alt="Homepage ro" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ro.png"></img></a>
 
 * Can handle big image collections (15000+ images in 1000+ folders)
 * Uses Android's image content-provider. No initial image scan neccessary.

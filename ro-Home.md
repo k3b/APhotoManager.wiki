@@ -17,7 +17,7 @@ App and internet homepage available in these languages:<ul>
 * Afiseaza fotografiile intro  [Engleză: Harta-Geografica](https://github.com/k3b/APhotoManager/wiki/geographic-map) din meniul [Engleză: openstreetmap](http://www.openstreetmap.org)
 * Construieste fisierul Organizatorul de fotografii: gaseste, sorteaza, studiaza, copiaza, sterge, seteaza datele gps , trimite, ... .
 * Gaseste rapid fotografiile localizate in (sub-)fisier de date si/sau pe harta geografica .
-* [Engleză: Traduceti](https://crowdin.com/project/androFotoFinder): 
+* [Engleză: Traduceti](https://crowdin.com/project/AndroFotoFinder): 
 [de german Deutsch](https://github.com/k3b/APhotoManager/wiki/de-home), 
 [en english](https://github.com/k3b/APhotoManager/wiki/home), 
 [fr french Français](https://github.com/k3b/APhotoManager/wiki/fr-home), 
@@ -26,7 +26,7 @@ App and internet homepage available in these languages:<ul>
 
 [... seteaza mai multe detalii](https://github.com/k3b/APhotoManager/wiki/ro-Features) [Engleză](https://github.com/k3b/APhotoManager/wiki/Features)
 
-** Ajuta-i mai departe pe cei care doresc [Engleză: Traduceri](https://crowdin.com/project/androFotoFinder)**
+** Ajuta-i mai departe pe cei care doresc [Engleză: Traduceri](https://crowdin.com/project/AndroFotoFinder)**
 
 ## Starea Curenta a Proiectului 
 Ultima varianta stabila : v0.4.3 (branch FDroid)
@@ -60,4 +60,4 @@ Ultima varianta stabila : v0.4.3 (branch FDroid)
 Raspunsuri cu observatii , contributia si traducerea sunt binevenite. 
 
 * [Engleză: Urmarire rezultate](https://github.com/k3b/APhotoManager/issues)
-* Poti ajuta la traducerea acestei aplicatii aici: https://crowdin.com/project/androFotoFinder
+* Poti ajuta la traducerea acestei aplicatii aici: https://crowdin.com/project/AndroFotoFinder
