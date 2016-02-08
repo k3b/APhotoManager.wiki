@@ -3,7 +3,7 @@
 Poti ajunge in meniul [Filtru-Vizualizare](Filtru-Vizualizare) astfel
 
 * faci clic pe,sau atingi simbolul filtrului sau meniul filtru in [Vizualizare-Galerie](Vizualizare-Galerie)
-* faci clic pe,sau atingi simbolul filtrului sau meniul [Harta-Geografica](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map)
+* faci clic pe,sau atingi simbolul filtrului sau meniul [Harta-Geografica](https://github.com/k3b/APhotoManager/wiki/geographic-map)
 
 ## Poti cauta de la zero, dupa unul sau mai multe criterii:
 
@@ -32,7 +32,7 @@ Poti ajunge in meniul [Filtru-Vizualizare](Filtru-Vizualizare) astfel
 * Butonul "Anulare" sau butonul intoarcere inchide colectorul fara sa afecteze [Vizualizare-Galerie](Vizualizare-Galerie).
 *  "Filtrul Curatire" goleste toate campurile de filtrare ceeace inseamna ca nu exista "niciun filtru".
 
-Fiecare camp in [Filtru-Vizualizare](Filtru-Vizualizare) corespunde la un camp de [EXTRA de.k3b.extra.FILTER](atentapi#filtru) al [Atent API](https://github.com/k3b/AndroFotoFinder/wiki/intentapi).
+Fiecare camp in [Filtru-Vizualizare](Filtru-Vizualizare) corespunde la un camp de [EXTRA de.k3b.extra.FILTER](atentapi#filtru) al [Atent API](https://github.com/k3b/APhotoManager/wiki/intentapi).
 
  Meniul de Comenzi
 

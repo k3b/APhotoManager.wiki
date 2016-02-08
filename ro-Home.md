@@ -1,63 +1,63 @@
-# Organizator de fotografii cu Aplicatia Android  ![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/app/src/main/res/drawable-hdpi/foto_gallery.png), 
+# Organizator de fotografii cu Aplicatia Android  ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png), 
 Harta aplicatiei Android pentru organizarea fotografiilor , Aplicatie Android pentru fotografii 
 
 App and internet homepage available in these languages:<ul>
 		<li>
-<a href="https://github.com/k3b/AndroFotoFinder/wiki/de-home">de<img alt="Homepage de" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_de.png"></img></a>,&nbsp;
-<a href="https://github.com/k3b/AndroFotoFinder/wiki/home"   >en<img alt="Homepage en" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_en.png"></img></a>,&nbsp;
-<a href="https://github.com/k3b/AndroFotoFinder/wiki/fr-home">fr<img alt="Homepage fr" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_fr.png"></img></a>,&nbsp;
-<a href="https://github.com/k3b/AndroFotoFinder/wiki/ja-home">ja<img alt="Homepage ja" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_ja.png"></img></a>,&nbsp;
-<a href="https://github.com/k3b/AndroFotoFinder/wiki/ro-home">ro<img alt="Homepage ro" src="https://github.com/k3b/AndroFotoFinder/blob/FDroid/wiki/png/lan_ro.png"></img></a>
-		<li><a href="https://github.com/k3b/AndroFotoFinder/issues/21">Help us to translate into other languages.</a></li>
+<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de<img alt="Homepage de" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_de.png"></img></a>,&nbsp;
+<a href="https://github.com/k3b/APhotoManager/wiki/home"   >en<img alt="Homepage en" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_en.png"></img></a>,&nbsp;
+<a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr<img alt="Homepage fr" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_fr.png"></img></a>,&nbsp;
+<a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja<img alt="Homepage ja" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ja.png"></img></a>,&nbsp;
+<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro<img alt="Homepage ro" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ro.png"></img></a>
+		<li><a href="https://github.com/k3b/APhotoManager/issues/21">Help us to translate into other languages.</a></li>
 		</ul>
 
 ---
 
-* Numai aplicatia android imbunatatita  [Engleză: Galerie-aplicatie](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) pentru imagini localizate pe harta are suport cu [Engleză: f-droid](https://f-droid.org/)
-* Afiseaza fotografiile intro  [Engleză: Harta-Geografica](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map) din meniul [Engleză: openstreetmap](http://www.openstreetmap.org)
+* Numai aplicatia android imbunatatita  [Engleză: Galerie-aplicatie](https://github.com/k3b/APhotoManager/wiki/Gallery-View) pentru imagini localizate pe harta are suport cu [Engleză: f-droid](https://f-droid.org/)
+* Afiseaza fotografiile intro  [Engleză: Harta-Geografica](https://github.com/k3b/APhotoManager/wiki/geographic-map) din meniul [Engleză: openstreetmap](http://www.openstreetmap.org)
 * Construieste fisierul Organizatorul de fotografii: gaseste, sorteaza, studiaza, copiaza, sterge, seteaza datele gps , trimite, ... .
 * Gaseste rapid fotografiile localizate in (sub-)fisier de date si/sau pe harta geografica .
 * [Engleză: Traduceti](https://crowdin.com/project/androFotoFinder): 
-[de german Deutsch](https://github.com/k3b/AndroFotoFinder/wiki/de-home), 
-[en english](https://github.com/k3b/AndroFotoFinder/wiki/home), 
-[fr french Français](https://github.com/k3b/AndroFotoFinder/wiki/fr-home), 
-[ja japanese 日本人](https://github.com/k3b/AndroFotoFinder/wiki/ja-home), 
-[ro romanian Român](https://github.com/k3b/AndroFotoFinder/wiki/fr-home)
+[de german Deutsch](https://github.com/k3b/APhotoManager/wiki/de-home), 
+[en english](https://github.com/k3b/APhotoManager/wiki/home), 
+[fr french Français](https://github.com/k3b/APhotoManager/wiki/fr-home), 
+[ja japanese 日本人](https://github.com/k3b/APhotoManager/wiki/ja-home), 
+[ro romanian Român](https://github.com/k3b/APhotoManager/wiki/fr-home)
 
-[... seteaza mai multe detalii](https://github.com/k3b/AndroFotoFinder/wiki/ro-Features) [Engleză](https://github.com/k3b/AndroFotoFinder/wiki/Features)
+[... seteaza mai multe detalii](https://github.com/k3b/APhotoManager/wiki/ro-Features) [Engleză](https://github.com/k3b/APhotoManager/wiki/Features)
 
 ** Ajuta-i mai departe pe cei care doresc [Engleză: Traduceri](https://crowdin.com/project/androFotoFinder)**
 
 ## Starea Curenta a Proiectului 
 Ultima varianta stabila : v0.4.3 (branch FDroid)
 
-* disponibila aici [Engleză: f-droid.org installer](https://f-droid.org/) sau [Engleză: apk internet download](https://f-droid.org/repository/browse/?fdid=de.k3b.android.androFotoFinder) sau [Engleză: sourcecode at github](https://github.com/k3b/AndroFotoFinder/tree/FDroid)
-* Schimbarile Recente le poti vedea in meniul [Engleză: Istorie](https://github.com/k3b/AndroFotoFinder/wiki/History)
+* disponibila aici [Engleză: f-droid.org installer](https://f-droid.org/) sau [Engleză: apk internet download](https://f-droid.org/repository/browse/?fdid=de.k3b.android.APhotoManager) sau [Engleză: sourcecode at github](https://github.com/k3b/APhotoManager/tree/FDroid)
+* Schimbarile Recente le poti vedea in meniul [Engleză: Istorie](https://github.com/k3b/APhotoManager/wiki/History)
 * Licenta sub GPLv3 [Licenta Publica Generala versiunea 3] sau ulterioara.
 
 ## Tabel de Continut
 
-* [Previzualizare](https://github.com/k3b/AndroFotoFinder/wiki/ro-Features)  [Engleză](https://github.com/k3b/AndroFotoFinder/wiki/ro-Features)
-* [Engleză: Vezi-Galerie](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View)
-* [Engleză: Harta-Geografica](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map)
-* [Engleză: Vezi-Imagine](https://github.com/k3b/AndroFotoFinder/wiki/Image-View)
-* [Filtreaza-Ce vezi](https://github.com/k3b/AndroFotoFinder/wiki/ro-Filter-View)  [Engleză](https://github.com/k3b/AndroFotoFinder/wiki/ro-Filter-View)
-* [Pune semn de carte](https://github.com/k3b/AndroFotoFinder/wiki/ro-Bookmarks)  [Engleză](https://github.com/k3b/AndroFotoFinder/wiki/ro-Bookmarks)
-* [Engleză: Fisier-Cu fotografii](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker)
-* [Engleză: Seteaza](https://github.com/k3b/AndroFotoFinder/wiki/settings)
-* [Engleză: Atent la API[Interfata Aplicatiei de Programare]](https://github.com/k3b/AndroFotoFinder/wiki/intentapi)
+* [Previzualizare](https://github.com/k3b/APhotoManager/wiki/ro-Features)  [Engleză](https://github.com/k3b/APhotoManager/wiki/ro-Features)
+* [Engleză: Vezi-Galerie](https://github.com/k3b/APhotoManager/wiki/Gallery-View)
+* [Engleză: Harta-Geografica](https://github.com/k3b/APhotoManager/wiki/geographic-map)
+* [Engleză: Vezi-Imagine](https://github.com/k3b/APhotoManager/wiki/Image-View)
+* [Filtreaza-Ce vezi](https://github.com/k3b/APhotoManager/wiki/ro-Filter-View)  [Engleză](https://github.com/k3b/APhotoManager/wiki/ro-Filter-View)
+* [Pune semn de carte](https://github.com/k3b/APhotoManager/wiki/ro-Bookmarks)  [Engleză](https://github.com/k3b/APhotoManager/wiki/ro-Bookmarks)
+* [Engleză: Fisier-Cu fotografii](https://github.com/k3b/APhotoManager/wiki/Folder-Picker)
+* [Engleză: Seteaza](https://github.com/k3b/APhotoManager/wiki/settings)
+* [Engleză: Atent la API[Interfata Aplicatiei de Programare]](https://github.com/k3b/APhotoManager/wiki/intentapi)
 
 
-![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/SelectArea.png)
+![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/SelectArea.png)
 
-![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/Gallery.png)
+![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/Gallery.png)
 
-![](https://raw.githubusercontent.com/k3b/AndroFotoFinder/master/wiki/png/FolderPicker.png)
+![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/FolderPicker.png)
 
 
 ## Contributie si Raportare defecte
 
 Raspunsuri cu observatii , contributia si traducerea sunt binevenite. 
 
-* [Engleză: Urmarire rezultate](https://github.com/k3b/AndroFotoFinder/issues)
+* [Engleză: Urmarire rezultate](https://github.com/k3b/APhotoManager/issues)
 * Poti ajuta la traducerea acestei aplicatii aici: https://crowdin.com/project/androFotoFinder

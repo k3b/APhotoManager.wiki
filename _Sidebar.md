@@ -1,31 +1,31 @@
 English:
 
-* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki)
-* [Overview](https://github.com/k3b/AndroFotoFinder/wiki/features)
-* [Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View)
-* [Geographic-Map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map)
-* [Image-View](https://github.com/k3b/AndroFotoFinder/wiki/Image-View)
-* [Filter-View](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View)
-* [Bookmarks](https://github.com/k3b/AndroFotoFinder/wiki/Bookmarks)
-* [Folder-Picker](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker)
-* [Settings](https://github.com/k3b/AndroFotoFinder/wiki/settings)
-* [Intent API](https://github.com/k3b/AndroFotoFinder/wiki/intentapi)
+* [Homepage](https://github.com/k3b/APhotoManager/wiki)
+* [Overview](https://github.com/k3b/APhotoManager/wiki/features)
+* [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View)
+* [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
+* [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
+* [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
+* [Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
+* [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker)
+* [Settings](https://github.com/k3b/APhotoManager/wiki/settings)
+* [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi)
 
 ro romanian Român
 
-* [Acasa](https://github.com/k3b/AndroFotoFinder/wiki/ro-Home)
-* [Caracteristici](https://github.com/k3b/AndroFotoFinder/wiki/ro-features)
-* [Filtru de Vizualizare](https://github.com/k3b/AndroFotoFinder/wiki/ro-Filter-View)
-* [Marcaje](https://github.com/k3b/AndroFotoFinder/wiki/ro-Bookmarks)
+* [Acasa](https://github.com/k3b/APhotoManager/wiki/ro-Home)
+* [Caracteristici](https://github.com/k3b/APhotoManager/wiki/ro-features)
+* [Filtru de Vizualizare](https://github.com/k3b/APhotoManager/wiki/ro-Filter-View)
+* [Marcaje](https://github.com/k3b/APhotoManager/wiki/ro-Bookmarks)
 
 de german Deutsch
 
-* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki/de-home)
+* [Homepage](https://github.com/k3b/APhotoManager/wiki/de-home)
 
 fr french Français
 
-* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki/fr-home)
+* [Homepage](https://github.com/k3b/APhotoManager/wiki/fr-home)
 
 ja japanese 日本人
 
-* [Homepage](https://github.com/k3b/AndroFotoFinder/wiki/ja-home)
+* [Homepage](https://github.com/k3b/APhotoManager/wiki/ja-home)

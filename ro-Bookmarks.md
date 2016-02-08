@@ -6,4 +6,4 @@
  * Observatie: Poti schimba acest fisier prin **Raporteaza Fisierul** aflat in [Setare-Vizualizare](setari).
 * sunt construite in [Filtru-Vizualizare](Filtru-Vizualizare) din meniul "Salveaza marcaj ca ..."
 * sunt incarcate in [Filtru-Vizualizare](Filtru-Vizualizare) din meniul "Incarca marcaj de la ..."
-* sunt incarcate in [Vizualizare-Galerie](https://github.com/k3b/AndroFotoFinder/wiki/Vizualizare-Galerie) din meniul "Incarca marcaj de la ..."
+* sunt incarcate in [Vizualizare-Galerie](https://github.com/k3b/APhotoManager/wiki/Vizualizare-Galerie) din meniul "Incarca marcaj de la ..."
