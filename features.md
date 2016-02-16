@@ -1,4 +1,4 @@
-# A Photo Manager ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png), A Photo Map, APhotoManager
+# "A Photo Manager" ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png), "A Photo Map", "AndroFotoFinder"
 
 ## Features
 
