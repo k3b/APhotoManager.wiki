@@ -1,7 +1,7 @@
 # "A Photo Manager" ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png)
 with "A Photo Map", AndroFotoFinder
 
-Free Android App to manage local Photos: Geo map, find, sort, view, copy, delete, set gps exif data, send, ... .
+Free Android App to manage local photos: geo map, find, sort, view, copy, delete, set gps exif data, send, ... .
 
 App and internet homepage available in these languages:<ul>
 		<li>
