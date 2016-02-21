@@ -1,6 +1,11 @@
 ## next version ? (not released yet)
 * TODO [#30 Add Bookmark support for folders and map-areas](https://github.com/k3b/APhotoManager/issues/26)
-* renamed git repository from "AndroFotoFinder" to "APhotoManager"
+
+## [v0.4.5.160221](https://github.com/k3b/APhotoManager/issues?q=milestone%3Av0.4.5.160221)  available in [F-Droid app store](https://f-droid.org)  soon
+
+* #32 #18 bugfix: Android5 copy photo failed. Directory picker should only show folders that are not write protected for photo copy/move
+* More Debug support: Settings Dialog allows to clear current LogCat or write current LogCat to file without having a fatal error (Exception). File Operations erros are writen to logCat.	
+* Online Help: renamed git repository/wiki url from "AndroFotoFinder" to "APhotoManager"
 * [#21 additional languages](https://github.com/k3b/APhotoManager/issues/21)
 	* Romanian by mironeasav
 
