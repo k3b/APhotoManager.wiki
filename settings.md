@@ -1,4 +1,4 @@
-The [Settings View](settings) (since v0.4.3) is used to configure the behaviour of "a Photo Manager".
+The [Settings View](settings) (since v0.4.3) is used to configure the behaviour of "A Photo Manager".
 
 You can reach the [Settings View](settings) via the **settings** menu of 
 
@@ -6,7 +6,7 @@ You can reach the [Settings View](settings) via the **settings** menu of
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
 * [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
 
-"a Photo Manager" has these settings
+"A Photo Manager" has these settings
 
 ##settings
 
@@ -27,13 +27,15 @@ You can reach the [Settings View](settings) via the **settings** menu of
 The Diagnostics group defines settings to support finding errors.
 
 A Photo Manager uses the android's [logcat system](http://developer.android.com/tools/help/logcat.html) to store debug output.
-When A Photo Manager crashes the content of the logcat is saved to a file for later analysis.
+When "A Photo Manager" crashes the content of the logcat is saved to a file for later analysis.
 
 There are these diagnostics settings:
 
-* **Error Log Folder**: defines the filesystem's directory where crash reports are written to.
-* **LogCat SQL**: Logs Database activity.
-* **LogCat Grid/Listview**: Logs Grid View Items of Gallery and other lists.
-* **LogCat Memory Consumption**: Logs Memory Consumption.
-* **LogCat libs**: Logs of 3rd paty libs.
-* **LogCat Misc.**: Other Logs.
+* **Error Log Folder**: Defines the filesystem's directory where logcat infos or crash reports are written to.
+* **LogCat SQL**: If enabled: Write Database activity to logcat.
+* **LogCat Grid/Listview**: If enabled: Writes infos about "Grid View Items" of Gallery and other lists to logcat.
+* **LogCat Memory Consumption**: If enabled: Writes infos about Memory Consumption to logcat.
+* **LogCat libs**: If enabled: Writes infos about of 3rd paty libs to logcat.
+* **LogCat Misc.**: If enabled: Writes infos about other components to logcat.
+* **Clear LogCat** clears the current logcat of the app.
+* **Save LogCat to file** writes the current logcat to a file.
