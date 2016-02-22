@@ -25,7 +25,7 @@ The only enhanced android [Gallery app](https://github.com/k3b/APhotoManager/wik
 **Help wanted for further [Translations](https://crowdin.com/project/AndroFotoFinder)**
 
 ## Current Project Status
-Latest stable release: v0.4.4 (branch FDroid)
+Latest stable release: v0.4.5 (branch FDroid)
 
 * available via [f-droid.org installer](https://f-droid.org/) or [apk internet download](https://f-droid.org/repository/browse/?fdid=de.k3b.android.APhotoManager) or [sourcecode at github](https://github.com/k3b/APhotoManager/tree/FDroid)
 * Recent changes see [History](https://github.com/k3b/APhotoManager/wiki/History)

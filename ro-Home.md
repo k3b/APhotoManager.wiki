@@ -29,7 +29,7 @@ App and internet homepage available in these languages:<ul>
 ** Ajuta-i mai departe pe cei care doresc [Engleză: Traduceri](https://crowdin.com/project/AndroFotoFinder)**
 
 ## Starea Curenta a Proiectului 
-Ultima varianta stabila : v0.4.3 (branch FDroid)
+Ultima varianta stabila : v0.4.5 (branch FDroid)
 
 * disponibila aici [Engleză: f-droid.org installer](https://f-droid.org/) sau [Engleză: apk internet download](https://f-droid.org/repository/browse/?fdid=de.k3b.android.APhotoManager) sau [Engleză: sourcecode at github](https://github.com/k3b/APhotoManager/tree/FDroid)
 * Schimbarile Recente le poti vedea in meniul [Engleză: Istorie](https://github.com/k3b/APhotoManager/wiki/History)

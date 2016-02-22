@@ -20,7 +20,7 @@ Free Android App to manage local photos: geo map, find, sort, view, copy, delete
     * wildcards that match folder/filename
     * date
     * area in [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) (if image has GPS Exif info)
-	* Searchcriteria can be saved to and later be retrieved from [Bookmarks](Bookmarks) (since 0.4.2).
+	* Searchcriteria can be saved to and later be retrieved from [Bookmarks](Bookmarks).
 * Show results in a scrollable [gallery view](https://github.com/k3b/APhotoManager/wiki/Gallery-View) with 
 	* support for multiple photo selection
 	* file operations copy, move, delete, share, show in map, set geo
