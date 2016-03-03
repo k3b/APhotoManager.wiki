@@ -2,7 +2,7 @@ Other Android apps can use parts of "a Photo Manager" throught the "Intent api".
 
 * open/view/send/sendto an image (jpg/png/gif) from a **android filemanager** will open the [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
   * if mimeType="image/*" and uri starts with "file:/"
-* send/sendto an image (jpg/png/gif) from **android gallery** will open the [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
+* view/send/sendto an image (jpg/png/gif) from **android gallery** will open the [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
   * if mimeType="image/*" and uri starts with "content:/external/images/media/"
 * view/send/sendto a geo-position in a [Geografic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
   * if uri starts with "geo:"

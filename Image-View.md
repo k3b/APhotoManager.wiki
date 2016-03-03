@@ -16,8 +16,11 @@ You can reach the [Image-View](Image-View) via
 	  * Note: You can change size and filename of the history through **Set Geo History XXX** in the [Settings View](settings).
 * menu command **slideshow** : automatic showing next image every 1.5 seconds. Tuching the image stops the slideshow
 	* Note: You can change the slide time through **Slide Show Intervall in millisecs** in the [Settings View](settings).
-* menu command **Show in map** : show the current image in the [Geografic-Map](geographic-map) with a red marker if it has geo-info.
+* menu command **Show in map** : show the current image in the [Geografic-Map](geographic-map) with a red marker. 
+	* Note: This menu command is only available if the photo has geo-info.
 	* Note: Green Markers are hidden in this mode.
+* menu command **Show in new Gallery** : opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) that is prefiltered by the image view sort/filter context. If the [Image-View](Image-View) has been opend from an external app before the sort/filter context is the current folder of the image.
+	
 * the actionbar is automatically hidden after a short time if the screen is not touched.
 	* Note: You can change this time through **Auto Hide Actionbar after millisecs** in the [Settings View](settings). "0" means do not hide.
 
