@@ -71,7 +71,7 @@ Other Android apps can use parts of "a Photo Manager" throught the "Intent api".
 * used in [Geografic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) to define the "blue selection marker"
 * format {id},{id},{id},{id},{id},...
 
-## <a name='sql'>internal sql format of .query files (since version 0.4.2)</a>
+## <a name='sql'>internal sql format of .query files</a>
 
 * purpose defintion of [bookmark](Bookmarks) files in folder /storage/sdcard0/databases/sql/*.query
 	* Note: You can change this folder through **Report Folder** in the [Settings View](settings).

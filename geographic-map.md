@@ -44,7 +44,7 @@ If you use the Geographic-Map as a ["geo:" picker](https://github.com/k3b/APhoto
 * tap on a green/blue marker to select the geo-location belonging to that marker (the marker becomes **red**)
 * tap somewhere in the map where no green/blue marker exists to select a place with no photo.
 
-## <a name='api'>Intent-API</a> (since 0.4.2)
+## <a name='api'>Intent-API</a>
 
 The [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi) support
 
@@ -54,5 +54,5 @@ The [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi) support
 * [geo: uri format](intentapi#uri-geo) (required)
 * [de.k3b.extra.SELECTED_ITEMS string](intentapi#SelectedItems) define the blue markers (optional)
 * [android.intent.extra.TITLE string](intentapi#EXTRA_TITLE) (optional)
-* [extra[de.k3b.extra.FILTER]](intentapi#filter) (Since Version 0.4.2)
+* [extra[de.k3b.extra.FILTER]](intentapi#filter)
 	* purpose: Filter the photos that are visible in the map.

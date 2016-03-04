@@ -101,7 +101,7 @@ Note: If you have checked **Clear Multi-Selection** in the [Settings View](setti
 		
 ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/Gallery-MultiSelection.png)
 
-## <a name='api'>Intent-API</a> (since 0.4.2)
+## <a name='api'>Intent-API</a>
 
 * action=VIEW/SEND/SENDTO
 	* mime="image/*"

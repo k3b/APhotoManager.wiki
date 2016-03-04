@@ -1,10 +1,9 @@
 ## next version ? (not released yet)
 * TODO [#30 Add Bookmark support for folders and map-areas](https://github.com/k3b/APhotoManager/issues/26)
-* [#33 Android-6 Media Scanner Fixes eleminate npe and duplicate db entries because auf dir-symlinks. Only non-smylink-images are strored in DB](https://github.com/k3b/APhotoManager/issues/33)
-* [#22 Update "Show in map" menu](https://github.com/k3b/APhotoManager/issues/22) for [Image-View](Image-View) is only visible if current image has geo infos.
 * Added [Image-View](Image-View) menu "Show in new Gallery": opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) that is prefiltered by the image view sort/filter context. If the [Image-View](Image-View) has been opend from an external app before the sort/filter context is the current folder of the image.
-* Added support to INTENT-ACTION-VIEW with "content:" uri if mime is image
-
+* Fixed [#22 Update "Show in map" menu](https://github.com/k3b/APhotoManager/issues/22) for [Image-View](Image-View) is only visible if current image has geo infos.
+* Fixed [#33 Android-6 Media Scanner Fixes eleminate npe and duplicate db entries because auf dir-symlinks. Only non-smylink-images are strored in DB](https://github.com/k3b/APhotoManager/issues/33)
+* Fixed added support to INTENT-ACTION-VIEW with "content:" uri if mime is image
 * Upgrade lib osmdroid-android from 4.3 to 5.1
 
 ## [v0.4.5.160221](https://github.com/k3b/APhotoManager/issues?q=milestone%3Av0.4.5.160221)  available in [F-Droid app store](https://f-droid.org)  soon
