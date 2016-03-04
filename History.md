@@ -1,7 +1,7 @@
 ## next version ? (not released yet)
 * TODO [#30 Add Bookmark support for folders and map-areas](https://github.com/k3b/APhotoManager/issues/26)
 
-## [v0.4.6.160304](https://github.com/k3b/APhotoManager/issues?q=milestone%3Av0.4.6.160304)  available in [F-Droid app store](https://f-droid.org) soon
+## [v0.4.6.160304](https://github.com/k3b/APhotoManager/releases/tag/v0.4.6.160304)  available in [F-Droid app store](https://f-droid.org) soon
 
 * Added [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) menu "Show in new Gallery": opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) that is prefiltered by the image view sort/filter context. If the [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) has been opend from an external app before the sort/filter context is the current folder of the image.
 * Fixed [#22 Update "Show in map" menu](https://github.com/k3b/APhotoManager/issues/22) for [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) is only visible if current image has geo infos.
