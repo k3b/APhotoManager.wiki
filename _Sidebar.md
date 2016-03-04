@@ -10,6 +10,7 @@ English:
 * [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker)
 * [Settings](https://github.com/k3b/APhotoManager/wiki/settings)
 * [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi)
+* [History](https://github.com/k3b/APhotoManager/wiki/History)
 
 ro romanian Român
 
