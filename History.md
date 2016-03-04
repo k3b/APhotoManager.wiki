@@ -1,13 +1,8 @@
 ## next version ? (not released yet)
 * TODO [#30 Add Bookmark support for folders and map-areas](https://github.com/k3b/APhotoManager/issues/26)
-* Added [Image-View](Image-View) menu "Show in new Gallery": opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) that is prefiltered by the image view sort/filter context. If the [Image-View](Image-View) has been opend from an external app before the sort/filter context is the current folder of the image.
-* Fixed [#22 Update "Show in map" menu](https://github.com/k3b/APhotoManager/issues/22) for [Image-View](Image-View) is only visible if current image has geo infos.
-* Fixed [#33 Android-6 Media Scanner Fixes eleminate npe and duplicate db entries because auf dir-symlinks. Only non-smylink-images are strored in DB](https://github.com/k3b/APhotoManager/issues/33)
-* Fixed added support to INTENT-ACTION-VIEW with "content:" uri if mime is image
-* Upgrade lib osmdroid-android from 4.3 to 5.1
 
-## [v0.4.5.160221](https://github.com/k3b/APhotoManager/issues?q=milestone%3Av0.4.5.160221)  available in [F-Droid app store](https://f-droid.org)  soon
-sho
+## [v0.4.5.160221](https://github.com/k3b/APhotoManager/issues?q=milestone%3Av0.4.5.160221)  available in [F-Droid app store](https://f-droid.org)  since 20160222
+
 * #32 #18 bugfix: Android5 copy photo failed. Directory picker should only show folders that are not write protected for photo copy/move
 * More Debug support: Settings Dialog allows to clear current LogCat or write current LogCat to file without having a fatal error (Exception). File Operations erros are writen to logCat.	
 * Online Help: renamed git repository/wiki url from "AndroFotoFinder" to "APhotoManager"
