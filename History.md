@@ -1,9 +1,10 @@
 ## next version ? (not released yet)
 * TODO [#30 Add Bookmark support for folders and map-areas](https://github.com/k3b/APhotoManager/issues/26)
+* TODO minor bug [#34 Filter in "new instance" not editable](https://github.com/k3b/APhotoManager/issues/34)
 
-## [v0.4.6.160304](https://github.com/k3b/APhotoManager/releases/tag/v0.4.6.160304)  available in [F-Droid app store](https://f-droid.org) soon
+## [v0.4.6.160304](https://github.com/k3b/APhotoManager/releases/tag/v0.4.6.160304)  available in [F-Droid app store](https://f-droid.org) since 20160306
 
-* Added [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) menu "Show in new Gallery": opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) that is prefiltered by the image view sort/filter context. If the [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) has been opend from an external app before the sort/filter context is the current folder of the image.
+* Added [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) menu "Show in new Gallery": opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) that is prefiltered by the image view sort/filter context. If the [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) has been opend from an external app the sort/filter context is the current folder of the image.
 * Fixed [#22 Update "Show in map" menu](https://github.com/k3b/APhotoManager/issues/22) for [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) is only visible if current image has geo infos.
 * Fixed [#33 Android-6 Media Scanner Fixes eleminate npe and duplicate db entries because auf dir-symlinks. Only non-smylink-images are strored in DB](https://github.com/k3b/APhotoManager/issues/33)
 * Fixed added support to INTENT-ACTION-VIEW with "content:" uri if mime is image
