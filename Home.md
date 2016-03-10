@@ -18,7 +18,6 @@ The only enhanced android [Gallery app](https://github.com/k3b/APhotoManager/wik
 * Shows photos in a [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) from [openstreetmap](http://www.openstreetmap.org)
 * Buildin file manager for photos: find, sort, view, copy, delete, set gps exif data, send, ... .
 * Fast find local photos by (sub-)folder, date and/or geographic map.
-* [Translations](https://crowdin.com/project/AndroFotoFinder): English, German
 
 [... features more detailed](https://github.com/k3b/APhotoManager/wiki/features)
 
