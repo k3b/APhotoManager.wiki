@@ -1,6 +1,14 @@
-## next version ? (not released yet)
+## some future version ? (not released yet)
+
 * TODO [#30 Add Bookmark support for folders and map-areas](https://github.com/k3b/APhotoManager/issues/26)
-* TODO minor bug [#34 Filter in "new instance" not editable](https://github.com/k3b/APhotoManager/issues/34)
+
+## next version ? (not released yet)
+
+* > TODO BUG #36 special mediadb and local handling of ".nomedia" in folders
+* TODO #37 APhotoManager as gallery-replacement for OpenCamera
+* TODO #38 Add Menu-item "view as geo:"
+* fixed minor bug [#34 Filter in "new gallery instance" sometimes not editable when opend from imageview](https://github.com/k3b/APhotoManager/issues/34)
+* #21 added italian translation by "random_r"
 
 ## [v0.4.6.160304](https://github.com/k3b/APhotoManager/releases/tag/v0.4.6.160304)  available in [F-Droid app store](https://f-droid.org) since 20160306
 

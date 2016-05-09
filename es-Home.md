@@ -3,11 +3,12 @@ con 'A Photo Map' y 'AndroFotoFinder'
 
 App y página de Internet disponible en idiomas siguientes tesis: <ul>
 <li>
-<a href="https://github.com/k3b/APhotoManager/wiki/de-home"> de <img alt = "Página de inicio de" src = "https://github.com/k3b/APhotoManager/blob/ FDroid / wiki / png / lan_de.png "> </ img> código, & nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/home"> en <img alt = "Página de inicio en" src = "https://github.com/k3b/APhotoManager/blob/FDroid/ wiki / png / lan_en.png "> </ img> código, & nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/fr-home"> fr <img alt = "Página de inicio fr" src = "https://github.com/k3b/APhotoManager/blob/ FDroid / wiki / png / lan_fr.png "> </ img> código, & nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/ja-home"> sí <img alt = "Página de sí" src = "https://github.com/k3b/APhotoManager/blob/ FDroid / wiki / png / lan_ja.png "> </ img> código, & nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/ro-home"> ro <img alt = "Página de ro" src = "https://github.com/k3b/APhotoManager/blob/~~number=plural FDroid / wiki / png / lan_ro.png "> </ img> Código
+<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de<img alt="Homepage de" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_de.png"></img></a>,&nbsp;
+<a href="https://github.com/k3b/APhotoManager/wiki/home"   >en<img alt="Homepage en" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_en.png"></img></a>,&nbsp;
+<a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr<img alt="Homepage fr" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_fr.png"></img></a>,&nbsp;
+<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it<img alt="Homepage it" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_it.png"></img></a>,&nbsp;
+<a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja<img alt="Homepage ja" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ja.png"></img></a>,&nbsp;
+<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro<img alt="Homepage ro" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ro.png"></img></a>
 <li> <a href="https://github.com/k3b/APhotoManager/issues/21"> Ayúdanos a traducir a otros idiomas. </a> </li>
 </ul>
 

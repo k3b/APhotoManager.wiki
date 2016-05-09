@@ -27,6 +27,10 @@ fr french Français
 
 * [Homepage](https://github.com/k3b/APhotoManager/wiki/fr-home)
 
+it italian Italianio
+
+* [Homepage](https://github.com/k3b/APhotoManager/wiki/it-home)
+
 ja japanese 日本人
 
 * [Homepage](https://github.com/k3b/APhotoManager/wiki/ja-home)
