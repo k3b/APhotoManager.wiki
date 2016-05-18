@@ -31,3 +31,7 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
   * [Filter-View](Filter-View): set the path value.
 * The "Cancel" button or the back button closes the picker without affecting [Gallery-View](Gallery-View) or [Filter-View](Filter-View)
 * You can swipe the **path bar** to left/right to scroll to path-buttons on the right or left.
+
+See also
+
+* [Issues related to folder picker](https://github.com/k3b/APhotoManager/labels/mod%20folder%20picker)

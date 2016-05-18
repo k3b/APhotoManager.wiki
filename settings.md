@@ -39,3 +39,8 @@ There are these diagnostics settings:
 * **LogCat Misc.**: If enabled: Writes infos about other components to logcat.
 * **Clear LogCat** clears the current logcat of the app.
 * **Save LogCat to file** writes the current logcat to a file.
+
+
+See also
+
+* [Issues related to settings](https://github.com/k3b/APhotoManager/labels/mod%20settings)	

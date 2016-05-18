@@ -113,3 +113,7 @@ Note: If you have checked **Clear Multi-Selection** in the [Settings View](setti
 	* optional extra [de.k3b.extra.FILTER](intentapi#filter) to define which data is visible
 	* optional extra [de.k3b.extra.SQL string string](intentapi#EXTRA_SQL) to define which data is visible
 	* optional extra [de.k3b.extra.SELECTED_ITEMS string](intentapi#SelectedItems) to define the [selected items](Gallery-View#Multiselection)
+
+See also
+
+* [Issues related to gallery](https://github.com/k3b/APhotoManager/labels/mod%20gallery)	

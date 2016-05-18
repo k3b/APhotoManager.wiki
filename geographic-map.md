@@ -56,3 +56,8 @@ The [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi) support
 * [android.intent.extra.TITLE string](intentapi#EXTRA_TITLE) (optional)
 * [extra[de.k3b.extra.FILTER]](intentapi#filter)
 	* purpose: Filter the photos that are visible in the map.
+
+
+See also
+
+* [Issues related to map](https://github.com/k3b/APhotoManager/labels/mod%20map)

@@ -37,3 +37,8 @@ You can reach the [Image-View](Image-View) via
   * opens image belonging to {id} in [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) 
   * example content:/external/images/media/52173
 	* opens image with id=52173
+
+
+See also
+
+* [Issues related to image view](https://github.com/k3b/APhotoManager/labels/mod%20image%20view)		

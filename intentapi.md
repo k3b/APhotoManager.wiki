@@ -230,3 +230,7 @@ ORDER-BY
 	
 note: you have to load this from the [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) to make it work.
 
+
+See also
+
+* [Issues related to intent api](https://github.com/k3b/APhotoManager/labels/mod%20intent%20api)	

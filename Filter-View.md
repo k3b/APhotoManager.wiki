@@ -42,3 +42,7 @@ Menu commands
 		* Edit to load the selected [Bookmark](Bookmarks)-file into a text editor
 		* Rename to change the name of the selected [Bookmark](Bookmarks)-file
 		* Delete to delete the selected [Bookmark](Bookmarks)-file
+
+See also
+
+* [Issues related to filtering](https://github.com/k3b/APhotoManager/labels/mod%20filtering)

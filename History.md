@@ -4,15 +4,15 @@
 
 ## next version ? (not released yet)
 
-* > TODO BUG #36 special mediadb and local handling of ".nomedia" in folders
-* TODO #37 APhotoManager as gallery-replacement for OpenCamera
-* TODO #38 Add Menu-item "view as geo:"
+* > TODO BUG [#36](https://github.com/k3b/APhotoManager/issues/36) special mediadb and local handling of ".nomedia" in folders
+* TODO [#37](https://github.com/k3b/APhotoManager/issues/37) APhotoManager as gallery-replacement for OpenCamera
+* TODO [#38](https://github.com/k3b/APhotoManager/issues/38) Add Menu-item "view as geo:"
 * TODO option: fix photo-thumbnails
     * remove unused content:/media/internal/images/thumbnails (where image_id not in (select _id from ))
 * fixed minor bug [#34 Filter in "new gallery instance" sometimes not editable when opend from imageview](https://github.com/k3b/APhotoManager/issues/34)
-* #21 added italian translation by "random_r"
+* [#21 additional languages](https://github.com/k3b/APhotoManager/issues/21) added translations: italian  by "random_r" and dutch by keunes.
 * Crash/Debug support: Datetime as part of the crash-log-filename i.e. /mnt/sdcard/copy/log/androFotofinder.logcat-20160509-195217.txt
-
+* Fixed [#44 empty copyTo/moveTo dir picker after navigating picker to root-directory](https://github.com/k3b/APhotoManager/issues/44)
 
 ## [v0.4.6.160304](https://github.com/k3b/APhotoManager/releases/tag/v0.4.6.160304)  available in [F-Droid app store](https://f-droid.org) since 20160306
 
@@ -123,3 +123,7 @@
 ## [v0.3.4.150728](https://github.com/k3b/APhotoManager/releases/tag/v0.3.4.150728)  available in [F-Droid app store](https://f-droid.org) since 2015-08-01
 
 * Initial public release on FDroid
+
+See also
+
+* [Release notes](https://github.com/k3b/APhotoManager/releases)
