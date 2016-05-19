@@ -10,7 +10,7 @@ App and internet homepage available in these languages:<ul>
 <a href="https://github.com/k3b/APhotoManager/wiki/it-home">it<img alt="Homepage it" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_it.png"></img></a>,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja<img alt="Homepage ja" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ja.png"></img></a>,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro<img alt="Homepage ro" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ro.png"></img></a>
-		<li><a href="https://github.com/k3b/APhotoManager/issues/21">Help us to translate into other languages.</a></li>
+		<li>[![Crowdin](https://d322cqt584bo4o.cloudfront.net/androFotoFinder/localized.svg)](https://crowdin.com/project/androFotoFinder)<a href="https://github.com/k3b/APhotoManager/issues/21">Help us to translate into other languages.</a></li>
 		</ul>
 
 ---
@@ -25,11 +25,12 @@ The only enhanced android [Gallery app](https://github.com/k3b/APhotoManager/wik
 **Help wanted for further [Translations](https://crowdin.com/project/AndroFotoFinder)**
 
 ## Current Project Status
-Latest stable release: v0.4.6 (branch FDroid)
 
+* Latest stable release: v0.4.6 (branch FDroid ![](https://travis-ci.org/k3b/APhotoManager.svg?branch=FDroid)) 
 * available via [f-droid.org installer](https://f-droid.org/) or [apk internet download](https://f-droid.org/repository/browse/?fdid=de.k3b.android.APhotoManager) or [sourcecode at github](https://github.com/k3b/APhotoManager/tree/FDroid)
 * Recent changes see [History](https://github.com/k3b/APhotoManager/wiki/History)
 * License under GPLv3 or later.
+* Current development version (branch master ![](https://travis-ci.org/k3b/APhotoManager.svg?branch=master))
 
 ## Table of Contents
 
