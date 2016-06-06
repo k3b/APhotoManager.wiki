@@ -31,7 +31,7 @@ The only enhanced android [Gallery app](https://github.com/k3b/APhotoManager/wik
 * Recent changes see [History](https://github.com/k3b/APhotoManager/wiki/History)
 * License under GPLv3 or later [<img src="https://img.shields.io/github/license/k3b/APhotoManager.svg"></img>](https://github.com/k3b/APhotoManager/blob/master/LICENSE).
 * Current development version (branch master ![](https://travis-ci.org/k3b/APhotoManager.svg?branch=master))
-
+* [![Crowdin](https://d322cqt584bo4o.cloudfront.net/androFotoFinder/localized.svg)](https://crowdin.com/project/androFotoFinder)<a href="https://github.com/k3b/APhotoManager/issues/21">Help us to translate into other languages.</a>
 
 ## Table of Contents
 
