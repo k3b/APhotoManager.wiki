@@ -13,6 +13,7 @@
 * [#21 additional languages](https://github.com/k3b/APhotoManager/issues/21) added translations: italian  by "random_r" and dutch by keunes.
 * Crash/Debug support: Datetime as part of the crash-log-filename i.e. /mnt/sdcard/copy/log/androFotofinder.logcat-20160509-195217.txt
 * Fixed [#44 empty copyTo/moveTo dir picker after navigating picker to root-directory](https://github.com/k3b/APhotoManager/issues/44)
+* added status images to english homepage for translations [![Crowdin](https://d322cqt584bo4o.cloudfront.net/androFotoFinder/localized.svg)](https://crowdin.com/project/androFotoFinder) and travis-build (branch FDroid ![](https://travis-ci.org/k3b/APhotoManager.svg?branch=FDroid)) and (branch master ![](https://travis-ci.org/k3b/APhotoManager.svg?branch=master))
 
 ## [v0.4.6.160304](https://github.com/k3b/APhotoManager/releases/tag/v0.4.6.160304)  available in [F-Droid app store](https://f-droid.org) since 20160306
 

@@ -71,6 +71,12 @@ Other Android apps can use parts of "a Photo Manager" throught the "Intent api".
 * used in [Geografic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) to define the "blue selection marker"
 * format {id},{id},{id},{id},{id},...
 
+### <a name='SelectedPaths'>de.k3b.extra.SELECTED_ITEMS_PATH string</a>
+
+* purpose define which items are currently selcted if [gallery is in multi selection mode](Gallery-View#Multiselection)
+* SELECTED_ITEMS_PATH format {/path/to/file.jpd},{/path/to/file.jpd},...
+* if both SELECTED_ITEMS and SELECTED_ITEMS_PATH are used then they must have the same lenght and same order. id[0]=path[0], id[1]=path[1], ...
+
 ## <a name='sql'>internal sql format of .query files</a>
 
 * purpose defintion of [bookmark](Bookmarks) files in folder /storage/sdcard0/databases/sql/*.query
