@@ -20,6 +20,8 @@ You can reach the [Image-View](Image-View) via
 	* Note: This menu command is only available if the photo has geo-info.
 	* Note: Green Markers are hidden in this mode.
 * menu command **Show in new Gallery** : opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) that is prefiltered by the directory of the current image. 
+* menu command **view in external geo app** : open a chooser for geo-apps (i.e. an app that understands "view geo:-uri" with the geo-info of the current photo like googlemaps, navigation-app, ...)
+
 	
 * the actionbar is automatically hidden after a short time if the screen is not touched.
 	* Note: You can change this time through **Auto Hide Actionbar after millisecs** in the [Settings View](settings). "0" means do not hide.

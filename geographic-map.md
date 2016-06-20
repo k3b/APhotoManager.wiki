@@ -24,6 +24,7 @@ You can reach the [Geographic-Map](Geographic-Map) via
 * if you **long-tap on a marker** you get a context menu to
 	* **"Show in new Gallery"** opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) instance filtered by lat/lon of selected marker
 	* to **zoom to fit** the area of the current marker.
+	* to open location of current selected photo "in external geo app" (i.e. open with an app that understands "view geo:-uri" like googlemaps, navigation-app, ...)
 * If you tap somewhere in the map the "zoomin"- and "zoomout"-buttons become visible to change the map detail level.
 * If you double tap somewhere in the map the map zooms in one level.
 * If you swipe left/right/up/down you can change the current map area

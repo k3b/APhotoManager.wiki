@@ -4,16 +4,19 @@
 
 ## next version ? (not released yet)
 
-* > TODO BUG [#36](https://github.com/k3b/APhotoManager/issues/36) special mediadb and local handling of ".nomedia" in folders
-* TODO [#37](https://github.com/k3b/APhotoManager/issues/37) APhotoManager as gallery-replacement for OpenCamera
-* TODO [#38](https://github.com/k3b/APhotoManager/issues/38) Add Menu-item "view as geo:"
 * TODO option: fix photo-thumbnails
     * remove unused content:/media/internal/images/thumbnails (where image_id not in (select _id from ))
-* fixed minor bug [#34 Filter in "new gallery instance" sometimes not editable when opend from imageview](https://github.com/k3b/APhotoManager/issues/34)
-* [#21 additional languages](https://github.com/k3b/APhotoManager/issues/21) added translations: italian  by "random_r" and dutch by keunes.
-* Crash/Debug support: Datetime as part of the crash-log-filename i.e. /mnt/sdcard/copy/log/androFotofinder.logcat-20160509-195217.txt
+* TODO create submenue "more ..."	
+* Fixed [#36](https://github.com/k3b/APhotoManager/issues/36) special mediadb and local handling of ".nomedia" in folders
+* Fixed minor bug [#34 Filter in "new gallery instance" sometimes not editable when opend from imageview](https://github.com/k3b/APhotoManager/issues/34)
 * Fixed [#44 empty copyTo/moveTo dir picker after navigating picker to root-directory](https://github.com/k3b/APhotoManager/issues/44)
+* [#21 additional languages](https://github.com/k3b/APhotoManager/issues/21) added translations: italian  by "random_r" and dutch by keunes.
+* added [#38](https://github.com/k3b/APhotoManager/issues/38) Add Menu-item "view in external geo app" for [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) and [Geographic-Map](geographic-map)
+* added Crash/Debug support: Datetime as part of the crash-log-filename i.e. /mnt/sdcard/copy/log/androFotofinder.logcat-20160509-195217.txt
+* added [#37](https://github.com/k3b/APhotoManager/issues/37) APhotoManager as gallery-replacement for OpenCamera http://opencamera.sourceforge.net
 * added status images to english homepage for translations [![Crowdin](https://d322cqt584bo4o.cloudfront.net/androFotoFinder/localized.svg)](https://crowdin.com/project/androFotoFinder) and travis-build (branch FDroid ![](https://travis-ci.org/k3b/APhotoManager.svg?branch=FDroid)) and (branch master ![](https://travis-ci.org/k3b/APhotoManager.svg?branch=master))
+* added copy/move/delete/rename support for non-jpg images
+* updated PhotoViewer to newest version
 
 ## [v0.4.6.160304](https://github.com/k3b/APhotoManager/releases/tag/v0.4.6.160304)  available in [F-Droid app store](https://f-droid.org) since 20160306
 
