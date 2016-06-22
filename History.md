@@ -1,12 +1,13 @@
 ## some future version ? (not released yet)
 
 * TODO [#30 Add Bookmark support for folders and map-areas](https://github.com/k3b/APhotoManager/issues/26)
-
-## next version ? (not released yet)
-
-* TODO option: fix photo-thumbnails
+* TODO [#53](https://github.com/k3b/APhotoManager/issues/53)  option: fix photo-thumbnails
     * remove unused content:/media/internal/images/thumbnails (where image_id not in (select _id from ))
-* TODO create submenue "more ..."	
+
+## [v0.5.0.160622](https://github.com/k3b/APhotoManager/releases/tag/v0.5.0.160622) 
+
+* folder-context-menu "Details" with statistics about images/thumbnails
+* Fixed [#52](https://github.com/k3b/APhotoManager/issues/52) create submenue "more ..."	
 * Fixed [#36](https://github.com/k3b/APhotoManager/issues/36) special mediadb and local handling of ".nomedia" in folders
 * Fixed minor bug [#34 Filter in "new gallery instance" sometimes not editable when opend from imageview](https://github.com/k3b/APhotoManager/issues/34)
 * Fixed [#44 empty copyTo/moveTo dir picker after navigating picker to root-directory](https://github.com/k3b/APhotoManager/issues/44)
