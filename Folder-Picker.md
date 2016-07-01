@@ -26,6 +26,15 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
 * If you long tap on a (sub)folder in the **list** or a button in the **path bar** you get a context menu for the folder
   * **Create Folder** to create a folder when copying/moving files.
   * **"Show in new Gallery"** opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) filtered by selected folder (or date)
+  * **Details** (since 0.5.0): show infos about the selected folders: Number of photo-files/ Megabytes and statistics about thumbnails.
+  * [#53 Advanced Thumbnail Options](https://github.com/k3b/APhotoManager/issues/53) only available if settings **Enable Thumbnails Menus** is checked. (since 0.5.1)
+	* **move thumbnails** (of current selected folder including subfolders) to a different thumbnail-rolder (i.e. from internal memory to sd-card or vice versa)
+		* The folder where newly generated thumbails are stored is hardcoded in android and cannot be changed at runtime.
+		* Via **move thumbnails** the generated thumbs can be moved into a different place.
+		* you should only use one location for the thumbnails so loading them 
+	* **delete thumbnails** These will be regenerated as soon as they are needed.
+	* if current dir is DCIM and below
+		* **Repair Thumbnails** removes broken thumbnails (i.e. not referenced by an image or where Thumbnail-file does not exist anymore)
 * The "Ok" button takes the current folder-path and updates the caller:
   * [Gallery-View](Gallery-View): to update which photos are visible.
   * [Filter-View](Filter-View): set the path value.

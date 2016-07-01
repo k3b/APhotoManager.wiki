@@ -21,11 +21,22 @@ You can reach the [Image-View](Image-View) via
 	* Note: Green Markers are hidden in this mode.
 * menu command **Show in new Gallery** : opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) that is prefiltered by the directory of the current image. 
 * menu command **view in external geo app** : open a chooser for geo-apps (i.e. an app that understands "view geo:-uri" with the geo-info of the current photo like googlemaps, navigation-app, ...)
-
-	
 * the actionbar is automatically hidden after a short time if the screen is not touched.
 	* Note: You can change this time through **Auto Hide Actionbar after millisecs** in the [Settings View](settings). "0" means do not hide.
 
+### Note:
+
+You can adjust photo quality/performance through **Big photo width/height** in the [Settings View](settings).
+
+* Loading high resolution photos into [Image-View](Image-View) may need up to 1,5 seconds thus preventing fast swiping through the images.
+* APhotoManager can load precalculated downscaled mini-versions (a. k. a. thumbnails) which is much faster (< 0.1 seconds) so swiping is possible again.
+* If the photo is bigger than **Big-photo-width-height-value** then it uses thumbnails to allow fast swiping.
+* Thumbnails means memoryefficient, fast, but lower-quality.
+* As soon as you zoom the full resolution image is loaded.
+
+For more details see [#10](https://github.com/k3b/APhotoManager/issues/10), [#39](https://github.com/k3b/APhotoManager/issues/39), [#53](https://github.com/k3b/APhotoManager/issues/53) 
+
+	
 ## <a name='api'>Intent-API</a> 
 
 * action=VIEW/SEND/SENDTO
