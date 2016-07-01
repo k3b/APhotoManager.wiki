@@ -5,7 +5,7 @@
 	* **move thumbnails** (of current selected folder including subfolders) to a different thumbnail-rolder (i.e. from internal memory to sd-card or vice versa)
 		* The folder where newly generated thumbails are stored is hardcoded in android and cannot be changed at runtime.
 		* Via **move thumbnails** the generated thumbs can be moved into a different place.
-		* you should only use one location for the thumbnails so loading them 
+		* you should only use one location for the thumbnails
 	* **delete thumbnails** These will be regenerated as soon as they are needed.
 	* if current dir is DCIM and below
 		* **Repair Thumbnails** removes broken thumbnails (i.e. not referenced by an image or where Thumbnail-file does not exist anymore)

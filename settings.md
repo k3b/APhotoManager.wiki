@@ -20,7 +20,7 @@ You can reach the [Settings View](settings) via the **settings** menu of
     * **Set Geo History File**: The file where the geo-pick history ist stored.
 * **Slide Show Interval in millisecs**: defines the [Image-View's](Image-View) timing of menu command **slideshow**
 * **Auto Hide Actionbar after millisecs**: After this time the actionbar of the [Image-View](Image-View) is automaticaly hidden. "0" means do not hide.
-* **Big photo width/height** optimisation for [Image-View](Image-View) 
+* **Big photo width/height** optimisation for [Image-View](Image-View) (since 0.5.1)
 	* loding [#10 high resolution photos](https://github.com/k3b/APhotoManager/issues/10) into [Image-View](Image-View) may need up to 1,5 seconds thus preventing fast swiping through the images.
 	* APhotoManager can load precalculated downscaled mini-versions (a. k. a. thumbnails) which is much faster (< 0.1 seconds) so swiping is possible again.
 	* If the photo is bigger than **Big-photo-width-height-value** then it uses thumbnails to allow fast swiping.

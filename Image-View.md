@@ -26,7 +26,7 @@ You can reach the [Image-View](Image-View) via
 
 ### Note:
 
-You can adjust photo quality/performance through **Big photo width/height** in the [Settings View](settings).
+(Since 0.5.1) You can adjust photo quality/performance through **Big photo width/height** in the [Settings View](settings).
 
 * Loading high resolution photos into [Image-View](Image-View) may need up to 1,5 seconds thus preventing fast swiping through the images.
 * APhotoManager can load precalculated downscaled mini-versions (a. k. a. thumbnails) which is much faster (< 0.1 seconds) so swiping is possible again.
