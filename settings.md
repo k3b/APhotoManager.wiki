@@ -26,6 +26,7 @@ You can reach the [Settings View](settings) via the **settings** menu of
 	* If the photo is bigger than **Big-photo-width-height-value** then it uses thumbnails to allow fast swiping.
 	* Thumbnails means memoryefficient, fast, but lower-quality.
 	* As soon as you zoom the full resolution image is loaded.
+* **Thumbnail folder** defines the filesystem's directory where precalculated-mini-images (thumbnails) are stored and loaded from.
 * **Report Folder** defines the filesystem's directory where [Bookmark files](Bookmarks) are stored and loaded from.
 
 ##Diagnostics
@@ -45,7 +46,6 @@ There are these diagnostics settings:
 * **LogCat Misc.**: If enabled: Writes infos about other components to logcat.
 * **Clear LogCat** clears the current logcat of the app.
 * **Save LogCat to file** writes the current logcat to a file.
-* **Enable Thumbnails Menus** (since 0.5.1) allow experimental Thumbnail operations through the context menu of the [Folder-Picker](Folder-Picker)
 
 See also
 
