@@ -2,8 +2,9 @@
 
 * TODO [#30 Add Bookmark support for folders and map-areas](https://github.com/k3b/APhotoManager/issues/26)
 
-## [v0.5.1.160712 (18)](https://github.com/k3b/APhotoManager/releases/tag/v0.5.1.160712)  available in [F-Droid app store](https://f-droid.org) soon
+## [v0.5.1.160712 (18)](https://github.com/k3b/APhotoManager/releases/tag/v0.5.1.160712)  available in [F-Droid app store](https://f-droid.org) since 2016-07-13
 
+* [#21](https://github.com/k3b/APhotoManager/issues/21) updated missing italian and japanese translations via crowdwin by "random_r" and "naofum".
 * [#54](https://github.com/k3b/APhotoManager/issues/54) replaced android-s mediaDB-thumbnails with Sergey Tarasevich's  Android-Universal-Image-Loader https://github.com/nostra13/Android-Universal-Image-Loader
 	* [Settings View](settings):  **Thumbnail folder** defines the filesystem's directory where precalculated-mini-images (thumbnails) are stored and loaded from.
 * [#53](https://github.com/k3b/APhotoManager/issues/53) performance/quality/thumbnail optimisation for [Image-View](Image-View) (improving [#10](https://github.com/k3b/APhotoManager/issues/10) and [#39](https://github.com/k3b/APhotoManager/issues/39))
