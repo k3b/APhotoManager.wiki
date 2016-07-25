@@ -2,6 +2,12 @@
 
 * TODO [#30 Add Bookmark support for folders and map-areas](https://github.com/k3b/APhotoManager/issues/26)
 
+## [0.5.2.160726 (19)](https://github.com/k3b/APhotoManager/releases/tag/v0.5.2.160726)  available in [F-Droid app store](https://f-droid.org) soon
+
+* fixed compatibility issues with android 4.0 (version 14 and 15)
+* [#55](https://github.com/k3b/APhotoManager/issues/55) fixed orientation problem in imageview
+* updated lib PhotoView to com.github.k3b:PhotoView:v1.2.6.k3b-5-SNAPSHOT
+
 ## [v0.5.1.160712 (18)](https://github.com/k3b/APhotoManager/releases/tag/v0.5.1.160712)  available in [F-Droid app store](https://f-droid.org) since 2016-07-13
 
 * [#21](https://github.com/k3b/APhotoManager/issues/21) updated missing italian and japanese translations via crowdwin by "random_r" and "naofum".
