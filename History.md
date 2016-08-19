@@ -1,6 +1,10 @@
 ## some future version ? (not released yet)
 
 * TODO [#30 Add Bookmark support for folders and map-areas](https://github.com/k3b/APhotoManager/issues/26)
+* [#21 additional languages](https://github.com/k3b/APhotoManager/issues/21) added polish translation by "Maselkowicz".
+* [#58](https://github.com/k3b/APhotoManager/issues/58) Open APhotoManager-s APhotoMap when some app wants to open online map like https://maps.google.com/
+* [#60](https://github.com/k3b/APhotoManager/issues/60) Add support for org.mapsforge offline maps
+* [#59](https://github.com/k3b/APhotoManager/issues/59) Update to osmdroid-5.2 not possible. Fix merged into  osmdroid-5.2 
 
 ## [0.5.2.160726 (19)](https://github.com/k3b/APhotoManager/releases/tag/v0.5.2.160726)  available in [F-Droid app store](https://f-droid.org) soon
 
