@@ -1,7 +1,8 @@
 You can reach the [Image-View](Image-View) via
-
 * [Gallery-View](Gallery-View): taping a photo
 * [Gallery-View](Gallery-View) in multi selection mode: long taping a photo
+* [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)'s contextmenu by long tapping a marker and selecting menu **"Show Photo(s)"**.
+* [Folder- or Date-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker)'s contextmenu by long tapping a folder and selecting menu **"Show Photo(s)"**.
 * **android filemanager** or **android gallery** if you open/view/send/send_to an image from there.
 
 ## Features:
@@ -23,7 +24,7 @@ You can reach the [Image-View](Image-View) via
 * menu command **view in external geo app** : open a chooser for geo-apps (i.e. an app that understands "view geo:-uri" with the geo-info of the current photo like googlemaps, navigation-app, ...)
 * the actionbar is automatically hidden after a short time if the screen is not touched.
 	* Note: You can change this time through **Auto Hide Actionbar after millisecs** in the [Settings View](settings). "0" means do not hide.
-
+	
 ### Note:
 
 (Since 0.5.1) You can adjust photo quality/performance through **Big photo width/height** in the [Settings View](settings).

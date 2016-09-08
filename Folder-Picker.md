@@ -25,6 +25,7 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
   * and a photo belonging to the folder is displayed in the lower right corner.
 * If you long tap on a (sub)folder in the **list** or a button in the **path bar** you get a context menu for the folder
   * **Create Folder** to create a folder when copying/moving files.
+  * **"Show Photo(s)"** opens the [Image-View](Image-View) filtered by selected folder (or date)
   * **"Show in new Gallery"** opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) filtered by selected folder (or date)
   * **Details** (since 0.5.0): show infos about the selected folders: Number of photo-files/ Megabytes.
 * The "Ok" button takes the current folder-path and updates the caller:

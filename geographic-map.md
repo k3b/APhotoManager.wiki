@@ -22,6 +22,7 @@ You can reach the [Geographic-Map](Geographic-Map) via
 * If you tap on a marker the marker becomes **red** to indicate current selection and a photo belonging to the marker is displayed in the lower right corner.
 * Tap on the photo to hide it.
 * if you **long-tap on a marker** you get a context menu to
+	* **"Show Photo(s)"** opens the [Image-View](Image-View) filtered by lat/lon of selected marker
 	* **"Show in new Gallery"** opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) instance filtered by lat/lon of selected marker
 	* to **zoom to fit** the area of the current marker.
 	* to open location of current selected photo "in external geo app" (i.e. open with an app that understands "view geo:-uri" like googlemaps, navigation-app, ...)
