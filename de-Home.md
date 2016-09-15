@@ -1,18 +1,21 @@
 <h1>A Photo Manager</h1>
 mit &#39;A Photo Map&#39; und &#39;AndroFotoFinder&#39;
 
-App and internet homepage available in these languages:<ul>
-		<li>
-<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de<img alt="Homepage de" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_de.png"></img></a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/home"   >en<img alt="Homepage en" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_en.png"></img></a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr<img alt="Homepage fr" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_fr.png"></img></a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it<img alt="Homepage it" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_it.png"></img></a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja<img alt="Homepage ja" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ja.png"></img></a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro<img alt="Homepage ro" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ro.png"></img></a>
-		<li><a href="https://github.com/k3b/APhotoManager/issues/21">Help us to translate into other languages.</a></li>
-		</ul>
+Android [Gallery App](https://github.com/k3b/APhotoManager/wiki/Gallery-View) zur Verwaltung 
+lokaler Bildersammlungen: suchen und anzeigen (auch per [Landkarte](https://github.com/k3b/APhotoManager/wiki/geographic-map)), 
+sortieren, kopieren, löschen, senden, ändern von gps exif daten, ... .
 
+## Merkmale
+
+* Frei, opensource, keine Werbung, download per [f-droid](https://f-droid.org/).
+* Geotagging und Anzeige der Bilder per [Landkarte](https://github.com/k3b/APhotoManager/wiki/geographic-map)  aus [openstreetmap](http://www.openstreetmap.org)
+* Eingebaute Dateiverwaltung für Bilder: filtern, sorieren, anzeigen, kopieren, löschen, senden, gps exif daten ändern, ... .
+* Schnelle [Suche und Filterung](https://github.com/k3b/APhotoManager/wiki/Filter-View) der Bilder per Datei(unter)ordner, Datum und/oder Landkarte.
+* [Übersetzungen](https://crowdin.com/project/AndroFotoFinder): &nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;nl,&nbsp;pl,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>
+	* [![Crowdin](https://d322cqt584bo4o.cloudfront.net/androFotoFinder/localized.svg)](https://crowdin.com/project/androFotoFinder)<a href="https://github.com/k3b/APhotoManager/issues/21">Help us to translate into other languages.</a>
+	
 ---
+
   <br />Merkmale:
   <ul>
     <li>verwaltet große Bildersammlungen (15000+ Bilder in 1000+ Ordnern)</li>
@@ -56,3 +59,4 @@ App and internet homepage available in these languages:<ul>
     </li>
   </ul>
   <br />
+ 

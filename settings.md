@@ -12,6 +12,8 @@ You can reach the [Settings View](settings) via the **settings** menu of
 
 * **Language**: Allows to set gui language. Default is (device language).
 * **Clear Multi-Selection**: If checked [multi selection mode](Gallery-View#Multiselection) in [Gallery-View](Gallery-View) is canceled after a command from Actionbar or Menu
+* **Use Mapsforge offline map**: if checked use [mapsforge offline map data](https://github.com/k3b/APhotoManager/wiki/geographic-map#mapsforge) else use cached online data.
+* **Mapsforge offline Folder**: Where [mapsforge offline map data](https://github.com/k3b/APhotoManager/wiki/geographic-map#mapsforge) is loaded from. 
 * **Max. Sel-Markers in Map**: The maximum number of **Blue selection markers** in the [Geographic-Map](geographic-map).
 	* Note: This value is limited for performance/memory reason.
 * History Settings for the **Set geo** command available in [Gallery-View](Gallery-View) and [Image-View](Image-View)
@@ -20,6 +22,8 @@ You can reach the [Settings View](settings) via the **settings** menu of
     * **Set Geo History File**: The file where the geo-pick history ist stored.
 * **Slide Show Interval in millisecs**: defines the [Image-View's](Image-View) timing of menu command **slideshow**
 * **Auto Hide Actionbar after millisecs**: After this time the actionbar of the [Image-View](Image-View) is automaticaly hidden. "0" means do not hide.
+* **Use local *.map Map Files**: If checked use the downloaded mapsforge [offline mapfiles](http://download.mapsforge.org/). If not checked use (cached) openstreetmap online tiles.
+* **Map Files Folder** defines the filesystem's directory where downloaded mapsforge [offline mapfiles](http://download.mapsforge.org/) are loaded from.
 * **Big photo width/height** optimisation for [Image-View](Image-View) (since 0.5.1)
 	* loding [#10 high resolution photos](https://github.com/k3b/APhotoManager/issues/10) into [Image-View](Image-View) may need up to 1,5 seconds thus preventing fast swiping through the images.
 	* APhotoManager can load precalculated downscaled mini-versions (a. k. a. thumbnails) which is much faster (< 0.1 seconds) so swiping is possible again.

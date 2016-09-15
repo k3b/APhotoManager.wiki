@@ -1,26 +1,28 @@
 # ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png) "A Photo Manager" with "A Photo Map", AndroFotoFinder
 
-Free Android App to manage local photos: geo map, find, sort, view, copy, delete, set gps exif data, send, ... .
+Enhanced Android [Gallery App](https://github.com/k3b/APhotoManager/wiki/Gallery-View) to manage local photos: [geo map](https://github.com/k3b/APhotoManager/wiki/geographic-map), 
+find, sort, view, copy, delete, set gps exif data, send, ... .
 
 ## Features
 
-**Help wanted for further [Translations](https://crowdin.com/project/AndroFotoFinder)**
-
-* Enhanced android [Gallery app](https://github.com/k3b/APhotoManager/wiki/Gallery-View) with map support for local images on [f-droid](https://f-droid.org/)
-* Shows photos in a [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) from [openstreetmap](http://www.openstreetmap.org)
+* Free, opensource, no adds, no user tracking, available on [f-droid](https://f-droid.org/)
+* Geotagging: Shows photos in a [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) from [openstreetmap](http://www.openstreetmap.org)
 * Buildin file manager for photos: find, sort, view, copy, delete, Show in map, set gps exif data, send, ... .
-* Fast find local photos by (sub-)folder, date and/or geographic map.
-* [Translations](https://crowdin.com/project/AndroFotoFinder): &nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/de-home">german<img alt="Homepage de" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_de.png"></img></a>,&nbsp; <a href="https://github.com/k3b/APhotoManager/wiki/home"   >english<img alt="Homepage en" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_en.png"></img></a>,&nbsp; <a href="https://github.com/k3b/APhotoManager/wiki/fr-home">french<img alt="Homepage fr" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_fr.png"></img></a>,&nbsp; <a href="https://github.com/k3b/APhotoManager/wiki/ja-home">japanese<img alt="Homepage ja" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ja.png"></img></a>,&nbsp; <a href="https://github.com/k3b/APhotoManager/wiki/ro-home">romanian<img alt="Homepage ro" src="https://github.com/k3b/APhotoManager/blob/FDroid/wiki/png/lan_ro.png"></img></a>
+* Fast [find](https://github.com/k3b/APhotoManager/wiki/Filter-View) local photos by (sub-)folder, date and/or geographic map.
+* [Translations](https://crowdin.com/project/AndroFotoFinder): &nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;nl,&nbsp;pl,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>
+	* [![Crowdin](https://d322cqt584bo4o.cloudfront.net/androFotoFinder/localized.svg)](https://crowdin.com/project/androFotoFinder)<a href="https://github.com/k3b/APhotoManager/issues/21">Help us to translate into other languages.</a>
+		
+---
 
 * Can handle big image collections (15000+ images in 1000+ folders)
-* Uses Android's image content-provider. No initial image scan neccessary.
+* Can be uses without big upfront image scan. 
 * The [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View) can find images via
     * folder (with hierarchical [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker)). 
 		* Non-relevant folders are hidden from folder picker (i.e. they have no images inside) .
     * wildcards that match folder/filename
     * date
     * area in [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) (if image has GPS Exif info)
-	* Searchcriteria can be saved to and later be retrieved from [Bookmarks](Bookmarks).
+	* Searchcriteria can be saved to and later be retrieved from [Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks).
 * Show results in a scrollable [gallery view](https://github.com/k3b/APhotoManager/wiki/Gallery-View) with 
 	* support for multiple photo selection
 	* file operations copy, move, delete, share, show in map, set geo
@@ -33,7 +35,8 @@ Free Android App to manage local photos: geo map, find, sort, view, copy, delete
 * The [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) 
     * shows markers at places where photos were taken.
 	* can be opened as a map-viewer from any app that support "geo:"-uri-s 
-	* can be opened as a "geo:" picker to select a location from a map or photo 
+	* can be opened as a "geo:" picker to select a location from a map or photo
+	* can open and show *.gpx and *.kml files.
 * File operations 
 	* will also update Android's image content-provider-database
 	* update xmp-sidecar-files

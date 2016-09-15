@@ -39,6 +39,32 @@ You can reach the [Geographic-Map](Geographic-Map) via
   * purpose: Filter the photos that are visible in the map.
   * if [Geographic-Map](geographic-map) is started without [intent-extra-de.k3b.extra.FILTER parameter](intentapi#filter) the map uses the last used filter.
 
+## <a name='mapsforge'>Map data: Cached online versus Mapsforge offline</a>
+  
+Until version 0.5.2 the map data always came from **cached online**: map data was loaded on demand from the internet and locally stored (cached).
+If the cache data became to large (depending on available momory between 5 and 50 Megabytes) or to old the least used cache-data was discarded making room for new data. 
+Disadvantage: When your device is offline (not connected to the internet) you can only view map areas 
+that is currently in the cache.
+
+Since Version 0.5.3 Map data can come form two or more locally stored **mapsforge-offline** files instead. 
+One mapsforge *.map Mapfile contain all data for a certain area in a highly compressed format. The size of a *.map file depends on the covered area
+and how much detail is in the data. 
+
+* world.map 3.1 Megabyte contain only ultra low detail coast line data needed to diplay water/land of the whole world
+* germany.map 1.6 Gigabyte ulta high detail data of germany (including single houses with their housenumbers). I also use this file for geocaching, because it is much more detailed than the available online map data.
+* greece.map 89 Megabyte low detail data of greece (down to cities with main streets. No houses or small streets)
+ 
+You have to generate maps on your pc or you can download pregenerated *.map files from the internet (i.e. from http://download.mapsforge.org/maps/)
+For more details see https://github.com/mapsforge/mapsforge/blob/master/docs/
+
+If you want to use the mapsforge modul 
+
+* you have to store the *.map file in the [Settings View](settings) **Mapsforge offline Folder** and 
+* check [Settings View](settings) **Use Mapsforge offline map**.
+* you should have at least **world.map** plus any area where you have interest in.
+
+Unchecking **Use Mapsforge offline map** reverts to "cached online" mode.
+  
 ## <a name='picker'>"geo:" picker</a>
 
 If you use the Geographic-Map as a ["geo:" picker](https://github.com/k3b/APhotoManager/wiki/geographic-map#picker) you can
