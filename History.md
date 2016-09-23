@@ -4,13 +4,18 @@
 
 * TODO [#30 Add Bookmark support for folders and map-areas](https://github.com/k3b/APhotoManager/issues/26)
 
-* [#61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint does not work
+* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
+
+
+
+* [#64](https://github.com/k3b/APhotoManager/issues/64) : Image edit whithout app choser. After image edit rescan file
 * [#60](https://github.com/k3b/APhotoManager/issues/60) Add support for org.mapsforge offline maps
 * [#62](https://github.com/k3b/APhotoManager/issues/62) Added support to display *.gpx and *.kml files as blue markers with popupBubble in map
 * [#63](https://github.com/k3b/APhotoManager/issues/63) contextmenu **"Show Photo(s)"** in [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) and [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker) opens [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View).
-* [#21 additional languages](https://github.com/k3b/APhotoManager/issues/21) added polish translation by "Maselkowicz" updated dutch translations by keunes.
+* [#21 additional languages](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com: polish translation by "Maselkowicz". Updates:  Italian by "random_r", Japanese by "naofum",Dutch by keunes
 * [#58](https://github.com/k3b/APhotoManager/issues/58) Open APhotoManager-s APhotoMap when some app wants to open online map like https://maps.google.com/
 * fix: removed unneeded permissions ACCESS_FINE_LOCATION&ACCESS_COARSE_LOCATION inherited from a lib
+* [#59](https://github.com/k3b/APhotoManager/issues/59) upgrade to osmdroid-5.4 that solves Flickering markers when moving map viewport.
 
 see also https://github.com/k3b/APhotoManager/milestone/10
 
