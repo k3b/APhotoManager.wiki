@@ -6,7 +6,11 @@
 
 * [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 
+* [Sub project in progess #25](https://github.com/k3b/APhotoManager/issues/25) add tag support
+* Fix: Missing clipboard cut/copy support for some edit fields on small screen
+* Bugfix [#71](https://github.com/k3b/APhotoManager/issues/71) : Nullpointer exception on image details of whatsapp photo
 
+## [0.5.3.160927 (21)](https://github.com/k3b/APhotoManager/releases/tag/v0.5.3.160927) available in [F-Droid app store](https://f-droid.org) since 2016-09-28
 
 * [#64](https://github.com/k3b/APhotoManager/issues/64) : Image edit whithout app choser. After image edit rescan file
 * [#60](https://github.com/k3b/APhotoManager/issues/60) Add support for org.mapsforge offline maps
@@ -19,7 +23,7 @@
 
 see also https://github.com/k3b/APhotoManager/milestone/10
 
-## [0.5.2.160726 (19)](https://github.com/k3b/APhotoManager/releases/tag/v0.5.2.160726)  available in [F-Droid app store](https://f-droid.org) soon
+## [0.5.2.160726 (19)](https://github.com/k3b/APhotoManager/releases/tag/v0.5.2.160726) available in [F-Droid app store](https://f-droid.org) since 2016-07-29
 
 * fixed compatibility issues with android 4.0 (version 14 and 15)
 * [#55](https://github.com/k3b/APhotoManager/issues/55) fixed orientation problem in imageview
