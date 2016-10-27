@@ -6,9 +6,14 @@
 
 * [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 
+
 * [Sub project in progess #25](https://github.com/k3b/APhotoManager/issues/25) add tag support
-* Fix: Missing clipboard cut/copy support for some edit fields on small screen
+
+* Improvement in [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View): Actionbar icons for cancel/clear/ok instead of pushbuttons that are hidden, when Soft-Keyboard pop-s up
+* Bugfix: Missing clipboard cut/copy support for some edit fields on small screen
 * Bugfix [#71](https://github.com/k3b/APhotoManager/issues/71) : Nullpointer exception on image details of whatsapp photo
+* Bugfix [#73](https://github.com/k3b/APhotoManager/issues/73) : Fix Settings NumberFormatException
+* Bugfix delete multible sometimes did not work anymore
 
 ## [0.5.3.160927 (21)](https://github.com/k3b/APhotoManager/releases/tag/v0.5.3.160927) available in [F-Droid app store](https://f-droid.org) since 2016-09-28
 

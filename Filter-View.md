@@ -27,10 +27,10 @@ You can reach the [Filter-View](Filter-View) via
 	* you can pick a geo area through the [Geographic-Map](Geographic-Map) with the "..." button. 
 	* you can enter a start and/or a end valus in decimal degrees format.
 	* negagive values indicate latitude south or longitude "west".
-* The "Ok" button takes the current filter and updates the caller:
+* ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) or "Ok" button takes the current filter and updates the caller:
   * [Gallery-View](Gallery-View): to update which photos are visible.
-* The "Cancel" button or the back button closes the picker without affecting [Gallery-View](Gallery-View).
-* The "Clear Filter" sets all filter fields to empty which means "no filter".
+* ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_cancel.png) or "Cancel" button or the back button closes the picker without affecting [Gallery-View](Gallery-View).
+* ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_undo.png) or "Delete/Clear Filter" sets all filter fields to empty which means "no filter".
 
 Each field in the [Filter-View](Filter-View) corresponds to a field of [EXTRA de.k3b.extra.FILTER](intentapi#filter) of the [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi).
 
