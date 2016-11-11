@@ -2,14 +2,17 @@
 
 ## some future version ? (not released yet)
 
-* TODO [#30 Add Bookmark support for folders and map-areas](https://github.com/k3b/APhotoManager/issues/26)
-
 * [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 
 
 * [Sub project in progess #25](https://github.com/k3b/APhotoManager/issues/25) add tag support
 
-* Improvement in [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View): Actionbar icons for cancel/clear/ok instead of pushbuttons that are hidden, when Soft-Keyboard pop-s up
+
+## [v0.5.4.161111 (22) Bugfixes](https://github.com/k3b/APhotoManager/releases/tag/v0.5.4.161111)  f-droid release in progress
+
+* Minor improvement in [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View): 
+  * Actionbar icons for cancel/clear/ok instead of pushbuttons that are hidden, when Soft-Keyboard pop-s up
+  * Path-field: automatic adding sql wildcard "%" if path does not contain path delimiter "/" or wildcard "%"
 * Bugfix: Missing clipboard cut/copy support for some edit fields on small screen
 * Bugfix [#71](https://github.com/k3b/APhotoManager/issues/71) : Nullpointer exception on image details of whatsapp photo
 * Bugfix [#73](https://github.com/k3b/APhotoManager/issues/73) : Fix Settings NumberFormatException
