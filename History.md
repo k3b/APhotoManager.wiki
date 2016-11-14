@@ -8,7 +8,7 @@
 * [Sub project in progess #25](https://github.com/k3b/APhotoManager/issues/25) add tag support
 
 
-## [v0.5.4.161111 (22) Bugfixes](https://github.com/k3b/APhotoManager/releases/tag/v0.5.4.161111)  f-droid release in progress
+## [v0.5.4.161112 (23) Bugfixes](https://github.com/k3b/APhotoManager/releases/tag/v0.5.4.161112)  f-droid release in progress
 
 * Minor improvement in [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View): 
   * Actionbar icons for cancel/clear/ok instead of pushbuttons that are hidden, when Soft-Keyboard pop-s up
