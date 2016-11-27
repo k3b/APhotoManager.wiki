@@ -35,13 +35,12 @@ pl,&nbsp;
     <a href="https://github.com/k3b/APhotoManager/wiki/Image-View"> Photo-détail-vue </a> avec
       <ul>
         <li> glisser pour aller à l'image suivante / précédente </li>
-        <li> les opérations de fichiers: copier, déplacer, supprimer, renommer, partagez </li>
+        <li> Les opérations de fichiers: Copier, Déplacer, Supprimer, Renommer, Partagez </li>
       </ul>
     </li>
     <li> Le
-    <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map"> carte géographique </a> montre marqueurs à des endroits où les photos
-    ont été prises </li>
-    <li> Opérations sur les fichiers
+    <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map"> La carte géographique </a> affiche des marqueurs aux endroits où les photos ont été prises.</li>
+    <li> Opérations sur les fichiers:
       <ul>
         <li> Mis à jour la base de données image de fournisseur de contenu d'Android </li>
         <li> Préserve la date des fichiers si la version installée d&#39;Android le permet.</li>
