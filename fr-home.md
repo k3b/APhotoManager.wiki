@@ -28,7 +28,7 @@ pl,&nbsp;
         <li> jokers qui correspondent dossier / nom de fichier </li>
         <li> Date </li>
         <li> zone
-        <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map"> carte géographique </a> (si l'image a des infos Exif GPS) </li>	  
+        <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map"> carte géographique </a> (si l'image a des informations Exif GPS) </li>	  
       </ul>
     </li>
     <li> Afficher le résultat dans un défilement 
@@ -38,8 +38,7 @@ pl,&nbsp;
         <li> Les opérations de fichiers: Copier, Déplacer, Supprimer, Renommer, Partagez </li>
       </ul>
     </li>
-    <li> Le
-    <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map"> La carte géographique </a> affiche des marqueurs aux endroits où les photos ont été prises.</li>
+    <li> La <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map"> carte géographique </a> affiche des marqueurs aux endroits où les photos ont été prises.</li>
     <li> Opérations sur les fichiers:
       <ul>
         <li> Mis à jour la base de données image de fournisseur de contenu d'Android </li>
