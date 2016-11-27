@@ -41,8 +41,8 @@ pl,&nbsp;
     <li> La <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map"> carte géographique </a> affiche des marqueurs aux endroits où les photos ont été prises.</li>
     <li> Opérations sur les fichiers:
       <ul>
-        <li> Mis à jour la base de données image de fournisseur de contenu d'Android </li>
-        <li> Préserve la date des fichiers si la version installée d&#39;Android le permet.</li>
+        <li> Mis à jour de la base de données des images du fournisseur de contenu Android </li>
+        <li> Préserve la date des fichiers si la version d&#39;Android installée le permet.</li>
         <li> Les fichiers XMP sidecar ce tiennent à jour </li> 		
       </ul>
     </li>
