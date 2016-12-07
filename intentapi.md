@@ -6,9 +6,14 @@ Other Android apps can use parts of "a Photo Manager" throught the "Intent api".
   * if mimeType="image/*" and uri starts with "content:/external/images/media/"
 * view/send/sendto a geo-position in a [Geografic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
   * if uri starts with "geo:"
-* **pick a geo-position** from a [Geografic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) or from a photo that contain geo information
+* **pick a geo-position** from a [Geografic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) or from "a photo that contain geo information"
+  * action="PICK"
   * if input-intent-uri starts with "geo:"
   * returns null (cancel) or intent with geo-uri for the selected posion in the callers onActivityResult()
+* **pick an image** from [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View)
+  * action="PICK" or "GET_CONTENT"
+  * if mimeType="image/*" 
+  * returns null (cancel) or intent with content-uri for the selected photo in the callers onActivityResult()
 
 ## <a name='uri'>Uri formats</a>
   

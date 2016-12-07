@@ -4,6 +4,9 @@ You can reach the [Gallery-View](Gallery-View) via
 * the [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)'s contextmenu by long tapping a marker and selecting menu "Show in new Gallery".
 * the [Folder- or Date-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker)'s contextmenu by long tapping a folder and selecting menu "Show in new Gallery".
 * the [Image-View](Image-View)'s menu "Show in new Gallery"
+* the "location picker" in the [Filter-View](Filter-View) (gallery as "Pick Geo from Photo")
+* from any app that support [PICK intents with "geo:"- uris](https://github.com/k3b/APhotoManager/wiki/intentapi)  (gallery as "Pick Geo from Photo")
+* from any app that wants to pick image [PICK/GET_CONTENT intents with mimeType="image/ *"- uris](https://github.com/k3b/APhotoManager/wiki/intentapi) (gallery as "Pick Photo")
 
 Note: [Gallery-View](Gallery-View) is started with the [last used filter-settings](Gallery-View#CurrentSet) if it was started without [intent-extra-de.k3b.extra.FILTER parameter](intentapi#filter) .
 
@@ -91,11 +94,13 @@ The [Gallery-View](Gallery-View) has these elements:
         * Note: Green Markers are hidden in this mode.
 	* the **set geo** menu allows you to change the photos geo location (latitude/longitude).
 	    * The previous geo-picks for "Set Geo" are shown as blue markers if you select the geo from a map.
-	    * Note: You can change size and filename of the history through **Set Geo History XXX** in the [Settings View](settings).
+	    * Note: You can change size and filename of the previous-geo-picks-history through **Set Geo History XXX** in the [Settings View](settings).
     * you can send/share the selected photos via the share symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_share.png).
         * if you have installed [k3b's ToGoZip](https://f-droid.org/wiki/page/de.k3b.android.toGoZip) ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/app/src/main/res/drawable-mdpi/ic_launcher.png): Add the photo to a zip file
         * other options are: send photo(s) via bluetooth or mail
-	* the **Start Media Scanner** asks for folder where the media scanner should (re-)scan *.jpg and *.jpeg files
+	* the **Start Media Scanner** asks for folder where the the "Media-Scanner" should (re-)scan *.jpg and *.jpeg files
+		* if the is a ".nomedia" file in the scan start directory this file is removed.
+		* The internal scanner is blocked while android system Media Scanner is active to avoid conflicts/inconsistent data.
 
 Note: If you have checked **Clear Multi-Selection** in the [Settings View](settings) the [multi selection mode](Gallery-View#Multiselection) is cancled after a command from Actionbar or Menu.
 		
@@ -104,7 +109,7 @@ Note: If you have checked **Clear Multi-Selection** in the [Settings View](setti
 ## <a name='api'>Intent-API</a>
 
 * action=VIEW/SEND/SENDTO
-	* mime="image/*"
+	* mime="image/ *"
 	* data=file:{xxx} or extra [android.intent.extra.STREAM]=file:{xxx}
 	  * opens [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) with pathfilter={xxx} if {xxx} is not an image file
 	  * examle file:*kreta*
@@ -113,7 +118,14 @@ Note: If you have checked **Clear Multi-Selection** in the [Settings View](setti
 	* optional extra [de.k3b.extra.FILTER](intentapi#filter) to define which data is visible
 	* optional extra [de.k3b.extra.SQL string string](intentapi#EXTRA_SQL) to define which data is visible
 	* optional extra [de.k3b.extra.SELECTED_ITEMS string](intentapi#SelectedItems) to define the [selected items](Gallery-View#Multiselection)
-
+* action=PICK/GET_CONTENT
+	* mime="image/ *"
+		* opens [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) as a **photo picker** for other apps.
+	    * returns null (cancel) or intent with content-uri for the selected photo in the callers onActivityResult()
+* action=PICK
+	* data=geo: .... 
+		* opens [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) as a " **pick geo** from photo".
+	    * returns null (cancel) or intent with geo-uri for the selected posion in the callers onActivityResult()
 See also
 
 * [Issues related to gallery](https://github.com/k3b/APhotoManager/labels/mod%20gallery)	

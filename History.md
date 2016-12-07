@@ -7,6 +7,15 @@
 
 * [Sub project in progess #25](https://github.com/k3b/APhotoManager/issues/25) add tag support
 
+* [#7](https://github.com/k3b/APhotoManager/issues/7) Implement picker via gallery with ACTION_GET_CONTENT / ACTION_PICK
+  * you can use APhotoManager as an image picker
+  * **Set Geo**: beside picking picking the pos from a map you can also **Pick Geo from Photo**. 
+* fix: pick geo via map with no initial value: use last used value as default for current
+* Exif-Details-View: sorted, more attributes, xmp-sidecarfile-attributes.
+* [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker) Hidden Folders are now displayed as "[...]" 
+* [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker) Hidden Folders that can be unhidden by media scanner are now displayed as "*[...]" 
+* [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker) added to contextmenu **Hide Images**: Make all images below this folder invisible 
+* [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) contextmenu **Start Media Scanner**: removes ".nomedia" file to allow "unhide" from "*[...]" folder
 
 ## [v0.5.4.161112 (23) Bugfixes](https://github.com/k3b/APhotoManager/releases/tag/v0.5.4.161112)  f-droid release in progress
 

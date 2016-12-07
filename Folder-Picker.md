@@ -16,7 +16,10 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
 
 ## Features:
 
-* The numers in the names indicates how many folders/photos belong to the item. Example _"AgiosNicolaus (2):(33+15)"_ has the following meaning:
+* Foldernames surrounded by [...] are **hidden folders** (i.e. contain a ".nomedia" file or folder name starts with ".").
+  * you can move or copy images here but images in hidden folders will not be visible in the gallery.
+  * when you "scan media" on a "*[...]" folder this folder will be unhidden. 
+* The numers behind the folder-names indicate how many sub-folders/photos belong to the folder. Example _"AgiosNicolaus (2):(33+15)"_ has the following meaning:
   * "(2)" The folder "AgiosNicolaus" has 2 subfolders with images
   * ":(33+15)" The folder "AgiosNicolaus" contains 33 photos and subfolders of it contain +15 photos.
 * If you tap on a (sub)folder in the **list** or a button in the **path bar** 
@@ -28,6 +31,12 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
   * **"Show Photo(s)"** opens the [Image-View](Image-View) filtered by selected folder (or date)
   * **"Show in new Gallery"** opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) filtered by selected folder (or date)
   * **Details** (since 0.5.0): show infos about the selected folders: Number of photo-files/ Megabytes.
+  * **Repair duplicates** : The gallery may show identical images at different folders. This command will try to fix this type of problem. (only visible when the folder is a sym-link-folder which should not be in the media db)
+    * Example: the media db may contain /storage/sdcard0/hello.jpg and /mnt/sd/hello.jpg which are physically the same jpg.
+  * **Hide Images**: Make all images and video below this folder invisible: Remove files from media-db and add ".nomedia" file that prevents the media scanner from re-adding them.
+    * the hidden folder will be displayed as "*[...]"
+	* Hide is blocked while Media Scanner is active to avoid conflicts/inconsistent data.
+	* you can undo this via the **Media Scanner** menu in the gallery
 * The "Ok" button takes the current folder-path and updates the caller:
   * [Gallery-View](Gallery-View): to update which photos are visible.
   * [Filter-View](Filter-View): set the path value.
