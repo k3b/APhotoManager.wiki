@@ -99,7 +99,7 @@ The [Gallery-View](Gallery-View) has these elements:
         * if you have installed [k3b's ToGoZip](https://f-droid.org/wiki/page/de.k3b.android.toGoZip) ![](https://raw.githubusercontent.com/k3b/ToGoZip/master/app/src/main/res/drawable-mdpi/ic_launcher.png): Add the photo to a zip file
         * other options are: send photo(s) via bluetooth or mail
 	* the **Start Media Scanner** asks for folder where the the "Media-Scanner" should (re-)scan *.jpg and *.jpeg files
-		* if the is a ".nomedia" file in the scan start directory this file is removed.
+		* if there is a ".nomedia" file in the scan-start-directory this file is removed so that the android media scanner can find this directory.
 		* The internal scanner is blocked while android system Media Scanner is active to avoid conflicts/inconsistent data.
 
 Note: If you have checked **Clear Multi-Selection** in the [Settings View](settings) the [multi selection mode](Gallery-View#Multiselection) is cancled after a command from Actionbar or Menu.
