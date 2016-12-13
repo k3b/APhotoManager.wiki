@@ -12,7 +12,7 @@ English:
 * [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi)
 * [History](https://github.com/k3b/APhotoManager/wiki/History)
 * Howtos
-  * [geotag-multible-photos](https://github.com/k3b/APhotoManager/wiki/Howto-geotag-multible-photos
+  * [geotag-multible-photos](https://github.com/k3b/APhotoManager/wiki/Howto-geotag-multible-photos)
 
 )
 
