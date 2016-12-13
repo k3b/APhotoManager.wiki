@@ -14,8 +14,6 @@ English:
 * Howtos
   * [geotag-multible-photos](https://github.com/k3b/APhotoManager/wiki/Howto-geotag-multible-photos)
 
-)
-
 ro romanian Român
 
 * [Acasa](https://github.com/k3b/APhotoManager/wiki/ro-Home)
