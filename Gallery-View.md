@@ -1,3 +1,7 @@
+The [Gallery-View](Gallery-View) shows several miniatur images of the [current photos](Gallery-View#CurrentSet).
+From here you can [view an image](Image-View) or enter [Multiselction mode](Gallery-View#Multiselection) to process
+one or more images (copy, delete, send, set-Geo, ...)
+
 You can reach the [Gallery-View](Gallery-View) via
 
 * opening from android-s app manager
@@ -8,7 +12,7 @@ You can reach the [Gallery-View](Gallery-View) via
 * from any app that support [PICK intents with "geo:"- uris](https://github.com/k3b/APhotoManager/wiki/intentapi)  (gallery as "Pick Geo from Photo")
 * from any app that wants to pick image [PICK/GET_CONTENT intents with mimeType="image/ *"- uris](https://github.com/k3b/APhotoManager/wiki/intentapi) (gallery as "Pick Photo")
 
-Note: [Gallery-View](Gallery-View) is started with the [last used filter-settings](Gallery-View#CurrentSet) if it was started without [intent-extra-de.k3b.extra.FILTER parameter](intentapi#filter) .
+Note: [Gallery-View](Gallery-View) is started with the [last used filter-settings](Gallery-View#CurrentSet) if it was started without [intent-extra-de.k3b.extra.FILTER parameter](intentapi#filter) and without [de.k3b.extra.SQL string string](intentapi#EXTRA_SQL).
 
 The [Gallery-View](Gallery-View) show photos in a scrollable view:
 

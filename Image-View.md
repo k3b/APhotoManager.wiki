@@ -1,3 +1,6 @@
+The [Image-View](Image-View) shows one photo.
+From here you can process the image (zoom, copy, delete, send, set-Geo, ...) or swipe to next/previous photo.
+
 You can reach the [Image-View](Image-View) via
 * [Gallery-View](Gallery-View): taping a photo
 * [Gallery-View](Gallery-View) in multi selection mode: long taping a photo
