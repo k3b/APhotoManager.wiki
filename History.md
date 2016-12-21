@@ -7,6 +7,9 @@
 
 * [Sub project in progess #25](https://github.com/k3b/APhotoManager/issues/25) add tag support
 
+
+## [v0.5.5.161220 (24) Image Picker](https://github.com/k3b/APhotoManager/releases/tag/v0.5.5.161220) available in [F-Droid app store](https://f-droid.org) since 2016-12-21
+
 * [#7](https://github.com/k3b/APhotoManager/issues/7) Implement picker via gallery with ACTION_GET_CONTENT / ACTION_PICK
   * you can use APhotoManager as an image picker
   * **Set Geo**: beside picking picking the pos from a map you can also **Pick Geo from Photo**. 
@@ -17,7 +20,7 @@
 * [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker) added to contextmenu **Hide Images**: Make all images below this folder invisible 
 * [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) contextmenu **Start Media Scanner**: removes ".nomedia" file to allow "unhide" from "*[...]" folder
 
-## [v0.5.4.161112 (23) Bugfixes](https://github.com/k3b/APhotoManager/releases/tag/v0.5.4.161112)  f-droid release in progress
+## [v0.5.4.161112 (23) Bugfixes](https://github.com/k3b/APhotoManager/releases/tag/v0.5.4.161112) available in [F-Droid app store](https://f-droid.org) since november 2016
 
 * Minor improvement in [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View): 
   * Actionbar icons for cancel/clear/ok instead of pushbuttons that are hidden, when Soft-Keyboard pop-s up
