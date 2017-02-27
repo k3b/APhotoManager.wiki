@@ -6,6 +6,7 @@ English:
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
 * [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
 * [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
+* [Tags](https://github.com/k3b/APhotoManager/wiki/Tags)
 * [Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
 * [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker)
 * [Settings](https://github.com/k3b/APhotoManager/wiki/settings)
