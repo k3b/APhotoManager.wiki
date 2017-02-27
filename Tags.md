@@ -1,7 +1,7 @@
 Tags are a powerful tool to find and group photos. 
 
 Example: Show all photos 
-of *peter* at a *harbour" at *night*. 
+of *peter* at a *harbour* at *night*. 
 
 *peter*, *harbour", *night* (and other words you choose) are tags that 
 can be attached to photos.
@@ -40,13 +40,15 @@ The Tag Dialog is used in these Scenarios:
 	* **Cut** cut selected tag with sub-tags to clipboard
 	* **Copy** copy selected tag with sub-tags to clipboard
 	* **(Paste)** After cut or copy you can paste the tags with sub-tags below selected Tag.
-* In front of the tag-path are marker buttons
+* In front of the tag-path are marker buttons ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_add.png) ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_remove.png) ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_bookmark.png)
 	* If you tap on a marker button you toggle the marker between on and off
+        * If you long tap on a marker button the item and it-s parent items are selected.
+           * Example: If you long tap on bookmark ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_bookmark.png) "/_demo/holiday/habour" then the tags "_demo", "holiday" and "habour" are bookmarked.
 
 
 The List shows tags that
 
-* match the **incremental search** edit field or
+* match the **incremental search** edit field (in the example: contain "bea") or
 * that is bookmarked with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_bookmark.png) or
 * that is marked with add ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_add.png) or remove ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_remove.png) or
 * that is already included in at least one of the selected photos
@@ -54,12 +56,6 @@ The List shows tags that
 * In **incremental search mode** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_IncrementalSearch.png) there is **incremental search** edit field: tags that match are shown
 * In **bookmark mode** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_TagBookmarkMode.png) the incremental search and it-s result are hidden.
 * You can toggle between ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_IncrementalSearch.png) and ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_TagBookmarkMode.png) by tapping them.
-
-Example:
-
-![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/tags.png)
-
-The tags 
 
 
 ## <a name='Filter'>Find/Filter Tags</a>
@@ -90,40 +86,3 @@ In photo-tagging mode the checkmarks in the tag list have this meaning
 * Tags that are marked with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_remove.png) will be removed from the selected images.
 * Tags bookmarked with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_bookmark.png) will not be removed by the search filter
 
-
-The Tag-Dialog 
-
-![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/tags.png)
-
-The following description assumes that you have selected one or 
-The list shows all tags that are currently in use by one of 
-
-If you enter a The edit field in the top row is used to 
-
-* a header filter section where you search for existing tagnames
-* a list of tags
-
-todo images in tag-branch must move to master
-
- 
- 
-s_bookmark.png 
-
-s_accept
-s_cancel
-
-![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png)
-![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_add.png)
-![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_remove.png)
-![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_bookmark.png)
-![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png)
-
-
-icon-longpress : select tag-hirarchy for that icon
-
-delete
-	Tag: which sould be deleted from list of all tags
-	Delete children: if checked tags that are below the current tag will also be deleted from list of all tags.
-	Remove tags from photos: when delting tag(s) from list of all tags also remove the tag assignment from photos
-		(17) means the tag(s) are referenced from 17 photos.
-		
