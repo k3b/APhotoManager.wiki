@@ -5,9 +5,15 @@
 * [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 
 
-* [Sub project in progess #25](https://github.com/k3b/APhotoManager/issues/25) add tag support
+* [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View), [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View), [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)[Sub project in progess #25](https://github.com/k3b/APhotoManager/issues/25) add tag support
+  * added Tag-s parameter to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
+  * moved menu comands "Show in map" and "Show in new Gallery" into the "More ..." menu to make room for new "Tag commands"
+  * added menu **Set Tags** to add/remove tags to one or more selected images
+  * implementation detail: using content:file instead of content:image uri-s
 
-
+* Bugfix: The [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) remembers it-s last used lat/lon/zoomlevel which will be restored when it is opened again.
+* Improvement: Select one or more images in map atumatically change visible area (lat/lon/zoomlevel) so that all image positions are visible.
+  
 ## [v0.5.5.161220 (24) Image Picker](https://github.com/k3b/APhotoManager/releases/tag/v0.5.5.161220) available in [F-Droid app store](https://f-droid.org) since 2016-12-21
 
 * [#7](https://github.com/k3b/APhotoManager/issues/7) Implement picker via gallery with ACTION_GET_CONTENT / ACTION_PICK
@@ -64,6 +70,7 @@ see also https://github.com/k3b/APhotoManager/milestone/10
 	
 ## [v0.5.0.160629](https://github.com/k3b/APhotoManager/releases/tag/v0.5.0.160629)  available in [F-Droid app store](https://f-droid.org) since 20160701
 
+* folder-context-menu "Details" with statistics about images/thumbnails
 * folder-context-menu "Details" with statistics about images/thumbnails
 * Fixed [#52](https://github.com/k3b/APhotoManager/issues/52) create submenue "more ..."	
 * Fixed [#36](https://github.com/k3b/APhotoManager/issues/36) special mediadb and local handling of ".nomedia" in folders

@@ -7,9 +7,10 @@ You can reach the [Filter-View](Filter-View) via
 
 ## You can search by zero, one ore more criteria:
 
+* **Find** searchtext: any photo that contains searchtext in path, filename, title, description or tag will be shown.
 * **Path** name: a combination of folders and photo file name
 	* you can [pick a folder](Folder-Picker) with the "..." button.
-	* you can enter a search pattern using the **%** wildcard.
+	* you can enter a search pattern using the **%** as wildcard.
 	* Example: searching for path "%kreta%" include these files
 		* /mnt/extsd/media/photos/Urlaub/0709Kreta/Ausfluee/AgiosNicolaus/07Kr043.jpg
 		* /mnt/extsd/media/photos/Maps/Kreta.jpg
@@ -20,13 +21,23 @@ You can reach the [Filter-View](Filter-View) via
 		* searching for date "2007-01-01" and "" will show photos taken since 2007.
 		* searching for date "" and "2008-01-01" will show photos taken before jan 1st 2008.
 		* searching for date "2007-01-01" and "2008-01-01" will show photos taken in 2007.
-* [ ] With no geo info: When checked 
-	* only photos without geo-infos are visible
-	* input fields for latitude/longitude are hidden.
-* **Geo Area** where the photo was taken as Lat(itude north) and Lon(gitude east).  The first field is **from** the second field is **to** .
-	* you can pick a geo area through the [Geographic-Map](Geographic-Map) with the "..." button. 
-	* you can enter a start and/or a end valus in decimal degrees format.
-	* negagive values indicate latitude south or longitude "west".
+* **[ ] public images** and/or **[ ] private Images** (private images are not implemented yet)
+* [Tags](Tags)
+	* **[ ] With no Tags**: if checked Images with no Tags are shown
+	* **+Tags** Images that contain all these Tags are shown (logical AND)
+	* **-Tags** Images that contain one of these Tags are **not** shown (logical AND-NOT)
+	* you can [pick tags](Tags#Filter) with the "..." button.
+		* tags marked with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_add.png) correspond to **+Tags**
+		* tags marked with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_remove.png) correspond to **-Tags**
+	* Example: if you mark the tags *peter*, *harbour", *night* with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_add.png) and the tag "winter" with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_remove.png) then you will get all pictures of *peter* at a *harbour" at *night* that are not related to "winter". 
+* geo
+	* [ ] With no geo info: When checked 
+		* only photos without geo-infos are visible
+		* input fields for latitude/longitude are hidden.
+	* **Geo Area** where the photo was taken as Lat(itude north) and Lon(gitude east).  The first field is **from** the second field is **to** .
+		* you can pick a geo area through the [Geographic-Map](Geographic-Map) with the "..." button. 
+		* you can enter a start and/or a end valus in decimal degrees format.
+		* negagive values indicate latitude south or longitude "west".
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) or "Ok" button takes the current filter and updates the caller:
   * [Gallery-View](Gallery-View): to update which photos are visible.
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_cancel.png) or "Cancel" button or the back button closes the picker without affecting [Gallery-View](Gallery-View).
