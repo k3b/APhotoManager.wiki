@@ -12,7 +12,8 @@
   * implementation detail: using content:file instead of content:image uri-s
 
 * Bugfix: The [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) remembers it-s last used lat/lon/zoomlevel which will be restored when it is opened again.
-* Improvement: Select one or more images in map atumatically change visible area (lat/lon/zoomlevel) so that all image positions are visible.
+* Improvement: Select one or more images in map automatically change visible area (lat/lon/zoomlevel) so that all image positions are visible.
+* SettingsActivity: item "translate" Start the [Stringlate app](https://github.com/LonamiWebs/Stringlate/) to translate "A Photo Manager" to other languages. Installs Stringlate from f-Droid app store if neccessary
   
 ## [v0.5.5.161220 (24) Image Picker](https://github.com/k3b/APhotoManager/releases/tag/v0.5.5.161220) available in [F-Droid app store](https://f-droid.org) since 2016-12-21
 

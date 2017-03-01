@@ -11,6 +11,7 @@ You can reach the [Settings View](settings) via the **settings** menu of
 ##settings
 
 * **Language**: Allows to set gui language. Default is (device language).
+* **Translate**: Starts the [Stringlate app](https://github.com/LonamiWebs/Stringlate/) to translate "A Photo Manager" to other languages. Installs Stringlate from f-Droid app store if neccessary
 * **Clear Multi-Selection**: If checked [multi selection mode](Gallery-View#Multiselection) in [Gallery-View](Gallery-View) is canceled after a command from Actionbar or Menu
 * **Use Mapsforge offline map**: if checked use [mapsforge offline map data](https://github.com/k3b/APhotoManager/wiki/geographic-map#mapsforge) else use cached online data.
 * **Mapsforge offline Folder**: Where [mapsforge offline map data](https://github.com/k3b/APhotoManager/wiki/geographic-map#mapsforge) is loaded from. 
