@@ -14,6 +14,7 @@ English:
 * [History](https://github.com/k3b/APhotoManager/wiki/History)
 * Howtos
   * [geotag-multible-photos](https://github.com/k3b/APhotoManager/wiki/Howto-geotag-multible-photos)
+  * [pc android meta sync](https://github.com/k3b/APhotoManager/wiki/sync)
 
 ro romanian Român
 
