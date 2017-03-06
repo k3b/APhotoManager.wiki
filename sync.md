@@ -43,7 +43,19 @@ Currently there is no library to read/write iptc-meta-data inside jpg files for 
 
 ### (c) <a name='createCsv'>Create csv file</a>
 
-You can add all extended metadata into one csv file that "A Poto Manager" can process much faster using the "apm2Csv.cmd" batch. See [apmXxxx.cmd](sync#cmd) below.
+You can add all extended metadata into one csv file that "A Poto Manager" can process much faster using the "apm2Csv.cmd" batch. 
+
+* Execute apm2Csv.cmd in the pc images rootfolder.
+  * Example: execute `apm2Csv.cmd` in folder C:\Users\MyUserName\Pictures\managedPhotos`
+* Copy the generated file media.csv into the android image rootfolder
+  * Example: copy pc file `C:\Users\MyUserName\Pictures\managedPhotos\media.csv` to android `/sdcard/PICTURES/managedPhotos/media.csv`
+* On Android open a filemanager and click on the copied media.csv
+  * Example: click on `/sdcard/PICTURES/managedPhotos/media.csv`
+
+  
+  
+  
+  See [apmXxxx.cmd](sync#cmd) below.
 
 ## <a name='android2pc'>Copy from android to pc</a>
 

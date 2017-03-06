@@ -10,7 +10,7 @@ App y página de Internet disponible en idiomas siguientes tesis: <ul>
 <a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;
 nl,&nbsp;
 pl,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>
+<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru
         </li>
 <li> <a href="https://github.com/k3b/APhotoManager/issues/21"> Ayúdanos a traducir a otros idiomas. </a> </li>
 </ul>

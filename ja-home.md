@@ -10,7 +10,7 @@ App and internet homepage available in these languages:<ul>
 <a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;
 nl,&nbsp;
 pl,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>
+<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru
         </li>
 		<li><a href="https://github.com/k3b/APhotoManager/issues/21">Help us to translate into other languages.</a></li>
 		</ul>

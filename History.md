@@ -15,7 +15,7 @@
 * Improvement: Select one or more images in map automatically change visible area (lat/lon/zoomlevel) so that all image positions are visible.
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) added to contextmenu: Show in new gallery/detailview
 * [#21 additional language](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com: russian by "divizdev". Updates:  Japanese by "naofum"
-* [Settings View](settings):  Added menu to **Translate** "A Photo Manager" to other languages using the the [Stringlate app](https://github.com/LonamiWebs/Stringlate/). Option to automatically Install Stringlate from [F-Droid app store](https://f-droid.org) if not found.
+* [Settings View](settings):  Added menu to **Translate** "A Photo Manager" to other languages using the [Stringlate app](https://github.com/LonamiWebs/Stringlate/). Option to automatically Install Stringlate from [F-Droid app store](https://f-droid.org) if not found.
 
 
   
