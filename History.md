@@ -5,7 +5,7 @@
 * [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 
 
-* [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View), [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View), [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)[#25](https://github.com/k3b/APhotoManager/issues/25) add tag support
+* [#25](https://github.com/k3b/APhotoManager/issues/25) add [tag support](https://github.com/k3b/APhotoManager/wiki/Tags) to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View), [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View), [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
   * added Tag-s parameter to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
   * moved menu comands "Show in map" and "Show in new Gallery" into the "More ..." menu to make room for new "Tag commands"
   * added menu **Set Tags** to add/remove tags to one or more selected images
