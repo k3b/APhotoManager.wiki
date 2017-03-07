@@ -4,6 +4,8 @@
 
 * [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 
+---  
+## [0.6.0.170309 (25) Tag support](https://github.com/k3b/APhotoManager/releases/tag/v0.6.0.170309) available in [F-Droid app store](https://f-droid.org) soon
 
 * [#25](https://github.com/k3b/APhotoManager/issues/25) add [tag support](https://github.com/k3b/APhotoManager/wiki/Tags) to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View), [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View), [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
   * added Tag-s parameter to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
@@ -12,13 +14,11 @@
   * implementation detail: using content:file instead of content:image uri-s
 * Added docs how to [sync meta data between android and pc](https://github.com/k3b/APhotoManager/wiki/sync).
 * Bugfix: The [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) remembers it-s last used lat/lon/zoomlevel which will be restored when it is opened again.
-* Improvement: Select one or more images in map automatically change visible area (lat/lon/zoomlevel) so that all image positions are visible.
+* [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) Improvement: Select one or more images in map automatically change visible area (lat/lon/zoomlevel) so that all image positions are visible.
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) added to contextmenu: Show in new gallery/detailview
 * [#21 additional language](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com: russian by "divizdev". Updates:  Japanese by "naofum"
 * [Settings View](settings):  Added menu to **Translate** "A Photo Manager" to other languages using the [Stringlate app](https://github.com/LonamiWebs/Stringlate/). Option to automatically Install Stringlate from [F-Droid app store](https://f-droid.org) if not found.
 
-
-  
 ## [v0.5.5.161220 (24) Image Picker](https://github.com/k3b/APhotoManager/releases/tag/v0.5.5.161220) available in [F-Droid app store](https://f-droid.org) since 2016-12-21
 
 * [#7](https://github.com/k3b/APhotoManager/issues/7) Implement picker via gallery with ACTION_GET_CONTENT / ACTION_PICK
