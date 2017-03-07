@@ -63,7 +63,7 @@ The List shows tags that
 In "A Photo Manager" you can find photos via tags through 
 
 * the tags-[...] button in the [Filter-View](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View)
-* the **Select Tags** menu or ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png) symbol in [Gallery-View](Gallery-View) in non multiselection mode.
+* the **Tag Filter** menu or ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png) symbol in [Gallery-View](Gallery-View) in non multiselection mode.
 
 In Filtermode the checkmarks in the tag list have this meaning
 
