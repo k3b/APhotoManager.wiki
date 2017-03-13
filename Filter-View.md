@@ -7,6 +7,8 @@ You can reach the [Filter-View](Filter-View) via
 
 ## You can search by zero, one ore more criteria:
 
+![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/Filter.png)
+
 * **Find** searchtext: any photo that contains searchtext in path, filename, title, description or tag will be shown.
 * **Path** name: a combination of folders and photo file name
 	* you can [pick a folder](Folder-Picker) with the "..." button.

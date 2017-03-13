@@ -7,3 +7,7 @@
 * are created in [Filter-View](Filter-View) via menu "Save bookmark as ..."
 * are loaded into [Filter-View](Filter-View) via menu "Load bookmark from ..."
 * are loaded into [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) via menu "Load bookmark from ..."
+
+![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/Filter.png)
+
+These Filter settings can be saved to and loaded from a file called **"bookmark-file"**

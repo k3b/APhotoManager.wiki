@@ -3,15 +3,19 @@
 ## some future version ? (not released yet)
 
 * [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
+* [#76](https://github.com/k3b/APhotoManager/issues/76) : Improve Pick Geo from Photo: Userdefined Bookmark filter which photos to show
 
 ---  
-## [0.6.0.170309 (25) Tag support](https://github.com/k3b/APhotoManager/releases/tag/v0.6.0.170309) available in [F-Droid app store](https://f-droid.org) soon
+
+
+## [v0.6.0.170315 (26) Tag support](https://github.com/k3b/APhotoManager/releases/tag/v0.6.0.170315) available in [F-Droid app store](https://f-droid.org) soon
 
 * [#25](https://github.com/k3b/APhotoManager/issues/25) add [tag support](https://github.com/k3b/APhotoManager/wiki/Tags) to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View), [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View), [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
   * added Tag-s parameter to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
   * moved menu comands "Show in map" and "Show in new Gallery" into the "More ..." menu to make room for new "Tag commands"
   * added menu **Set Tags** to add/remove tags to one or more selected images
   * implementation detail: using content:file instead of content:image uri-s
+  * [#77 Bugfix: Does not write "no Tags" to Media Database](https://github.com/k3b/APhotoManager/issues/77)
 * Added docs how to [sync meta data between android and pc](https://github.com/k3b/APhotoManager/wiki/sync).
 * Bugfix: The [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) remembers it-s last used lat/lon/zoomlevel which will be restored when it is opened again.
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) Improvement: Select one or more images in map automatically change visible area (lat/lon/zoomlevel) so that all image positions are visible.
