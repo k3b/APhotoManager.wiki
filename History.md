@@ -10,6 +10,10 @@
 
 ## [v0.6.0.170315 (26) Tag support](https://github.com/k3b/APhotoManager/releases/tag/v0.6.0.170315) available in [F-Droid app store](https://f-droid.org) soon
 
+**Note:** Currently the FDroid Build System [has build problems](https://gitlab.com/fdroid/fdroiddata/merge_requests/2100) which seems to affects several apps, among these is [APhotoManager-0.6.0](https://gitlab.com/fdroid/fdroiddata/issues/632)
+
+Changes since version 0.5.5:
+
 * [#25](https://github.com/k3b/APhotoManager/issues/25) add [tag support](https://github.com/k3b/APhotoManager/wiki/Tags) to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View), [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View), [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
   * added Tag-s parameter to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
   * moved menu comands "Show in map" and "Show in new Gallery" into the "More ..." menu to make room for new "Tag commands"
