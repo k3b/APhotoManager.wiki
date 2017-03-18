@@ -46,7 +46,8 @@
 <a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;
 nl,&nbsp;
 pl,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru
+<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru&nbsp;
+  <a href="https://github.com/k3b/APhotoManager/wiki/tr-home">tr</a>
         </li>
 		<li><a href="https://github.com/k3b/APhotoManager/issues/21">Help us to translate into other languages.</a></li>
 		</ul>

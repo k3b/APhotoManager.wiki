@@ -38,3 +38,7 @@ it italian Italianio
 ja japanese 日本人
 
 * [Homepage](https://github.com/k3b/APhotoManager/wiki/ja-home)
+
+tr Turkish Türk 
+
+* [Homepage](https://github.com/k3b/APhotoManager/wiki/tr-home)

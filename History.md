@@ -4,6 +4,7 @@
 
 * [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 * [#76](https://github.com/k3b/APhotoManager/issues/76) : Improve Pick Geo from Photo: Userdefined Bookmark filter which photos to show
+* [#21 additional language](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com: Turkish by "erdenerr". Updates:  Portuguese(Brasilian) by Nana13
 
 ---  
 
