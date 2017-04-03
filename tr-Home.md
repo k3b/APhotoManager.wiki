@@ -3,7 +3,7 @@
   <br />Özellikler:
   <ul>
   <li>Uygulama ve internet sayfası şu dillerde mevcuttur:<ul>
-		<li>  <a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;
+		<li>ar,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;
   <a href="https://github.com/k3b/APhotoManager/wiki/home">en</a>,&nbsp;
   <a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr</a>,&nbsp;
   <a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;

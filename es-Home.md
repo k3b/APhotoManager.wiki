@@ -2,7 +2,7 @@
 con 'A Photo Map' y 'AndroFotoFinder'
 
 App y página de Internet disponible en idiomas siguientes tesis: <ul>
-		<li>
+		<li>ar,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;

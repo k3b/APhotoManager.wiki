@@ -79,7 +79,7 @@ Other Android apps can use parts of "a Photo Manager" throught the "Intent api".
 ### <a name='SelectedPaths'>de.k3b.extra.SELECTED_ITEMS_PATH string</a>
 
 * purpose define which items are currently selcted if [gallery is in multi selection mode](Gallery-View#Multiselection)
-* SELECTED_ITEMS_PATH format {/path/to/file.jpd},{/path/to/file.jpd},...
+* SELECTED_ITEMS_PATH format {/path/to/file.jpg},{/path/to/file.jpg},...
 * if both SELECTED_ITEMS and SELECTED_ITEMS_PATH are used then they must have the same lenght and same order. id[0]=path[0], id[1]=path[1], ...
 
 ## <a name='sql'>internal sql format of .query files</a>
@@ -127,8 +127,8 @@ The above query is the same as
 
 <pre>
 FROM 
-	# where data comes from: media gallery images
-	content://media/external/images/media
+	# where data comes from: content://media/external/images/media = media gallery images; content://media/external/file any type of file (audo, image, video, ...)
+	content://media/external/file
 	QUERY-TYPE-ID
 		# 11 gallery; # 13 album. See FotoSql.java QUERY_TYPE_xxx 
 		11
@@ -192,7 +192,7 @@ If you put additional blanks or change the casing the translation from query to 
 Example
  
 * "latitude >= ?" will be translated to filter item lat-min
-* "latitude  >= ?" will not be translated to any filter item because there is an additional blank
+* "latitude&nbsp;&nbsp;>= ?" will not be translated to any filter item because there is an additional blank
 * "Latitude >= ?" will not be translated to any filter item because there is a capital "L" instead of "l"
 
 #### non standard filter
@@ -201,7 +201,7 @@ Purpose: show only panorama pictures
 
 <pre>
 Where 
-  ((1.0*width/height &lt; 0.3) or (1.0*width/height &gt; 3))
+  ((height/width &gt;= 2) or (width/height &gt;= 2))
 </pre>
  
 This cannot be done in the [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
@@ -212,7 +212,7 @@ a query can be as complex as this:
 
 <pre>
 FROM 
-	content://media/external/images/media
+	content://media/external/file
 	QUERY-TYPE-ID
 		13
 SELECT 

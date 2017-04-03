@@ -2,7 +2,7 @@
 と 'A Photo Map'  'AndroFotoFinder' に '写真地図' <br/>
 
 App and internet homepage available in these languages:<ul>
-		<li>
+		<li>ar,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;

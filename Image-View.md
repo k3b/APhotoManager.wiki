@@ -12,7 +12,7 @@ You can reach the [Image-View](Image-View) via
 
 * image zoom
 * swiping for next/previous image
-* menu command **details** : show extended image info (Exif, IPTC, XMP, ICC)
+* menu command **details** : show extended image info (Exif, IPTC, XMP, ICC). See also [Metadata](https://github.com/k3b/AndroFotoFinder/wiki/Metadata)
 * file operations copy/move/rename/delete/set-geo
 	* Move and Rename is blocked while Media Scanner is active to avoid conflicts/inconsistent data.
 	* The **set geo** menu allows you to change the photos geo location (latitude/longitude).

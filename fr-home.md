@@ -1,7 +1,7 @@
 <h1>A Photo Manager</h1>avec &#39;A Photo Map&#39; sur &#39;AndroFotoFinder&#39;
 
 App et page d'accueil Internet disponibles dans ces langues: <ul>
-		<li>
+		<li>ar,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;

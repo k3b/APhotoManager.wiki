@@ -3,8 +3,17 @@
 ## some future version ? (not released yet)
 
 * [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
+* [#70](https://github.com/k3b/APhotoManager/issues/70) : Show metadata in ImageDetailView #70
+
+[#79](https://github.com/k3b/APhotoManager/issues/76) read iptc/xmp from jpg file 
+
+
 * [#76](https://github.com/k3b/APhotoManager/issues/76) : Improve Pick Geo from Photo: Userdefined Bookmark filter which photos to show
-* [#21 additional language](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com: Turkish by "erdenerr". Updates:  Portuguese(Brasilian) by Nana13
+* [#21 additional language](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com: Turkish by "erdenerr", arabic by medowill. Updates:  Portuguese(Brasilian) by Nana13, Italian by random_r, French by Tuuux
+* reduced apk-size from 1.7MB to 1.1MB by removing unused library code ("proguard").
+* minor bugfixes 
+	* reset query to default if sql in bookmark-load-data is not ok
+	* DirPicker/DatePicker hide video-only and other non-image picker items
 
 ---  
 
