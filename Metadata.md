@@ -2,7 +2,7 @@ This Page shows technical details of supported image meta data
 
 In "A Photo Manager" **image meta data** is used to [find photos](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View).
 
-## <a name='fields'>Supported fields:</a> 
+## <a name='fields'>Supported properties:</a> 
 
 * Path : Absolute path with file name to jpg file
 * DateTimeTaken : When the photo was taken (in local time or utc)
@@ -24,7 +24,7 @@ There are different standards to store meta data for jpg images
 
 * [jpg exif segment](https://en.wikipedia.org/wiki/Exif)
   * Android can read and write the EXIF standard elements.
-  * Since version 0.6.1 APhotoManager can read and write non-standard EXIF elements for tags, title, description
+  * Since version 0.6.1 APhotoManager can read and write non-standard EXIF elements for tags, title, description, rating
 * [jpg iptc segment](https://en.wikipedia.org/wiki/International_Press_Telecommunications_Council) 
   * not nativly supported by android. 
   * APhotoManager read support since version 0.6.1
@@ -39,40 +39,69 @@ There are different standards to store meta data for jpg images
 * csv format compatible with [ExifTool](https://en.wikipedia.org/wiki/ExifTool) is used for mass update of several images (importing/exporting) 
   * for details see [pc android meta sync](https://github.com/k3b/AndroFotoFinder/wiki/sync) for details.
 
-
 ## <a name='Mapping'>Mapping:</a> 
 
 Since there are different standard/non-standard fields where meta data can be stored
 the APhotoManager fields are mapped to EXIF, iptc and/or xmp fields. 
 
-### Notation
-
-* EXIF:xxxx Standard jpg-exif field that APhotoManager can read and write since 0.3.4
-* EXIF?:xxxx Non Standard jpg-exif field (introduced by microsoft) that APhotoManager can read and write since 0.6.1
-* XMP-file:xxxx external sidecar file in XMP format that APhotoManager can read and write since 0.6.0
-* XMP-jpg:xxxx in jpg embedded XMP format that APhotoManager can read since 0.6.1
-* iptc:xxxx in jpg embedded iptc format that APhotoManager can read since 0.6.1
-
 ## <a name='Details'>Mapping Details:</a> 
 
-* Precedence: EXIF - XMP-file - EXIF? - XMP-jpg - iptc
+* Read Precedence: EXIF - XMP-file - EXIF(extended) - XMP-jpg - iptc
+  * The first non empty value is used. If EXIF.DateTimeTaken(1) is empty the value from XMP-file.DateTimeTaken(2) is used.
+  * The number in brackets is the read precedence
 * Rule: Fields that APhotoManager can write over fields that it can read but not write
 * Rule: Standard fields over non-standard fields
 * Note: The complete up to date mapping can be found in [apmJpg2xmp.args](https://github.com/k3b/APhotoManager/blob/master/fotolib2/src/test/resources/de/k3b/media/apmJpg2xmp.args)	
 
-* Path : File System
-  * MediaStore.Images.Media.DATA
-* DateTimeTaken : EXIF:CreateDate < XMP-file:XMP-xmp:CreateDate < XMP-jpg:XMP-xmp:CreateDate
-  * MediaStore.Images.Media.DATE_TAKEN
-* Latitude: EXIF:GPSLatitude < XMP-file:XMP:GPSLatitude < XMP-jpg:XMP:GPSLatitude
-  * MediaStore.Images.Media.LATITUDE
-* Longitude: EXIF.GPSLongitude < XMP-file:XMP:GPSLongitude < XMP-jpg:XMP:GPSLongitude
-  * MediaStore.Images.Media.LONGITUDE
-* Title: XMP-file:XMP-dc:Title < EXIF?:XPTitle < XMP-jpg:XMP-dc:Title < IPTC:Headline
-  * MediaStore.Images.Media.TITLE
-* Description: EXIF:ImageDescription < XMP-file:XMP-dc:Description < EXIF?:XPSubject < XMP-jpg:XMP-dc:Description < iptc:Caption-Abstract  < File:Comment
-  * MediaStore.Images.Media.DESCRIPTION
-* Tags: XMP-file:XMP-dc:Subject < XMP-jpg:XMP-dc:Subject < IPTC:Keywords
-  * MediaStore.Video.Media.TAGS
-* Rating: XMP-file:XMP:Rating < EXIF:Rating < XMP-jpg:XMP:Rating
-  * MediaStore.Video.Media.BOOKMARK
+![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/metadata.png)
+    	
+Generated on Sat Apr 29 18:30:33 CEST 2017 with fotolib/src/tests/de.k3b.media.MediaMappingTests
+
+**de.k3b.media.MediaCsvItem**
+
+| property | #1 | #2 | #3 | #4 | #5 | #6 | #7 | #8 | #9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| FilePath | .SourceFile | 
+| DateTimeTaken | XMP-exif.DateTimeOriginal | photoshop.DateCreated | XMP-xmp.CreateDate | 
+| Latitude | XMP-exif.GPSLatitude | 
+| Longitude | XMP-exif.GPSLongitude | 
+| Title | XMP-dc.title | 
+| Description | XMP-dc.description | 
+| Tags | XMP-dc.subject | 
+| Rating | XMP-xmp.Rating | 
+
+**de.k3b.media.ImageMetaReader**
+
+| property | #1 | #2 | #3 | #4 | #5 | #6 | #7 | #8 | #9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DateTimeTaken | ExifIFD0.DATETIME_ORIGINAL | ExternalXmp.DateTimeTaken | InternalXmp.DateTimeTaken | 
+| Latitude | ExifGps.Latitude | ExternalXmp.Latitude | InternalXmp.Latitude | 
+| Longitude | ExifGps.Longitude | ExternalXmp.Longitude | InternalXmp.Longitude | 
+| Title | ExternalXmp.Title | Exif.XPTITLE | IptcDirectory.TAG_HEADLINE | InternalXmp.Title | 
+| Description | Exif.IMAGE_DESCRIPTION | ExternalXmp.Description | Exif.XPCOMMENT | Exif.USER_COMMENT | JpegComment.COMMENT | InternalXmp.Description | Iptc.CAPTION | 
+| Tags | ExternalXmp.Tags | Exif.XPKEYWORDS | Iptc.KEYWORDS | InternalXmp.Tags | 
+| Rating | ExternalXmp.Rating | Exif.RATING | InternalXmp.Rating | 
+
+**de.k3b.media.ExifInterfaceEx**
+
+| property | #1 | #2 | #3 | #4 | #5 | #6 | #7 | #8 | #9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DateTimeTaken | Exif.DATETIME_ORIGINAL | Exif.DATETIME | xmp.DateTimeTaken | 
+| Latitude | Exif.Latitude | xmp.Latitude | 
+| Longitude | Exif.Longitude | xmp.Longitude | 
+| Title | xmp.Title | Exif.XPTITLE | 
+| Description | Exif.IMAGE_DESCRIPTION | xmp.Description | Exif.XPSUBJECT | Exif.XPCOMMENT | Exif.USER_COMMENT | 
+| Tags | xmp.Tags | Exif.XPKEYWORDS | 
+| Rating | xmp.Rating | Exif.XPRATING | 
+
+**de.k3b.media.MediaXmpSegment**
+
+| property | #1 | #2 | #3 | #4 | #5 | #6 | #7 | #8 | #9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DateTimeTaken | XMP-xmp.CreateDate | photoshop.DateCreated | XMP-exif.DateTimeOriginal | 
+| Latitude | XMP-exif.GPSLatitude | 
+| Longitude | XMP-exif.GPSLongitude | 
+| Title | XMP-dc.title | 
+| Description | XMP-dc.description | 
+| Tags | XMP-dc.subject | 
+| Rating | XMP-xmp.Rating | 

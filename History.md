@@ -3,18 +3,19 @@
 ## some future version ? (not released yet)
 
 * [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
-* [#70](https://github.com/k3b/APhotoManager/issues/70) : Show metadata in ImageDetailView #70
+* [#70](https://github.com/k3b/APhotoManager/issues/70) : Show metadata in ImageDetailView
+* [#84](https://github.com/k3b/APhotoManager/issues/84) : Add option to choose xmp sidecare filenaming convention
+* [#82](https://github.com/k3b/APhotoManager/issues/82) : Too many pictures listed (not only subdirectories) bug mod filtering mod folder picker
+
 
 * work in progress [#79](https://github.com/k3b/APhotoManager/issues/76) read iptc/xmp from jpg file 
-
-
 
 ---  
 
 
-## [v0.6.0.170315 (26) Tag support](https://github.com/k3b/APhotoManager/releases/tag/v0.6.0.170315) available in [F-Droid app store](https://f-droid.org) soon
+## [v0.6.0.170502 (30) Tag support](https://github.com/k3b/APhotoManager/releases/tag/v0.6.0.170502) available in [F-Droid app store](https://f-droid.org) soon
 
-## **Note:** Currently the FDroid Build System [has build problems](https://gitlab.com/fdroid/admin/issues/24) which seems to affects several apps, among these is APhotoManager-0.6.0
+### **Note:** Currently the FDroid Build System [has build problems](https://gitlab.com/fdroid/admin/issues/24) which seems to affects several apps, among these is APhotoManager-0.6.0
 
 * [#76](https://github.com/k3b/APhotoManager/issues/76) : Improve Pick Geo from Photo: Userdefined Bookmark filter which photos to show
 * reduced apk-size from 1.7MB to 1.1MB by removing unused library code ("proguard").
@@ -28,6 +29,7 @@
   * implementation detail: using content:file instead of content:image uri-s
   * [#77 Bugfix: Does not write "no Tags" to Media Database](https://github.com/k3b/APhotoManager/issues/77)
 * Added docs how to [sync meta data between android and pc](https://github.com/k3b/APhotoManager/wiki/sync).
+* Bugfix: [#81](https://github.com/k3b/APhotoManager/issues/81) GeoMap does not show photo locations anymore. Crash when clicking into the map
 * Bugfix: The [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) remembers it-s last used lat/lon/zoomlevel which will be restored when it is opened again.
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) Improvement: Select one or more images in map automatically change visible area (lat/lon/zoomlevel) so that all image positions are visible.
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) added to contextmenu: Show in new gallery/detailview
@@ -41,6 +43,11 @@
     * Italian by random_r, 
     * French by Tuuux
 * [Settings View](settings):  Added menu to **Translate** "A Photo Manager" to other languages using the [Stringlate app](https://github.com/LonamiWebs/Stringlate/). Option to automatically Install Stringlate from [F-Droid app store](https://f-droid.org) if not found.
+
+### **Note:** note please ignore older v0.6.0.xxxxx versions 
+
+v0.6.0.170309 (25), v0.6.0.170315 (26), v0.6.0.170402 (27), v0.6.0.170404 (28), v0.6.0.170421 (29) 
+these are failed atempts to make the next version available in F-Droid appstore
 
 ## [v0.5.5.161220 (24) Image Picker](https://github.com/k3b/APhotoManager/releases/tag/v0.5.5.161220) available in [F-Droid app store](https://f-droid.org) since 2016-12-21
 
