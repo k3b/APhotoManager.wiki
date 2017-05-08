@@ -22,6 +22,7 @@ find, sort, view, copy, delete, set gps exif data, send, ... .
     * wildcards that match folder/filename
     * date
     * area in [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) (if image has GPS Exif info)
+	* Tags (Keyword), title, description (new in version 0.6.0)
 	* Searchcriteria can be saved to and later be retrieved from [Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks).
 * Show results in a scrollable [gallery view](https://github.com/k3b/APhotoManager/wiki/Gallery-View) with 
 	* support for multiple photo selection

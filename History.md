@@ -4,16 +4,33 @@
 
 * [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 * [#70](https://github.com/k3b/APhotoManager/issues/70) : Show metadata in ImageDetailView
-* [#84](https://github.com/k3b/APhotoManager/issues/84) : Add option to choose xmp sidecare filenaming convention
-* [#82](https://github.com/k3b/APhotoManager/issues/82) : Too many pictures listed (not only subdirectories) bug mod filtering mod folder picker
 
+## planed for next release v0.6.1 
 
-* work in progress [#79](https://github.com/k3b/APhotoManager/issues/76) read iptc/xmp from jpg file 
+* In the [Settings View](settings) the options are now grouped (rearanged) 
+* [#79](https://github.com/k3b/APhotoManager/issues/79): More meta data support
+  * Read/Write Tags(keywords), Gps, Title, Descrtiption, Rating to jpg-exif and xmp-sidecar. 
+  * Read Support from iptc and jpg-embedded-xmp 
+  * new [Settings View](settings)/Edit/Write changes to : 
+    * jpg and xmp (Create if not found)
+	* jpg (and xmp if exists)
+	* jpg file only
+	* xmp file only
+  * new [Settings View](settings)/Diagnostics/**LogCat jpg+xmp metadata**: If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat.
+* [#84](https://github.com/k3b/APhotoManager/issues/84) : Add option to choose xmp sidecare filenaming convention. APhotoManager-v0.6.0 and older only supports short format "file.xmp")
+	* new [Settings View](settings)/Edit/**Long xmp sidecar file name** 
+		* [_] not checked means use short format "file.xmp"
+			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.xmp 
+			* use this setting if you use the pc software [digikam](https://jphototagger.org/) to mange your photos
+		* [X] checked means use long format "file.jpg.xmp"
+			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.jpg.xmp
+			* use this setting if you use the pc software [digikam](https://www.digikam.org/) to mange your photos
+* Fixed: [#82](https://github.com/k3b/APhotoManager/issues/82) : Too many pictures listed (not only subdirectories)
+* Fixed: Settings: set thumbnail folder was not working until v0.6.0
 
 ---  
 
-
-## [v0.6.0.170502 (30) Tag support](https://github.com/k3b/APhotoManager/releases/tag/v0.6.0.170502) available in [F-Droid app store](https://f-droid.org) soon
+## [v0.6.0.170502 (30) Tag support](https://github.com/k3b/APhotoManager/releases/tag/v0.6.0.170502) available in [F-Droid app store](https://f-droid.org) since 2017-05-07)
 
 ### **Note:** Currently the FDroid Build System [has build problems](https://gitlab.com/fdroid/admin/issues/24) which seems to affects several apps, among these is APhotoManager-0.6.0
 
