@@ -1,65 +1,72 @@
 ########
 
-## some future version ? (not released yet)
+## backlog/some future version ? (not implemented yet)
 
-* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
-* [#70](https://github.com/k3b/APhotoManager/issues/70) : Show metadata in ImageDetailView
+* [subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
+	* [#70](https://github.com/k3b/APhotoManager/issues/70) : Show metadata in [Image-View](Image-View)
+	* [#87](https://github.com/k3b/APhotoManager/issues/87)GUI: add/edit image title, description, rating
+* other	
+	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 
-## planed for next release v0.6.1 
+## ready for next release v0.6.1 
 
-* In the [Settings View](settings) the options are now grouped (rearanged) 
-* [#79](https://github.com/k3b/APhotoManager/issues/79): More meta data support
-  * Read/Write Tags(keywords), Gps, Title, Descrtiption, Rating to jpg-exif and xmp-sidecar. 
-  * Read Support from iptc and jpg-embedded-xmp 
-  * new [Settings View](settings)/Edit/Write changes to : 
-    * jpg and xmp (Create if not found)
-	* jpg (and xmp if exists)
-	* jpg file only
-	* xmp file only
-  * new [Settings View](settings)/Diagnostics/**LogCat jpg+xmp metadata**: If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat.
-* [#84](https://github.com/k3b/APhotoManager/issues/84) : Add option to choose xmp sidecare filenaming convention. APhotoManager-v0.6.0 and older only supports short format "file.xmp")
-	* new [Settings View](settings)/Edit/**Long xmp sidecar file name** 
-		* [_] not checked means use short format "file.xmp"
-			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.xmp 
-			* use this setting if you use the pc software [digikam](https://jphototagger.org/) to mange your photos
-		* [X] checked means use long format "file.jpg.xmp"
-			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.jpg.xmp
-			* use this setting if you use the pc software [digikam](https://www.digikam.org/) to mange your photos
-* Fixed: [#82](https://github.com/k3b/APhotoManager/issues/82) : Too many pictures listed (not only subdirectories)
-* Fixed: Settings: set thumbnail folder was not working until v0.6.0
+* [subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
+	* [#79](https://github.com/k3b/APhotoManager/issues/79): More meta data support
+	  * Read/Write Tags(keywords), Gps, Title, Descrtiption, Rating to jpg-exif and xmp-sidecar. 
+	  * Read Support from iptc and jpg-embedded-xmp 
+	  * new [Settings View](settings)/Edit/Write changes to : 
+		* jpg and xmp (Create if not found)
+		* jpg (and xmp if exists)
+		* jpg file only
+		* xmp file only
+	  * new [Settings View](settings)/Diagnostics/**LogCat jpg+xmp metadata**: If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat.
+	* [#84](https://github.com/k3b/APhotoManager/issues/84) : Add option to choose xmp sidecare filenaming convention. APhotoManager-v0.6.0 and older only supports short format "file.xmp")
+		* new [Settings View](settings)/Edit/**Long xmp sidecar file name** 
+			* [_] not checked means use short format "file.xmp"
+				* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.xmp 
+				* use this setting if you use the pc software [digikam](https://jphototagger.org/) to mange your photos
+			* [X] checked means use long format "file.jpg.xmp"
+				* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.jpg.xmp
+				* use this setting if you use the pc software [digikam](https://www.digikam.org/) to mange your photos
+* [subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+	* In the [Settings View](settings) the options are now grouped (rearanged) 
+	* Fixed: [#82](https://github.com/k3b/APhotoManager/issues/82) : Too many pictures listed (not only subdirectories)
+	* Fixed: Settings: set thumbnail folder was not working until v0.6.0
+	* [#21 language translations](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com / stringlate: 
+	  * completed Turkish by "srkn", 
 
 ---  
 
 ## [v0.6.0.170502 (30) Tag support](https://github.com/k3b/APhotoManager/releases/tag/v0.6.0.170502) available in [F-Droid app store](https://f-droid.org) since 2017-05-07)
 
-### **Note:** Currently the FDroid Build System [has build problems](https://gitlab.com/fdroid/admin/issues/24) which seems to affects several apps, among these is APhotoManager-0.6.0
-
-* [#76](https://github.com/k3b/APhotoManager/issues/76) : Improve Pick Geo from Photo: Userdefined Bookmark filter which photos to show
-* reduced apk-size from 1.7MB to 1.1MB by removing unused library code ("proguard").
-* minor bugfixes 
-	* reset query to default if sql in bookmark-load-data is not ok
-	* DirPicker/DatePicker hide video-only and other non-image picker items
-* [#25](https://github.com/k3b/APhotoManager/issues/25) add [tag support](https://github.com/k3b/APhotoManager/wiki/Tags) to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View), [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View), [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
-  * added Tag-s parameter to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
-  * moved menu comands "Show in map" and "Show in new Gallery" into the "More ..." menu to make room for new "Tag commands"
-  * added menu **Set Tags** to add/remove tags to one or more selected images
-  * implementation detail: using content:file instead of content:image uri-s
-  * [#77 Bugfix: Does not write "no Tags" to Media Database](https://github.com/k3b/APhotoManager/issues/77)
-* Added docs how to [sync meta data between android and pc](https://github.com/k3b/APhotoManager/wiki/sync).
-* Bugfix: [#81](https://github.com/k3b/APhotoManager/issues/81) GeoMap does not show photo locations anymore. Crash when clicking into the map
-* Bugfix: The [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) remembers it-s last used lat/lon/zoomlevel which will be restored when it is opened again.
-* [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) Improvement: Select one or more images in map automatically change visible area (lat/lon/zoomlevel) so that all image positions are visible.
-* [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) added to contextmenu: Show in new gallery/detailview
-* [#21 additional language](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com: 
-  * russian by "divizdev". 
-  * Turkish by "erdenerr", 
-  * arabic by medowill
-  * Updates:  
-    * Japanese by "naofum"
-    * Portuguese(Brasilian) by Nana13, 
-    * Italian by random_r, 
-    * French by Tuuux
-* [Settings View](settings):  Added menu to **Translate** "A Photo Manager" to other languages using the [Stringlate app](https://github.com/LonamiWebs/Stringlate/). Option to automatically Install Stringlate from [F-Droid app store](https://f-droid.org) if not found.
+* [subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
+	* [#25](https://github.com/k3b/APhotoManager/issues/25) add [tag support](https://github.com/k3b/APhotoManager/wiki/Tags) to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View), [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View), [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
+	  * added Tag-s parameter to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
+	  * moved menu comands "Show in map" and "Show in new Gallery" into the "More ..." menu to make room for new "Tag commands"
+	  * added menu **Set Tags** to add/remove tags to one or more selected images
+	  * implementation detail: using content:file instead of content:image uri-s
+	  * [#77 Bugfix: Does not write "no Tags" to Media Database](https://github.com/k3b/APhotoManager/issues/77)
+	* Added docs how to [sync meta data between android and pc](https://github.com/k3b/APhotoManager/wiki/sync).
+* [subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+	* [#76](https://github.com/k3b/APhotoManager/issues/76) : Improve Pick Geo from Photo: Userdefined Bookmark filter which photos to show
+	* reduced apk-size from 1.7MB to 1.1MB by removing unused library code ("proguard").
+	* minor bugfixes 
+		* reset query to default if sql in bookmark-load-data is not ok
+		* DirPicker/DatePicker hide video-only and other non-image picker items
+	* Bugfix: [#81](https://github.com/k3b/APhotoManager/issues/81) GeoMap does not show photo locations anymore. Crash when clicking into the map
+	* Bugfix: The [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) remembers it-s last used lat/lon/zoomlevel which will be restored when it is opened again.
+	* [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) Improvement: Select one or more images in map automatically change visible area (lat/lon/zoomlevel) so that all image positions are visible.
+	* [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) added to contextmenu: Show in new gallery/detailview
+	* [#21 additional language](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com: 
+	  * russian by "divizdev". 
+	  * Turkish by "erdenerr", 
+	  * arabic by medowill
+	  * Updates:  
+		* Japanese by "naofum"
+		* Portuguese(Brasilian) by Nana13, 
+		* Italian by random_r, 
+		* French by Tuuux
+	* [Settings View](settings):  Added menu to **Translate** "A Photo Manager" to other languages using the [Stringlate app](https://github.com/LonamiWebs/Stringlate/). Option to automatically Install Stringlate from [F-Droid app store](https://f-droid.org) if not found.
 
 ### **Note:** note please ignore older v0.6.0.xxxxx versions 
 
