@@ -10,21 +10,29 @@ You can reach the [Image-View](Image-View) via
 
 ## Features:
 
-* image zoom
-* swiping for next/previous image
-* menu command **details** : show extended image info (Exif, IPTC, XMP, ICC). See also [Metadata](https://github.com/k3b/AndroFotoFinder/wiki/Metadata)
-* file operations copy/move/rename/delete/set-geo
+* Shows one current photo.
+	* Guestures: Two finger to zoom image; scroll left,right,up,down
+	* swiping for next/previous image
+* Optioal Context Display: (new in version 0.6.1)
+	* Shows additional text that relates to last menucommand and a button to execute the command again
+		* example: after executing the command "Set Tags" the display shows image-s tags and a button to set tags
+		* example: after executing the command "Set Geo" the display shows image-s geo latitude/longitude and a button to set ge0
+* file operations edit/copy/rename/move/delete/set-geo/set-tags
 	* Move and Rename is blocked while Media Scanner is active to avoid conflicts/inconsistent data.
 	* The **set geo** menu allows you to change the photos geo location (latitude/longitude).
 	  * The previous geo-picks for "Set Geo" are shown as blue markers if you select the geo from a map.
 	  * Note: You can change size and filename of the previous geo-picks-history through **Set Geo History XXX** in the [Settings View](settings).
+* menu command **details** : show extended image info (Exif, IPTC, XMP, ICC). See also [Metadata](https://github.com/k3b/AndroFotoFinder/wiki/Metadata)
 * menu command **slideshow** : automatic showing next image every 1.5 seconds. Tuching the image stops the slideshow
 	* Note: You can change the slide time through **Slide Show Intervall in millisecs** in the [Settings View](settings).
+* menu command **Show in new Gallery** : opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) that is prefiltered by the directory of the current image. 
 * menu command **Show in map** : show the current image in the [Geografic-Map](geographic-map) with a red marker. 
 	* Note: This menu command is only available if the photo has geo-info.
 	* Note: Green Markers are hidden in this mode.
-* menu command **Show in new Gallery** : opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) that is prefiltered by the directory of the current image. 
 * menu command **view in external geo app** : open a chooser for geo-apps (i.e. an app that understands "view geo:-uri" with the geo-info of the current photo like googlemaps, navigation-app, ...)
+* menu command **Load Context** : open a chooser to pick wich Context-Detail/Context-Button should be displayed. (New in version 0.6.1)
+	* If you long-tap in the context picker you get a context menu:
+		* **Edit**: if you know the format of properites-files and sql you can define new or edit existing the context entries. 
 * the actionbar is automatically hidden after a short time if the screen is not touched.
 	* Note: You can change this time through **Auto Hide Actionbar after millisecs** in the [Settings View](settings). "0" means do not hide.
 	

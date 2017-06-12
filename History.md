@@ -3,7 +3,6 @@
 ## backlog/some future version ? (not implemented yet)
 
 * [subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
-	* [#70](https://github.com/k3b/APhotoManager/issues/70) : Show metadata in [Image-View](Image-View)
 	* [#87](https://github.com/k3b/APhotoManager/issues/87)GUI: add/edit image title, description, rating
 * other	
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
@@ -15,11 +14,18 @@
 	  * Read/Write Tags(keywords), Gps, Title, Descrtiption, Rating to jpg-exif and xmp-sidecar. 
 	  * Read Support from iptc and jpg-embedded-xmp 
 	  * new [Settings View](settings)/Edit/Write changes to : 
-		* jpg and xmp (Create if not found)
+		* jpg and xmp (Create xmp if not found)
 		* jpg (and xmp if exists)
 		* jpg file only
 		* xmp file only
 	  * new [Settings View](settings)/Diagnostics/**LogCat jpg+xmp metadata**: If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat.
+	* [#70](https://github.com/k3b/APhotoManager/issues/70) : Optional Context Display/Button in [Image-View](Image-View): 
+		* Shows additional text that relates to last menucommand and a button to execute the command again. Examples
+			* if you called the menu command "Set geo" the context text will show latitude, longitude of the image and the context button will open the "Set geo" command.
+			* if you called the menu command "Set tags" the context text will show tags of the image and the context button will open the "Set tags" command.
+			* if you called the menu command "Rename" the context text will show file path of the image and the context button will open the "Rename" command.
+			* if you called the menu command "Details" the context text will show image-id, file path, lat/lon, tags, title, description, rating of the image and the context button will open the "Details" command.
+		* If you know SQL and the properties file format you can define context specific sql-expressions for the context text using a text editor.
 	* [#84](https://github.com/k3b/APhotoManager/issues/84) : Add option to choose xmp sidecare filenaming convention. APhotoManager-v0.6.0 and older only supports short format "file.xmp")
 		* new [Settings View](settings)/Edit/**Long xmp sidecar file name** 
 			* [_] not checked means use short format "file.xmp"

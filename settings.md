@@ -3,6 +3,7 @@ The [Settings View](settings) is used to configure the behaviour of "A Photo Man
 You can reach the [Settings View](settings) via the **settings** menu of 
 
 * [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View)
+* [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
 * [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
 
