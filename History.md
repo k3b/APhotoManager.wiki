@@ -40,6 +40,8 @@
 	* Fixed: Settings: set thumbnail folder was not working until v0.6.0
 	* [#21 language translations](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com / stringlate: 
 	  * completed Turkish by "srkn", 
+	* Fixed: gallery-multi-select: show-in-map => show-in-new-gallery: removed filter "no-geo" from blue markers
+
 
 ---  
 
