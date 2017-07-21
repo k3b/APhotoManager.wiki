@@ -44,6 +44,8 @@ The Tag Dialog is used in these Scenarios:
 	* If you tap on a marker button you toggle the marker between on and off
         * If you long tap on a marker button the item and it-s parent items are selected.
            * Example: If you long tap on bookmark ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_bookmark.png) "/_demo/holiday/habour" then the tags "_demo", "holiday" and "habour" are bookmarked.
+* ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) or "Ok" button apply the changes.
+* ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_cancel.png) or "Cancel" button or the back button closes the the view without applying the changes.
 
 
 The List shows tags that

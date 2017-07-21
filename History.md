@@ -3,45 +3,43 @@
 ## backlog/some future version ? (not implemented yet)
 
 * [subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
-	* [#87](https://github.com/k3b/APhotoManager/issues/87)GUI: add/edit image title, description, rating
 * other	
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 
 ## ready for next release v0.6.1 
 
 * [subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
-	* [#79](https://github.com/k3b/APhotoManager/issues/79): More meta data support
-	  * Read/Write Tags(keywords), Gps, Title, Descrtiption, Rating to jpg-exif and xmp-sidecar. 
-	  * Read Support from iptc and jpg-embedded-xmp 
-	  * new [Settings View](settings)/Edit/Write changes to : 
+	* Added support for Tags(keywords), Gps, Title, Descrtiption, Rating in exif and xmp-sidecar [#79](https://github.com/k3b/APhotoManager/issues/79) [#88](https://github.com/k3b/APhotoManager/issues/88) [#89](https://github.com/k3b/APhotoManager/issues/89) [#90](https://github.com/k3b/APhotoManager/issues/90)
+	*[#87 Edit Exif](https://github.com/k3b/APhotoManager/issues/87)
+	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Edit/Write changes to : 
 		* jpg and xmp (Create xmp if not found)
 		* jpg (and xmp if exists)
 		* jpg file only
 		* xmp file only
-	  * new [Settings View](settings)/Diagnostics/**LogCat jpg+xmp metadata**: If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat.
-	* [#70](https://github.com/k3b/APhotoManager/issues/70) : Optional Context Display/Button in [Image-View](Image-View): 
+	* [#84](https://github.com/k3b/APhotoManager/issues/84) : Digikam compatibility: Add option to choose xmp sidecare filenaming convention. APhotoManager-v0.6.0 and older only supports short format "file.xmp")
+	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Edit/**Long xmp sidecar file name** 
+		* [_] not checked means use short format "file.xmp"
+			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.xmp 
+			* use this setting if you use the pc software [digikam](https://jphototagger.org/) to mange your photos
+		* [X] checked means use long format "file.jpg.xmp"
+			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.jpg.xmp
+			* use this setting if you use the pc software [digikam](https://www.digikam.org/) to mange your photos
+	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Diagnostics/**LogCat jpg+xmp metadata**: If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat.
+	* [#70](https://github.com/k3b/APhotoManager/issues/70) : Optional [Context Display/Button in Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View#context): 
 		* Shows additional text that relates to last menucommand and a button to execute the command again. Examples
 			* if you called the menu command "Set geo" the context text will show latitude, longitude of the image and the context button will open the "Set geo" command.
 			* if you called the menu command "Set tags" the context text will show tags of the image and the context button will open the "Set tags" command.
 			* if you called the menu command "Rename" the context text will show file path of the image and the context button will open the "Rename" command.
 			* if you called the menu command "Details" the context text will show image-id, file path, lat/lon, tags, title, description, rating of the image and the context button will open the "Details" command.
 		* If you know SQL and the properties file format you can define context specific sql-expressions for the context text using a text editor.
-	* [#84](https://github.com/k3b/APhotoManager/issues/84) : Add option to choose xmp sidecare filenaming convention. APhotoManager-v0.6.0 and older only supports short format "file.xmp")
-		* new [Settings View](settings)/Edit/**Long xmp sidecar file name** 
-			* [_] not checked means use short format "file.xmp"
-				* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.xmp 
-				* use this setting if you use the pc software [digikam](https://jphototagger.org/) to mange your photos
-			* [X] checked means use long format "file.jpg.xmp"
-				* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.jpg.xmp
-				* use this setting if you use the pc software [digikam](https://www.digikam.org/) to mange your photos
 * [subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
-	* In the [Settings View](settings) the options are now grouped (rearanged) 
+	* In the [Settings View](https://github.com/k3b/APhotoManager/wiki/settings) the options are now grouped (rearanged) 
 	* Fixed: [#82](https://github.com/k3b/APhotoManager/issues/82) : Too many pictures listed (not only subdirectories)
 	* Fixed: Settings: set thumbnail folder was not working until v0.6.0
 	* [#21 language translations](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com / stringlate: 
 	  * completed Turkish by "srkn", 
+	  * completed chineese (zh-CN traditional and zh-TW simplified) by Liu Feng (pitumaomao)  
 	* Fixed: gallery-multi-select: show-in-map => show-in-new-gallery: removed filter "no-geo" from blue markers
-
 
 ---  
 
@@ -74,7 +72,7 @@
 		* Portuguese(Brasilian) by Nana13, 
 		* Italian by random_r, 
 		* French by Tuuux
-	* [Settings View](settings):  Added menu to **Translate** "A Photo Manager" to other languages using the [Stringlate app](https://github.com/LonamiWebs/Stringlate/). Option to automatically Install Stringlate from [F-Droid app store](https://f-droid.org) if not found.
+	* [Settings View](https://github.com/k3b/APhotoManager/wiki/settings):  Added menu to **Translate** "A Photo Manager" to other languages using the [Stringlate app](https://github.com/LonamiWebs/Stringlate/). Option to automatically Install Stringlate from [F-Droid app store](https://f-droid.org) if not found.
 
 ### **Note:** note please ignore older v0.6.0.xxxxx versions 
 
@@ -126,10 +124,10 @@ see also https://github.com/k3b/APhotoManager/milestone/10
 
 * [#21](https://github.com/k3b/APhotoManager/issues/21) updated missing italian and japanese translations via crowdwin by "random_r" and "naofum".
 * [#54](https://github.com/k3b/APhotoManager/issues/54) replaced android-s mediaDB-thumbnails with Sergey Tarasevich's  Android-Universal-Image-Loader https://github.com/nostra13/Android-Universal-Image-Loader
-	* [Settings View](settings):  **Thumbnail folder** defines the filesystem's directory where precalculated-mini-images (thumbnails) are stored and loaded from.
-* [#53](https://github.com/k3b/APhotoManager/issues/53) performance/quality/thumbnail optimisation for [Image-View](Image-View) (improving [#10](https://github.com/k3b/APhotoManager/issues/10) and [#39](https://github.com/k3b/APhotoManager/issues/39))
-	* There is a new setting **Big photo width/height** optimisation for [Image-View](Image-View) 
-	* Loading [#10 high resolution photos](https://github.com/k3b/APhotoManager/issues/10) into [Image-View](Image-View) may need up to 1,5 seconds thus preventing fast swiping through the images.
+	* [Settings View](https://github.com/k3b/APhotoManager/wiki/settings):  **Thumbnail folder** defines the filesystem's directory where precalculated-mini-images (thumbnails) are stored and loaded from.
+* [#53](https://github.com/k3b/APhotoManager/issues/53) performance/quality/thumbnail optimisation for [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) (improving [#10](https://github.com/k3b/APhotoManager/issues/10) and [#39](https://github.com/k3b/APhotoManager/issues/39))
+	* There is a new setting **Big photo width/height** optimisation for [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) 
+	* Loading [#10 high resolution photos](https://github.com/k3b/APhotoManager/issues/10) into [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) may need up to 1,5 seconds thus preventing fast swiping through the images.
 	* APhotoManager can load precalculated downscaled mini-versions (a. k. a. thumbnails) which is much faster (< 0.1 seconds) so swiping is possible again.
 	* If the photo is bigger than **Big-photo-width-height-value** then it uses thumbnails to allow fast swiping.
 	* Thumbnails means memoryefficient, fast, but lower-quality.
@@ -138,13 +136,12 @@ see also https://github.com/k3b/APhotoManager/milestone/10
 ## [v0.5.0.160629](https://github.com/k3b/APhotoManager/releases/tag/v0.5.0.160629)  available in [F-Droid app store](https://f-droid.org) since 20160701
 
 * folder-context-menu "Details" with statistics about images/thumbnails
-* folder-context-menu "Details" with statistics about images/thumbnails
 * Fixed [#52](https://github.com/k3b/APhotoManager/issues/52) create submenue "more ..."	
 * Fixed [#36](https://github.com/k3b/APhotoManager/issues/36) special mediadb and local handling of ".nomedia" in folders
 * Fixed minor bug [#34 Filter in "new gallery instance" sometimes not editable when opend from imageview](https://github.com/k3b/APhotoManager/issues/34)
 * Fixed [#44 empty copyTo/moveTo dir picker after navigating picker to root-directory](https://github.com/k3b/APhotoManager/issues/44)
 * [#21 additional languages](https://github.com/k3b/APhotoManager/issues/21) added translations: italian  by "random_r" and dutch by keunes.
-* added [#38](https://github.com/k3b/APhotoManager/issues/38) Add Menu-item "view in external geo app" for [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) and [Geographic-Map](geographic-map)
+* added [#38](https://github.com/k3b/APhotoManager/issues/38) Add Menu-item "view in external geo app" for [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) and [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
 * added Crash/Debug support: Datetime as part of the crash-log-filename i.e. /mnt/sdcard/copy/log/androFotofinder.logcat-20160509-195217.txt
 * added [#37](https://github.com/k3b/APhotoManager/issues/37) APhotoManager as gallery-replacement for OpenCamera http://opencamera.sourceforge.net
 * added status images to english homepage for translations [![Crowdin](https://d322cqt584bo4o.cloudfront.net/androFotoFinder/localized.svg)](https://crowdin.com/project/androFotoFinder) and travis-build (branch FDroid ![](https://travis-ci.org/k3b/APhotoManager.svg?branch=FDroid)) and (branch master ![](https://travis-ci.org/k3b/APhotoManager.svg?branch=master))
@@ -180,7 +177,7 @@ see also https://github.com/k3b/APhotoManager/milestone/10
 	
 ## [v0.4.3.151201](https://github.com/k3b/APhotoManager/issues?q=milestone%3Av0.4.3.151201)  available in [F-Droid app store](https://f-droid.org)  since 2015-12-01
 
-* [#22 Added "Show in map" action](https://github.com/k3b/APhotoManager/issues/22) to [Gallery-View](Gallery-View) and [Image-View](Image-View) to show the current or selected images in the [Geographic-Map](geographic-map)
+* [#22 Added "Show in map" action](https://github.com/k3b/APhotoManager/issues/22) to [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) and [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) to show the current or selected images in the [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
 * [#23 Set Geo with picker history](https://github.com/k3b/APhotoManager/issues/23)
 	* The previous geo-picks for "Set Geo" are shown as blue markers if you select the geo from a map.
 * [#17: Image View auto-hide Actionbar](https://github.com/k3b/APhotoManager/issues/17).
@@ -193,10 +190,10 @@ see also https://github.com/k3b/APhotoManager/milestone/10
 
 * after app crash the errorlog (logcat) is written to /mnt/sdcard/copy/log/APhotoManager.logcat*.txt
 * renamed from "a Foto Finder" to "a Photo Manager" to avoid naming collision with other names.
-* added [Bookmark](Bookmarks) support in [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) and [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View).
+* added [Bookmark](https://github.com/k3b/APhotoManager/wiki/Bookmarks) support in [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) and [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View).
 * [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) :
 	* added menu
-		* Load [Bookmark](Bookmarks) from ...
+		* Load [Bookmark](https://github.com/k3b/APhotoManager/wiki/Bookmarks) from ...
 		* Details to show current sql 
 		* Start Media Scanner
 * [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) : 
@@ -212,18 +209,18 @@ see also https://github.com/k3b/APhotoManager/milestone/10
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) :
 	* menu to open [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
 		* purpose: Filter the photos that are visible in the map.
-		* if [Geographic-Map](geographic-map) is opened without [intent-extra-de.k3b.extra.FILTER parameter](intentapi#filter) the map is opend with the last used filter.
+		* if [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) is opened without [intent-extra-de.k3b.extra.FILTER parameter](https://github.com/k3b/APhotoManager/wiki/intentapi#filter) the map is opend with the last used filter.
 	* improved menu "zoom to fit"
-	* [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi): support for [de.k3b.extra.FILTER string](intentapi#filter)
+	* [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi): support for [de.k3b.extra.FILTER string](https://github.com/k3b/APhotoManager/wiki/intentapi#filter)
 	* Bugfix: Map-Contextmenu popup-position at marker.
 * [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View) :
-	* "Save [Bookmark](Bookmarks) as" and "Load [Bookmark](Bookmarks) from" menu of current filter as query file in /storage/sdcard0/databases/sql/*.query
-	* Long-pressing in "Load [Bookmark](Bookmarks) from" opens a contextmenu to edit, rename, delete a bookmarkfile.
+	* "Save [Bookmark](https://github.com/k3b/APhotoManager/wiki/Bookmarks) as" and "Load [Bookmark](https://github.com/k3b/APhotoManager/wiki/Bookmarks) from" menu of current filter as query file in /storage/sdcard0/databases/sql/*.query
+	* Long-pressing in "Load [Bookmark](https://github.com/k3b/APhotoManager/wiki/Bookmarks) from" opens a contextmenu to edit, rename, delete a bookmarkfile.
 * [Folder- or Date-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker):  
 	* long-tapping-folder-contextmenu "Show in new Gallery" opens a new prefiltered [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View)
 	* [#11](https://github.com/k3b/APhotoManager/issues/11) Folder name in bold and counts in non-bold.
 * [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi): intent VIEW mime="image/*" + data=file:xxx or android.intent.extra.STREAM=file:xxx
-    * de.k3b.extra.SQL is now in human readable string format (Same format as [Bookmark](Bookmarks) or .query file.
+    * de.k3b.extra.SQL is now in human readable string format (Same format as [Bookmark](https://github.com/k3b/APhotoManager/wiki/Bookmarks) or .query file.
 	* [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) if xxx is an existing image file. 
 	* else [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) where xxx is used as a path filter
 * [#16 Media scanner for android below 4.4](https://github.com/k3b/APhotoManager/issues/16)
@@ -235,7 +232,7 @@ see also https://github.com/k3b/APhotoManager/milestone/10
 ## [v0.4.1.150911](https://github.com/k3b/APhotoManager/issues?q=milestone%3Av0.4.1) available in [F-Droid app store](https://f-droid.org) since 2015-09-12
 
 * [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) :
-	* [Selection](Gallery-View#Multiselection): add/remove [all visible](Gallery-View#CurrentSet)
+	* [Selection](https://github.com/k3b/APhotoManager/wiki/Gallery-View#Multiselection): add/remove [all visible](https://github.com/k3b/APhotoManager/wiki/Gallery-View#CurrentSet)
 	* [#4 set geo: modify photo-s gps-location using a map view](https://github.com/k3b/APhotoManager/issues/4)
 * [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) : 
 	* [#2 Share/Edit](https://github.com/k3b/APhotoManager/issues/2)/Rename/Delete/Copy/Move

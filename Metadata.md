@@ -9,14 +9,15 @@ In "A Photo Manager" **image meta data** is used to [find photos](https://github
 * Latitude: in degrees north. (-90 .. +90)
 * Longitude: in degrees east. (-180 .. + 180)
 * Tags: aka Keywords/Categories/VirtualAlbum (Since 0.6.0)
-* Added in 0.6.0 in scanner/mediadb but without edit/show support
-  * Title: Short text used as caption 
-  * Description: Longer text, may have more than one line
-  * Rating: 5=best .. 1=worst or 0/null unknown
+* Title: Short text used as caption 
+* Description: Longer text, may have more than one line
+* Rating: 5=best .. 1=worst or 0/null unknown
 
 Note: A complete, up to date list can be found in [IMetaApi.java](https://github.com/k3b/APhotoManager/blob/FDroid/fotolib2/src/main/java/de/k3b/media/IMetaApi.java)
 
 Note: In [Image-View](https://github.com/k3b/AndroFotoFinder/wiki/Image-View) menu command **details** you can see the image meta data (Exif, IPTC, XMP, ICC)
+
+Note: In [Exif-Edit](Exif-Edit) to edit the meta data of one or more photos.
 
 ## <a name='standards'>Exif, xmp and iptc:</a> 
 

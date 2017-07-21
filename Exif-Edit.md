@@ -1,0 +1,61 @@
+The [Exif-Edit](Exif-Edit) view is used to show and edit [meta data of photos](https://github.com/k3b/APhotoManager/wiki/Metadata).
+Meta data is used by [Filter-View](Filter-View) to find photos.
+
+You can reach the [Exif-Edit](Exif-Edit) via
+* [Image-View](Image-View) via the **Edit Exif** menu.
+* [Gallery-View](Gallery-View) in multi selection mode via the **Edit Exif** menu.
+* Form any android app that supports "edit" jpg
+
+## Features:
+
+![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/ExifEdit.png)
+
+* **Title** a short text/header about the photo
+	* Note: If title starts with "+" then the value is appended to the current value if the current value does not contain the text yet.
+		* Example usecase: 
+			* first you select all holiday photos and add as title "holiday on crete"
+			* then you select the harbour photos of that holiday and set "+ at harbour"
+				* some photo will get "holiday on crete at harbour"
+	* Note: Twitter-like tagging: you can add/assign tags to the photo using #tagName If you enter a "#" character the [Tags](Tags) opens where you can filter/select/add a text that also becomes a tag.
+		* if you enter a value in the tag-filter field and press ok ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) the filter value will be added to the edit and you create and add a new tag, if it doesnot exist yet.
+		* if you enter a value in the tag-filter field and press cancle ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_cancel.png) no tag is inserted, created or assigned.
+		* if tap on a tag in the list the tag dialog closes and the selected tag will be added to the edit and you create and add a new tag, if it doesnot exist yet.
+		
+* **Description** a longer text as description of the photo
+	* Note: If Description starts with "+" see title. 
+	* Note: Twitter-like tagging with "#" see title.
+* **Rating** a quality value for the photo. 5=best, 1=worst, 0=unknown
+* **[Tags](Tags)** (aka keywords, categories, searchtearm)
+* **Date** when the photo was taken. 
+	* you can pick the date with the first "..." button. 
+	* you can pick the time with the second "..." button. 
+	* you can enter date in the format yyyy-mm-ddThh:mm:ss .
+	* Example: 
+		* "2007-12-24T12:34:56" means december 24th, 2007 34 minutes and 56 seconds past 12 o'clock (noon).
+	* Note: In multi selection mode the datetime value change is relative.
+		* Example for relative datetime change (i.e. you forgot to set the camera date):
+			* you have selected 3 photos that initally have thes date values 2001-01-01T04:11:52, 2001-01-03T08:06:05, 2001-01-04T09:12:08
+			* [Exif-Edit](Exif-Edit) initially shows datetime of first selected photo: 2001-01-01T04:11:52
+			* you change datetime to 2017-07-03T14:22:52. You added 16 years 6 months 2 days 10 hours and 11 minutes.
+			* after applying the changes with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) the datetime values of all selected photo will added 16 years 6 months 2 days 10 hours and 11 minutes.
+			* the new values will become 2017-07-03T14:22:52, 2017-07-05T18:17:05, 2017-07-06T19:23:08
+* **Latitude and Longitude** geo info where the photo was taken.
+	* you can pick the location with the "..." button. 
+* ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) or "Ok" button takes the changes and apply them to current/selected photos.
+* ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_cancel.png) or "Cancel" button or the back button closes the the view without affecting the photos.
+		
+
+Note: When you tab the **history button** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_history)
+at the end of an edit field you get a popup where you can select one of the 10 previous values.			
+			
+## <a name='api'>Intent-API</a> 
+
+* action=EDIT
+* mime="image/*"
+* [extra[android.intent.extra.TITLE string]](intentapi#EXTRA_TITLE)
+* data=file:{/path/path/.../file.ext} or extra[android.intent.extra.STREAM]=file:{/path/path/.../file.ext}
+  * example file:/storage/sdcard0/copy/hello.jpg
+* data=content:/external/images/media/{id} or extra[android.intent.extra.STREAM]=content:/external/images/media/{id}
+  * opens image belonging to {id} in [Exif-Edit](https://github.com/k3b/APhotoManager/wiki/Exif-Edit) 
+  * example content:/external/images/media/52173
+	* opens image with id=52173

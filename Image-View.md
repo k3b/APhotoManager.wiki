@@ -13,10 +13,8 @@ You can reach the [Image-View](Image-View) via
 * Shows one current photo.
 	* Guestures: Two finger to zoom image; scroll left,right,up,down
 	* swiping for next/previous image
-* Optioal Context Display: (new in version 0.6.1)
+* Optioal [Context Display](Image-View#context): (new in version 0.6.1)
 	* Shows additional text that relates to last menucommand and a button to execute the command again
-		* example: after executing the command "Set Tags" the display shows image-s tags and a button to set tags
-		* example: after executing the command "Set Geo" the display shows image-s geo latitude/longitude and a button to set ge0
 * file operations edit/copy/rename/move/delete/set-geo/set-tags
 	* Move and Rename is blocked while Media Scanner is active to avoid conflicts/inconsistent data.
 	* The **set geo** menu allows you to change the photos geo location (latitude/longitude).
@@ -30,13 +28,11 @@ You can reach the [Image-View](Image-View) via
 	* Note: This menu command is only available if the photo has geo-info.
 	* Note: Green Markers are hidden in this mode.
 * menu command **view in external geo app** : open a chooser for geo-apps (i.e. an app that understands "view geo:-uri" with the geo-info of the current photo like googlemaps, navigation-app, ...)
-* menu command **Load Context** : open a chooser to pick wich Context-Detail/Context-Button should be displayed. (New in version 0.6.1)
-	* If you long-tap in the context picker you get a context menu:
-		* **Edit**: if you know the format of properites-files and sql you can define new or edit existing the context entries. 
+* menu command **Load Context** : open a chooser to pick wich [Context-Detail/Context-Button](Image-View#context) should be displayed. (New in version 0.6.1)
 * the actionbar is automatically hidden after a short time if the screen is not touched.
 	* Note: You can change this time through **Auto Hide Actionbar after millisecs** in the [Settings View](settings). "0" means do not hide.
-	
-### Note:
+
+## <a name='quality'>Image Quality/Speed/Memory consumption:</a>
 
 (Since 0.5.1) You can adjust photo quality/performance through **Big photo width/height** in the [Settings View](settings).
 
@@ -48,7 +44,73 @@ You can reach the [Image-View](Image-View) via
 
 For more details see [#10](https://github.com/k3b/APhotoManager/issues/10), [#39](https://github.com/k3b/APhotoManager/issues/39), [#53](https://github.com/k3b/APhotoManager/issues/53) 
 
+## <a name='context'>Context-Display/Context-Button:</a>
 	
+Since app version 0.6.1 the Image-View remembers the last executed image menu command and 
+
+* shows the **context-button** to re-execute this command.
+* shows the **context-display** with additional text that relates to this command
+
+Example:
+
+* after executing the command "Set Tags" the display shows image-s tags and a button to set tags
+* after executing the command "Set Geo" the display shows image-s geo latitude/longitude and a button to set geo
+
+Note:
+
+* Long-press on the context-button shows the current function as a tooltip.
+* If the last executed command was not an image menu command the context-button/context-display is hidden
+* The menu command **Load Context** opens a chooser to pick the [context](Image-View#context) to be displayed.
+	* If you long-tap in the context picker you get a context menu:
+		* **Edit**: Opens a text editor that opens the properites-file ImageContextSqlDef.properties that defines names and sql to calculate the content for context-display. 
+	
+### <a name='properties'>Userdefined Context-Display</a>
+
+When you first call **edit** from the menu command **Load Context plus long-tap plus edit** the file 
+/storage/sdcard0/databases/sql/ImageContextSqlDef.properties is generated that contains all predefined Context-Display-definitions 
+in the properties file format
+
+* menu-name=context-display-sql-expression
+
+TODO 
+
+* ImageContextSqlDef.properties
+* '|' = newline
+* ${sqlexpresson} and ${sqlexpresson|}
+	* **Bookmark folder** defines the filesystem's directory where [Bookmark files](https://github.com/k3b/APhotoManager/wiki/Bookmarks) are stored.
+
+Note: You can change folder through **Report Folder** in the [Settings View](settings).
+
+Details=\#${_id} ${_data}|${title|}${description|}${datetime(datetaken /1000, 'unixepoch', 'localtime')|}${datetime(date_modified /1000, 'unixepoch', 'localtime')|}${datetime(duration /1000, 'unixepoch', 'localtime')|}${replace(tags,';;', '; ')|}${latitude || ',' || longitude|}${substr('*****',1,bookmark)|}
+Show\ in\ map=latitude || ',' || longitude
+Copy=_data
+View\ in\ external\ geo\ app=latitude || ',' || longitude
+Set\ geo=latitude || ',' || longitude
+Move=_data
+html-test=hello <b><font color\='red'>${_data}</font></b>
+Set\ Tags=replace(tags,';;', '; ')
+Rename=_data
+
+_id
+_data
+title
+description
+datetime(datetaken /1000, 'unixepoch', 'localtime')
+datetime(date_modified /1000, 'unixepoch', 'localtime'
+datetime(duration /1000, 'unixepoch', 'localtime')
+replace(tags,';;', '; ')
+latitude || ',' || longitude
+substr('*****',1,bookmark)
+
+
+
+
+
+
+
+
+
+
 ## <a name='api'>Intent-API</a> 
 
 * action=VIEW/SEND/SENDTO
@@ -64,6 +126,6 @@ For more details see [#10](https://github.com/k3b/APhotoManager/issues/10), [#39
 	* opens image with id=52173
 
 
-See also
+## See also
 
 * [Issues related to image view](https://github.com/k3b/APhotoManager/labels/mod%20image%20view)		

@@ -32,6 +32,8 @@ You can reach the [Filter-View](Filter-View) via
 		* tags marked with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_add.png) correspond to **+Tags**
 		* tags marked with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_remove.png) correspond to **-Tags**
 	* Example: if you mark the tags *peter*, *harbour", *night* with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_add.png) and the tag "winter" with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_remove.png) then you will get all pictures of *peter* at a *harbour" at *night* that are not related to "winter". 
+* Rating: 5=best .. 1=worst or 0/null unknown
+	* Example: if you select 2 stars then only images with 2 or more stars are shown
 * geo
 	* [ ] With no geo info: When checked 
 		* only photos without geo-infos are visible
@@ -47,6 +49,9 @@ You can reach the [Filter-View](Filter-View) via
 
 Each field in the [Filter-View](Filter-View) corresponds to a field of [EXTRA de.k3b.extra.FILTER](intentapi#filter) of the [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi).
 
+Note: When you tab the **history button** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_history)
+at the end of an edit field you get a popup where you can select one of the 10 previous values.			
+			
 Menu commands
 
 * If you press the "Save Bookmark as ..." menu you will be asked for the name of a [Bookmark](Bookmarks) file where the [Current criteria](Gallery-View#CurrentSet) will be saved to.
@@ -58,4 +63,6 @@ Menu commands
 
 See also
 
+* Use [Exif-Edit](Exif-Edit) to edit the meta data of a photo.
+* [supported meta data tags, title, description, ... from exif,xmp,iptc](https://github.com/k3b/APhotoManager/wiki/Metadata)
 * [Issues related to filtering](https://github.com/k3b/APhotoManager/labels/mod%20filtering)

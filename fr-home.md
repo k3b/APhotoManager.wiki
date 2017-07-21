@@ -11,6 +11,7 @@ nl,&nbsp;
 pl,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru&nbsp;
   <a href="https://github.com/k3b/APhotoManager/wiki/tr-home">tr</a>
+  &nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-CN-home">zh-CN</a>&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-TW-home">zh-TW</a>
         </li>
 		<li><a href="https://github.com/k3b/APhotoManager/issues/21">Aidez-nous à traduire dans d'autres langues.</a></li>
 		</ul>

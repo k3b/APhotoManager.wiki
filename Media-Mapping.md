@@ -1,4 +1,5 @@
-Generated on Sat Apr 29 18:30:33 CEST 2017 with fotolib/src/tests/de.k3b.media.MediaMappingTests
+Generated on Mon Jul 03 19:45:26 UTC 2017 with fotolib2/src/tests/de.k3b.media.MediaMappingTests
+
 **de.k3b.media.MediaCsvItem**
 
 | property | #1 | #2 | #3 | #4 | #5 | #6 | #7 | #8 | #9 |
@@ -16,7 +17,7 @@ Generated on Sat Apr 29 18:30:33 CEST 2017 with fotolib/src/tests/de.k3b.media.M
 
 | property | #1 | #2 | #3 | #4 | #5 | #6 | #7 | #8 | #9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DateTimeTaken | ExifIFD0.DATETIME_ORIGINAL | ExternalXmp.DateTimeTaken | InternalXmp.DateTimeTaken | 
+| DateTimeTaken | ExifSubIFD.DATETIME_ORIGINAL | ExternalXmp.DateTimeTaken | InternalXmp.DateTimeTaken | 
 | Latitude | ExifGps.Latitude | ExternalXmp.Latitude | InternalXmp.Latitude | 
 | Longitude | ExifGps.Longitude | ExternalXmp.Longitude | InternalXmp.Longitude | 
 | Title | ExternalXmp.Title | Exif.XPTITLE | IptcDirectory.TAG_HEADLINE | InternalXmp.Title | 
@@ -40,10 +41,11 @@ Generated on Sat Apr 29 18:30:33 CEST 2017 with fotolib/src/tests/de.k3b.media.M
 
 | property | #1 | #2 | #3 | #4 | #5 | #6 | #7 | #8 | #9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DateTimeTaken | XMP-xmp.CreateDate | photoshop.DateCreated | XMP-exif.DateTimeOriginal | 
+| DateTimeTaken | XMP-xmp.CreateDate | photoshop.DateCreated | XMP-exif.DateTimeOriginal | MicrosoftPhoto.DateAcquired | 
 | Latitude | XMP-exif.GPSLatitude | 
 | Longitude | XMP-exif.GPSLongitude | 
 | Title | XMP-dc.title | 
 | Description | XMP-dc.description | 
-| Tags | XMP-dc.subject | 
+| Tags | XMP-dc.subject | MicrosoftPhoto.LastKeywordXMP | MicrosoftPhoto.LastKeywordIPTC | 
 | Rating | XMP-xmp.Rating | 
+

@@ -5,6 +5,7 @@ English:
 * [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View)
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
 * [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
+* [Exif-Edit](Exif-Edit) to edit the meta data of a photo.
 * [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
 * [Tags](https://github.com/k3b/APhotoManager/wiki/Tags)
 * [Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
@@ -18,29 +19,16 @@ English:
   * [geotag-multible-photos](https://github.com/k3b/APhotoManager/wiki/Howto-geotag-multible-photos)
   * [pc android meta sync](https://github.com/k3b/APhotoManager/wiki/sync)
 
-ro romanian Român
+Other languages:
 
-* [Acasa](https://github.com/k3b/APhotoManager/wiki/ro-Home)
-* [Caracteristici](https://github.com/k3b/APhotoManager/wiki/ro-features)
-* [Filtru de Vizualizare](https://github.com/k3b/APhotoManager/wiki/ro-Filter-View)
-* [Marcaje](https://github.com/k3b/APhotoManager/wiki/ro-Bookmarks)
-
-de german Deutsch
-
-* [Homepage](https://github.com/k3b/APhotoManager/wiki/de-home)
-
-fr french Français
-
-* [Homepage](https://github.com/k3b/APhotoManager/wiki/fr-home)
-
-it italian Italianio
-
-* [Homepage](https://github.com/k3b/APhotoManager/wiki/it-home)
-
-ja japanese 日本人
-
-* [Homepage](https://github.com/k3b/APhotoManager/wiki/ja-home)
-
-tr Turkish Türk 
-
-* [Homepage](https://github.com/k3b/APhotoManager/wiki/tr-home)
+* [de german Deutsch](https://github.com/k3b/APhotoManager/wiki/de-home)
+* [fr french Français](https://github.com/k3b/APhotoManager/wiki/fr-home)
+* [it italian Italianio](https://github.com/k3b/APhotoManager/wiki/it-home)
+* [ja japanese 日本人](https://github.com/k3b/APhotoManager/wiki/ja-home)
+* [ro romanian Român](https://github.com/k3b/APhotoManager/wiki/ro-Home)
+    * [Caracteristici](https://github.com/k3b/APhotoManager/wiki/ro-features)
+    * [Filtru de Vizualizare](https://github.com/k3b/APhotoManager/wiki/ro-Filter-View)
+    * [Marcaje](https://github.com/k3b/APhotoManager/wiki/ro-Bookmarks)
+* [tr Turkish Türk](https://github.com/k3b/APhotoManager/wiki/tr-home)
+* [zh-CN Chinese traditional 中國傳統的](https://github.com/k3b/APhotoManager/wiki/zh-CN-home)
+* [zh-TW Chinese simplified  简体中文](https://github.com/k3b/APhotoManager/wiki/zh-TW-home)
