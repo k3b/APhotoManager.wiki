@@ -5,7 +5,7 @@ English:
 * [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View)
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
 * [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
-* [Exif-Edit](Exif-Edit) to edit the meta data of a photo.
+* [Exif-Edit](Exif-Edit) of photo(s).
 * [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
 * [Tags](https://github.com/k3b/APhotoManager/wiki/Tags)
 * [Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks)

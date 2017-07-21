@@ -14,7 +14,19 @@ Other Android apps can use parts of "a Photo Manager" throught the "Intent api".
   * action="PICK" or "GET_CONTENT"
   * if mimeType="image/*" 
   * returns null (cancel) or intent with content-uri for the selected photo in the callers onActivityResult()
-
+* Edit Exif of a jpg
+	* action=EDIT
+	* mime="image/*"
+* [extra[android.intent.extra.TITLE string]](intentapi#EXTRA_TITLE)
+* data=file:{/path/path/.../file.ext} or extra[android.intent.extra.STREAM]=file:{/path/path/.../file.ext}
+  * example file:/storage/sdcard0/copy/hello.jpg
+* data=content:/external/images/media/{id} or extra[android.intent.extra.STREAM]=content:/external/images/media/{id}
+  * opens image belonging to {id} in [Exif-Edit](https://github.com/k3b/APhotoManager/wiki/Exif-Edit) 
+  * example content:/external/images/media/52173
+	* opens image with id=52173
+  
+  
+  
 ## <a name='uri'>Uri formats</a>
   
 "a Photo Manager" supports these uri formats for data={xxx} or extra[android.intent.extra.STREAM]={xxx}
