@@ -41,7 +41,7 @@ You can reach the [Filter-View](Filter-View) via
 	* **Geo Area** where the photo was taken as Lat(itude north) and Lon(gitude east).  The first field is **from** the second field is **to** .
 		* you can pick a geo area through the [Geographic-Map](Geographic-Map) with the "..." button. 
 		* you can enter a start and/or a end valus in decimal degrees format.
-		* negagive values indicate latitude south or longitude "west".
+		* negative values indicate latitude south or longitude "west".
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) or "Ok" button takes the current filter and updates the caller:
   * [Gallery-View](Gallery-View): to update which photos are visible.
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_cancel.png) or "Cancel" button or the back button closes the picker without affecting [Gallery-View](Gallery-View).

@@ -23,12 +23,12 @@ sortieren, kopieren, löschen, senden, ändern von gps exif daten und Tags(Suchb
     <li>
     <a href="https://github.com/k3b/APhotoManager/wiki/Filter-View">Bilder finden</a>, per
       <ul>
-         <li>Schnellsuche in Dateipfad, Dateiname, Bildtitel, Bildbeschreibung, Tags(Suchbegriffe) mit Platzhaltern (neu in version 0.6.0)</li>
+         <li>Schnellsuche in Dateipfad, Dateiname, Bildtitel, Bildbeschreibung, Tags(Suchbegriffe) mit Platzhaltern </li>
 		<li>Ordner (mit hirachischer
         <a href="https://github.com/k3b/APhotoManager/wiki/Folder-Picker">Ordnerauswahl</a>)</li>
         <li>Ordner/Dateinamen mit Platzhaltern</li>
         <li>Datum</li>
-		<li>Enthaltene/nicht enthaltene Tags(Suchbegriffe) mit Platzhaltern (neu in version 0.6.0)</li>
+		<li>Enthaltene/nicht enthaltene Tags(Suchbegriffe) mit Platzhaltern </li>
         <li>Gebiet auf einer
         <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map">Landkarte</a> (für Bilder mit Gps-Exif-Infos)</li>
       </ul>
@@ -53,7 +53,7 @@ sortieren, kopieren, löschen, senden, ändern von gps exif daten und Tags(Suchb
     <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map">geografische Karte</a> zeigt Marker an den Orten, an denen
     Fotos aufgenommen wurden</li>
     <li>Änderungen an den Photo-Metadaten (Exif-Geo, Tags(Suchbegriffe), Pfad, Dateiname, ...) können
-    zwischen MS-Windows-Pc und Android übertragen werden (neu in version 0.6.0).
+    zwischen MS-Windows-Pc und Android übertragen werden .
     Details siehe <a href="https://github.com/k3b/APhotoManager/wiki/sync">Sync between Android and PC</a>.</li>
     <li>Alle Dateioperationen
       <ul>

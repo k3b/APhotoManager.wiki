@@ -9,21 +9,20 @@
 ## ready for next release v0.6.1 
 
 * [subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
-	* Added support for Tags(keywords), Gps, Title, Descrtiption, Rating in exif and xmp-sidecar [#79](https://github.com/k3b/APhotoManager/issues/79) [#88](https://github.com/k3b/APhotoManager/issues/88) [#89](https://github.com/k3b/APhotoManager/issues/89) [#90](https://github.com/k3b/APhotoManager/issues/90)
+	* Added support for Tags(keywords), Gps, Title, Descrtiption, Rating in exif and xmp-sidecar [#79](https://github.com/k3b/APhotoManager/issues/79) [#88](https://github.com/k3b/APhotoManager/issues/88) [#91](https://github.com/k3b/APhotoManager/issues/91) [#89](https://github.com/k3b/APhotoManager/issues/89) [#90](https://github.com/k3b/APhotoManager/issues/90)
 	*[#87 Edit Exif](https://github.com/k3b/APhotoManager/issues/87)
 	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Edit/Write changes to : 
 		* jpg and xmp (Create xmp if not found)
 		* jpg (and xmp if exists)
 		* jpg file only
 		* xmp file only
-	* [#84](https://github.com/k3b/APhotoManager/issues/84) : Digikam compatibility: Add option to choose xmp sidecare filenaming convention. APhotoManager-v0.6.0 and older only supports short format "file.xmp")
+	* [#84](https://github.com/k3b/APhotoManager/issues/84) : Digikam compatibility: Add option to choose xmp sidecare filenaming convention (file.jpg.xmp) . APhotoManager-v0.6.0 and older only supports short format "file.xmp")
 	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Edit/**Long xmp sidecar file name** 
-		* [_] not checked means use short format "file.xmp"
-			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.xmp 
-			* use this setting if you use the pc software [digikam](https://jphototagger.org/) to mange your photos
 		* [X] checked means use long format "file.jpg.xmp"
 			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.jpg.xmp
 			* use this setting if you use the pc software [digikam](https://www.digikam.org/) to mange your photos
+		* [ ] not checked means use short format "file.xmp"
+			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.xmp 
 	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Diagnostics/**LogCat jpg+xmp metadata**: If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat.
 	* [#70](https://github.com/k3b/APhotoManager/issues/70) : Optional [Context Display/Button in Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View#context): 
 		* Shows additional text that relates to last menucommand and a button to execute the command again. Examples
@@ -37,8 +36,10 @@
 	* Fixed: [#82](https://github.com/k3b/APhotoManager/issues/82) : Too many pictures listed (not only subdirectories)
 	* Fixed: Settings: set thumbnail folder was not working until v0.6.0
 	* [#21 language translations](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com / stringlate: 
-	  * completed Turkish by "srkn", 
-	  * completed chineese (zh-CN traditional and zh-TW simplified) by Liu Feng (pitumaomao)  
+	  * Chineese (zh-CN traditional and zh-TW simplified) by Liu Feng (pitumaomao) completed (new),
+	  * Turkish by "srkn" completed, 
+	  * Japanese by "naofum" completed,
+	  * German and English by "k3b" completed,
 	* Fixed: gallery-multi-select: show-in-map => show-in-new-gallery: removed filter "no-geo" from blue markers
 
 ---  
@@ -74,7 +75,7 @@
 		* French by Tuuux
 	* [Settings View](https://github.com/k3b/APhotoManager/wiki/settings):  Added menu to **Translate** "A Photo Manager" to other languages using the [Stringlate app](https://github.com/LonamiWebs/Stringlate/). Option to automatically Install Stringlate from [F-Droid app store](https://f-droid.org) if not found.
 
-### **Note:** note please ignore older v0.6.0.xxxxx versions 
+### **Note:** please ignore older v0.6.0.xxxxx versions 
 
 v0.6.0.170309 (25), v0.6.0.170315 (26), v0.6.0.170402 (27), v0.6.0.170404 (28), v0.6.0.170421 (29) 
 these are failed atempts to make the next version available in F-Droid appstore

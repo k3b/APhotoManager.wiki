@@ -30,5 +30,5 @@ Other languages:
     * [Filtru de Vizualizare](https://github.com/k3b/APhotoManager/wiki/ro-Filter-View)
     * [Marcaje](https://github.com/k3b/APhotoManager/wiki/ro-Bookmarks)
 * [tr Turkish Türk](https://github.com/k3b/APhotoManager/wiki/tr-home)
-* [zh-CN Chinese traditional 中國傳統的](https://github.com/k3b/APhotoManager/wiki/zh-CN-home)
+* [zh-CN Chinese traditional 繁体中文](https://github.com/k3b/APhotoManager/wiki/zh-CN-home)
 * [zh-TW Chinese simplified  简体中文](https://github.com/k3b/APhotoManager/wiki/zh-TW-home)
