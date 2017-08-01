@@ -11,7 +11,7 @@
       <a href="https://github.com/k3b/APhotoManager/wiki/ro-home">罗马尼亚语</a>，俄语
 	  &nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-CN-home">zh-CN</a>&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-TW-home">zh-TW</a>
 	  </li>
-	  
+      </ul>
       <li>
         <b>帮助我们把这个应用程序翻译成其他语言：</b>
         <ul>
