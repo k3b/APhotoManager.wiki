@@ -3,27 +3,29 @@
 ## backlog/some future version ? (not implemented yet)
 
 * [subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
+	* todo #92: Exif-Edit: Set Tags via "Select from photo with tags"
 * other	
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 
 ## ready for next release v0.6.1 
 
 * [subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
-	* Added support for Tags(keywords), Gps, Title, Descrtiption, Rating in exif and xmp-sidecar [#79](https://github.com/k3b/APhotoManager/issues/79) [#88](https://github.com/k3b/APhotoManager/issues/88) [#91](https://github.com/k3b/APhotoManager/issues/91) [#89](https://github.com/k3b/APhotoManager/issues/89) [#90](https://github.com/k3b/APhotoManager/issues/90)
-	*[#87 Edit Exif](https://github.com/k3b/APhotoManager/issues/87)
-	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Edit/Write changes to : 
+	* [#87 Edit Exif](https://github.com/k3b/APhotoManager/issues/87)
+	* Added processing support for Tags(keywords), Gps, Title, Descrtiption, Rating in jpg-exif and xmp-sidecar [#79](https://github.com/k3b/APhotoManager/issues/79) [#88](https://github.com/k3b/APhotoManager/issues/88) [#91](https://github.com/k3b/APhotoManager/issues/91) [#89](https://github.com/k3b/APhotoManager/issues/89) [#90](https://github.com/k3b/APhotoManager/issues/90)
+	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Edit/ **Write changes to** : 
 		* jpg and xmp (Create xmp if not found)
 		* jpg (and xmp if exists)
 		* jpg file only
 		* xmp file only
-	* [#84](https://github.com/k3b/APhotoManager/issues/84) : Digikam compatibility: Add option to choose xmp sidecare filenaming convention (file.jpg.xmp) . APhotoManager-v0.6.0 and older only supports short format "file.xmp")
-	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Edit/**Long xmp sidecar file name** 
-		* [X] checked means use long format "file.jpg.xmp"
+	* [#84](https://github.com/k3b/APhotoManager/issues/84) : Digikam compatibility: Add option to choose **xmp sidecare filenaming convention** (file.jpg.xmp) . APhotoManager-v0.6.0 and older only supports short format "file.xmp")
+	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Edit/ **xmp sidecar file name long or short** 
+		* [X] checked means use **long** format **"file.jpg.xmp"**
 			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.jpg.xmp
 			* use this setting if you use the pc software [digikam](https://www.digikam.org/) to mange your photos
-		* [ ] not checked means use short format "file.xmp"
+		* [ ] not checked means use **short** format **"file.xmp"**
 			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.xmp 
-	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Diagnostics/**LogCat jpg+xmp metadata**: If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat.
+	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Diagnostics/**LogCat jpg+xmp metadata**: 
+		* If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat.
 	* [#70](https://github.com/k3b/APhotoManager/issues/70) : Optional [Context Display/Button in Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View#context): 
 		* Shows additional text that relates to last menucommand and a button to execute the command again. Examples
 			* if you called the menu command "Set geo" the context text will show latitude, longitude of the image and the context button will open the "Set geo" command.
