@@ -2,14 +2,14 @@
 
 ## backlog/some future version ? (not implemented yet)
 
-* [subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
+* [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
 	* todo #92: Exif-Edit: Set Tags via "Select from photo with tags"
-* other	
+* [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 
 ## ready for next release v0.6.1 
 
-* [subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
+* [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
 	* [#87 Edit Exif](https://github.com/k3b/APhotoManager/issues/87)
 	* Added processing support for Tags(keywords), Gps, Title, Descrtiption, Rating in jpg-exif and xmp-sidecar [#79](https://github.com/k3b/APhotoManager/issues/79) [#88](https://github.com/k3b/APhotoManager/issues/88) [#91](https://github.com/k3b/APhotoManager/issues/91) [#89](https://github.com/k3b/APhotoManager/issues/89) [#90](https://github.com/k3b/APhotoManager/issues/90)
 	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Edit/ **Write changes to** : 
@@ -17,12 +17,11 @@
 		* jpg (and xmp if exists)
 		* jpg file only
 		* xmp file only
-	* [#84](https://github.com/k3b/APhotoManager/issues/84) : Digikam compatibility: Add option to choose **xmp sidecare filenaming convention** (file.jpg.xmp) . APhotoManager-v0.6.0 and older only supports short format "file.xmp")
-	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Edit/ **xmp sidecar file name long or short** 
-		* [X] checked means use **long** format **"file.jpg.xmp"**
+	* [#84](https://github.com/k3b/APhotoManager/issues/84) : [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Edit/ **xmp sidecar file name long or short** for Digikam compatibility:
+		* [X] checked means use **long** format **"file.jpg.xmp"** (new in Version 0.6.1)
 			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.jpg.xmp
 			* use this setting if you use the pc software [digikam](https://www.digikam.org/) to mange your photos
-		* [ ] not checked means use **short** format **"file.xmp"**
+		* [ ] not checked means use **short** format **"file.xmp"** (was hardcoded in Version 0.6.0 and before)
 			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.xmp 
 	* new [Settings View](https://github.com/k3b/APhotoManager/wiki/settings)/Diagnostics/**LogCat jpg+xmp metadata**: 
 		* If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat.
@@ -33,7 +32,7 @@
 			* if you called the menu command "Rename" the context text will show file path of the image and the context button will open the "Rename" command.
 			* if you called the menu command "Details" the context text will show image-id, file path, lat/lon, tags, title, description, rating of the image and the context button will open the "Details" command.
 		* If you know SQL and the properties file format you can define context specific sql-expressions for the context text using a text editor.
-* [subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+* [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* In the [Settings View](https://github.com/k3b/APhotoManager/wiki/settings) the options are now grouped (rearanged) 
 	* Fixed: [#82](https://github.com/k3b/APhotoManager/issues/82) : Too many pictures listed (not only subdirectories)
 	* Fixed: Settings: set thumbnail folder was not working until v0.6.0
@@ -48,7 +47,7 @@
 
 ## [v0.6.0.170502 (30) Tag support](https://github.com/k3b/APhotoManager/releases/tag/v0.6.0.170502) available in [F-Droid app store](https://f-droid.org) since 2017-05-07)
 
-* [subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
+* [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
 	* [#25](https://github.com/k3b/APhotoManager/issues/25) add [tag support](https://github.com/k3b/APhotoManager/wiki/Tags) to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View), [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View), [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
 	  * added Tag-s parameter to [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
 	  * moved menu comands "Show in map" and "Show in new Gallery" into the "More ..." menu to make room for new "Tag commands"
@@ -56,7 +55,7 @@
 	  * implementation detail: using content:file instead of content:image uri-s
 	  * [#77 Bugfix: Does not write "no Tags" to Media Database](https://github.com/k3b/APhotoManager/issues/77)
 	* Added docs how to [sync meta data between android and pc](https://github.com/k3b/APhotoManager/wiki/sync).
-* [subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+* [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [#76](https://github.com/k3b/APhotoManager/issues/76) : Improve Pick Geo from Photo: Userdefined Bookmark filter which photos to show
 	* reduced apk-size from 1.7MB to 1.1MB by removing unused library code ("proguard").
 	* minor bugfixes 
