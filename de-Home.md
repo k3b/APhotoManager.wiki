@@ -2,8 +2,8 @@
 mit &#39;A Photo Map&#39; und &#39;AndroFotoFinder&#39;
 
 * <img src="https://img.shields.io/github/release/k3b/APhotoManager.svg?maxAge=3600" />
-* [<img src="https://stc.utdstc.com/img/download-uptodown1.png" alt="available on upToDown store" height="70" width="300">](https://a-photo-manager.de.uptodown.com/android)
-* [<img src="https://f-droid.org/badge/get-it-on.png" alt="available on F-Droid app store" height="70" width="300">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
+* [<img src="https://stc.utdstc.com/img/download-uptodown1.png" alt="available on upToDown store" height="60" width="172">](https://a-photo-manager.de.uptodown.com/android)
+* [<img src="https://f-droid.org/badge/get-it-on.png" alt="available on F-Droid app store" height="60" width="172">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
 * [<img src="https://img.shields.io/github/license/k3b/APhotoManager.svg"></img>](https://github.com/k3b/APhotoManager/blob/master/LICENSE)
 
 Android [Gallery App](https://github.com/k3b/APhotoManager/wiki/Gallery-View) zur Verwaltung 
