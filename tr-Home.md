@@ -1,5 +1,10 @@
 # ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png) A Photo Manager</h1>ve &#39;A Photo Map&#39; &#39;AndroFotoFinder&#39; içerisinde
 
+* <img src="https://img.shields.io/github/release/k3b/APhotoManager.svg?maxAge=3600" />
+* [<img src="https://stc.utdstc.com/img/download-uptodown1.png" alt="available on upToDown store" height="70" width="300">](https://a-photo-manager.tr.uptodown.com/android)
+* [<img src="https://f-droid.org/badge/get-it-on.png" alt="available on F-Droid app store" height="70" width="300">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
+* [<img src="https://img.shields.io/github/license/k3b/APhotoManager.svg"></img>](https://github.com/k3b/APhotoManager/blob/master/LICENSE)
+
   <br />Özellikler:
   <ul>
   <li>Uygulama ve internet sayfası şu dillerde mevcuttur:<ul>

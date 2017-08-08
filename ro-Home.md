@@ -1,6 +1,11 @@
 # Organizator de fotografii cu Aplicatia Android  ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png), 
 Harta aplicatiei Android pentru organizarea fotografiilor , Aplicatie Android pentru fotografii 
 
+* <img src="https://img.shields.io/github/release/k3b/APhotoManager.svg?maxAge=3600" />
+* [<img src="https://stc.utdstc.com/img/download-uptodown1.png" alt="available on upToDown store" height="70" width="300">](https://a-photo-manager.en.uptodown.com/android)
+* [<img src="https://f-droid.org/badge/get-it-on.png" alt="available on F-Droid app store" height="70" width="300">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
+* [<img src="https://img.shields.io/github/license/k3b/APhotoManager.svg"></img>](https://github.com/k3b/APhotoManager/blob/master/LICENSE)
+
 App and internet homepage available in these languages:<ul>
 		<li>ar,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;
