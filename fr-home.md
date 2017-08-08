@@ -1,8 +1,7 @@
 <h1>A Photo Manager</h1>avec &#39;A Photo Map&#39; sur &#39;AndroFotoFinder&#39;
 
 * <img src="https://img.shields.io/github/release/k3b/APhotoManager.svg?maxAge=3600" />
-* [<img src="https://stc.utdstc.com/img/download-uptodown1.png" alt="available on upToDown store" height="70" width="300">](https://a-photo-manager.fr.uptodown.com/android)
-* [<img src="https://f-droid.org/badge/get-it-on.png" alt="available on F-Droid app store" height="70" width="300">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
+* [<img src="uptodown.png" alt="available on upToDown store" height="82" width="324">](https://a-photo-manager.fr.uptodown.com/android) [<img src="fdroid.png" alt="available on F-Droid app store" height="82" width="324">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
 * [<img src="https://img.shields.io/github/license/k3b/APhotoManager.svg"></img>](https://github.com/k3b/APhotoManager/blob/master/LICENSE)
 
 App et page d'accueil Internet disponibles dans ces langues: <ul>

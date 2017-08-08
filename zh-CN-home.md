@@ -1,8 +1,7 @@
   <h1>照片管理器</h1>&#39; 集成照片地图功能 &#39; 在 &#39; AndroFotoFinder &#39; <br /> 特点：
 
 * <img src="https://img.shields.io/github/release/k3b/APhotoManager.svg?maxAge=3600" />
-* [<img src="https://stc.utdstc.com/img/download-uptodown1.png" alt="available on upToDown store" height="70" width="300">](https://a-photo-manager.cn.uptodown.com/android)
-* [<img src="https://f-droid.org/badge/get-it-on.png" alt="available on F-Droid app store" height="70" width="300">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
+* [<img src="uptodown.png" alt="available on upToDown store" height="82" width="324">](https://a-photo-manager.cn.uptodown.com/android) [<img src="fdroid.png" alt="available on F-Droid app store" height="82" width="324">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
 * [<img src="https://img.shields.io/github/license/k3b/APhotoManager.svg"></img>](https://github.com/k3b/APhotoManager/blob/master/LICENSE)
 
   <ul>
