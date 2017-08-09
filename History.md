@@ -5,9 +5,18 @@
 * [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
 	* todo #92: Exif-Edit: Set Tags via "Select from photo with tags"
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+	* #93 Folder based autoprocessing after copy/move 
+		* Dirpicker with " ..." directory contains a ".apm" rule file
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 
-## ready for next release v0.6.1 
+## ready for next release 0.6.2
+
+* [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
+* [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+	* Bugfix #83 Thumbnails are huge (i.e. 1gb for thumbnails) 
+		* limited to 50Megabyte or 1024 entries with minimal performance penelty
+
+## [v0.6.1.170803 (31)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.1.170803)  available in [F-Droid app store](https://f-droid.org) since 2017-08-07)
 
 * [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
 	* [#87 Edit Exif](https://github.com/k3b/APhotoManager/issues/87)
