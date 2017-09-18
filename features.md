@@ -44,6 +44,10 @@ find, sort, view, copy, delete, set gps exif data, send, ... .
 	* update xmp-sidecar-files
 	* preserve file date if local android supports it.
 
+### See also:
+
+* [Walk Through: Gallery, Filter, Map, Folder picker](example-geosearch)	
+	
 ### Screenshots
 
 ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/Gallery.png)

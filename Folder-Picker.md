@@ -47,4 +47,5 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
 
 See also
 
+* [Walk Through: Gallery, Filter, Map, Folder picker](example-geosearch)	
 * [Issues related to folder picker](https://github.com/k3b/APhotoManager/labels/mod%20folder%20picker)

@@ -63,6 +63,7 @@ Menu commands
 
 See also
 
+* [Walk Through: Gallery, Filter, Map, Folder picker](example-geosearch)	
 * Use [Exif-Edit](Exif-Edit) to edit the meta data of a photo.
 * [supported meta data tags, title, description, ... from exif,xmp,iptc](https://github.com/k3b/APhotoManager/wiki/Metadata)
 * [Issues related to filtering](https://github.com/k3b/APhotoManager/labels/mod%20filtering)

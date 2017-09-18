@@ -135,4 +135,5 @@ Note: If you have checked **Clear Multi-Selection** in the [Settings View](setti
 	    * returns null (cancel) or intent with geo-uri for the selected posion in the callers onActivityResult()
 See also
 
+* [Walk Through: Gallery, Filter, Map, Folder picker](example-geosearch)	
 * [Issues related to gallery](https://github.com/k3b/APhotoManager/labels/mod%20gallery)	

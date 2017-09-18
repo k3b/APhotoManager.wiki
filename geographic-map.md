@@ -90,4 +90,5 @@ The [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi) support
 
 See also
 
+* [Walk Through: Gallery, Filter, Map, Folder picker](example-geosearch)	
 * [Issues related to map](https://github.com/k3b/APhotoManager/labels/mod%20map)

@@ -5,13 +5,40 @@
 * [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
 	* todo #92: Exif-Edit: Set Tags via "Select from photo with tags"
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
-	* #93 Folder based autoprocessing after copy/move 
-		* Dirpicker with " ..." directory contains a ".apm" rule file
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 
+## work in progress	
+
+* [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
+	* #93 Folder based autoprocessing for copy/move photo(s)
+		* if a folder name in the folderpicker starts with a leading "§ ..." then there is a ".apm" rulefile
+		* the command "Edit Photo Autoprocessing" in the folder-long-press-contextmenu in the folderpicker allows you to edit a ".apm" rulefile
+		* example: 
+			* the folder /sdcard/DCIM/photos/holiday/2017Crete/Hotel has a ".apm" rulefile with these rules
+			* filename: [yyyymm]CreteHotel[001]
+			* tags: holyday, hotel, greece
+			* geo lat/lon: 35.5/23.9
+			* title: holyday crete 2017 hotel
+		* if you copy/move images to folder /sdcard/DCIM/photos/holiday/2017Crete/Hotel
+			* the oldest images (taken in september 2007) will be renamed to 200709CreteHotel001.jpg, the next 200709CreteHotel002.jpg, ...
+				* filenames that already follow the naming-rule are not renamed.
+			* non empty meta data (tags,geo, description, title, rating, date taken) from ".apm" rulefile will be applied to the images.
+				* geo is only applied if the photo does not have geo yet
+				* date/time values are relative so you can fix the photo date if you forgot to set camera date
+				* title/description starting with "+" will be appended to existing title/description 
+		* done
+			* Dirpicker with "§ ..." directory contains a ".apm" rule file as visual clue: if 
+			* edit ".apm" rule file
+		* todo
+			* 
+	
 ## ready for next release 0.6.2
 
 * [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
+* [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+	* [#21 language translations](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com / stringlate: 
+		* added missing Dutch translations by ookikgavertalen.
+
 
 ## [v0.6.1.170816 (32)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.1.170816)  bugfixes, available soon
 
