@@ -22,9 +22,9 @@ are split.
 ![](05-map-zoom-granCanaria.png)
 ![](06-map-zoom-granCanaria-menu.png)
 
-* If you tap on a green marker it becomes red ("current selected item) and one of the images belonging to the marker is displayed in the lower right corner
-* If you long-tap on a marker you get a context menu
-* If you press "Zoom to fit" the map zooms in so that all images belonging to the marker are fill the map.
+* If you tap on a green marker it becomes red ("current selected item") and one of the images belonging to the marker is displayed in the lower right corner.
+* If you long-tap on a marker you get a context menu.
+* If you press "Zoom to fit" the map zooms-in so that all images belonging to the marker are filling the map.
 
 ![](07-map-zoom-granCanaria-se.png)
 ![](08-map-zoom-granCanaria-se-menu.png)
@@ -52,21 +52,21 @@ This is true if you have a "Puerto de Mogan" album and finding this album is eas
 
 I have nearly 1,000 image folders with more that 18,000 photos on my android tablet. So finding the folder may not be that easy.
 
-To See what i mean press the folder button ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) (on small screens use Menu "Folder Filter") 
+To See what i mean press the folder button ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) (on small screens use Menu "Folder Filter"). 
 
 ![](20-folder-picker.png)
 
-This [Folder-Picker](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker) only show those directories that contain phots that match current filter.
+This [Folder-Picker](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker) only show those directories that contain photos that match current filter.
 
-* /mnt/extsd/media/phots/Urlaub (2+7)(+200)
+* /mnt/extsd/media/photos/Urlaub (2+7)(+200)
 
 This text has the following meaning: 
 
-* All images from the current filter are in the folder ...phots/Urlaub (Urlaub=german for holidays)
-* (2+7): directly below "Urlaub" are 2 matching subfolders and a total of +7 matching subfolders
-* (0+200) directly below "Urlaub" are 0 photos and a total of +200 in all subfolders.
+* All images from the current filter are in the folder ...photos/Urlaub (Urlaub=german for holidays)
+* (2+7) means: directly below "Urlaub" are 2 matching subfolders plus +7 subsubfolders.
+* (0+200) means: directly below "Urlaub" are 0 photos and a total of +200 in all subsubfolders.
 
-if you tap on "/mnt/extsd/media/phots/Urlaub (2+7)(+200)"
+if you tap on "/mnt/extsd/media/photos/Urlaub (2+7)(+200)"
 
 * the folder opens 
 * in the lower right corner you see an image that is inside the selected folder
@@ -74,7 +74,7 @@ if you tap on "/mnt/extsd/media/phots/Urlaub (2+7)(+200)"
   * 0804GranCanaria/vonXXXX/PuertoDeGogan (4)(40+22)
   * 16GranCanaria (2)(+111)
 
-In this example I have been twice in PuertoDeGogan in 2008 and 2016. All matching photos are show in on gallery view.
+In this example I have been twice in PuertoDeGogan in 2008 and 2016. All matching photos are shown in one gallery view.
 
 If you press the [OK] button in the folder picker you can further filter 
-the phots (i.e only photos inside/below "16GranCanaria" ) . 
+the photos (i.e only photos inside/below "16GranCanaria" ) . 
