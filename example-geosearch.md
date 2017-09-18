@@ -1,4 +1,4 @@
-#Walk through / example: Find geo-tagged photos in an area through a map
+# Walk through / example: Find geo-tagged photos in an area through a map
 
 From [Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View)
 press the filter button ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) (on small screens use Menu "Filter")
@@ -44,7 +44,7 @@ I have added "-Tags Leute" (Leute german for people).
 After pressing the accept button ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) you see the 
 [Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) which contain only photos of selected area.
 
-##Album based versus filter based gallery
+## Album based versus filter based gallery
 
 You may ask yourself: How is this different from other Gallery apps? Just navigate to the "Puerto de Mogan" album (or file-folder) to find these images.
 
