@@ -1,6 +1,7 @@
 English:
 
 * [Homepage](https://github.com/k3b/APhotoManager/wiki)
+* [Download](https://github.com/k3b/APhotoManager/wiki/Download)
 * [Walk Through: Gallery, Filter, Map, Folder picker](example-geosearch)
 * [Overview](https://github.com/k3b/APhotoManager/wiki/features)
 * [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View)

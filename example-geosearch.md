@@ -42,7 +42,7 @@ I have added "-Tags Leute" (Leute german for people).
 ![](11-gallery-gc-puerto.png)
 
 After pressing the accept button ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) you see the 
-[Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) which contain only photos of selected area.
+[Gallery-View](https://github.com/k3b/AndroFotoFinder/wiki/Gallery-View) which contains only photos of selected area.
 
 ## Album based versus filter based gallery
 
@@ -56,7 +56,7 @@ To See what i mean press the folder button ![](https://raw.githubusercontent.com
 
 ![](20-folder-picker.png)
 
-This [Folder-Picker](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker) only show those directories that contain photos that match current filter.
+This [Folder-Picker](https://github.com/k3b/AndroFotoFinder/wiki/Folder-Picker) only show those directories that contains photos that match current filter.
 
 * /mnt/extsd/media/photos/Urlaub (2+7)(+200)
 
