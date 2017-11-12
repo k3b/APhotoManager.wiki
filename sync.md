@@ -37,13 +37,15 @@ The reduced images contain all meta data.
 
 If you do not need to transfer the iptc-meta-data (tags(keywords), Image-Title, Image-Description, Image-Rating) to android you are done. 
 
+(since version 0.6.1) : Else you have to invoke the "a Photo Manager" build-in media scanner that can also read tags(keywords), Image-Title, Image-Description, Image-Rating form jpg-iptc and/or jpg-exif.
+
 ### (b) <a name='createXmp'>Create xmp files</a>
 
-Currently there is no library to read/write iptc-meta-data inside jpg files for android so i use [external sidecar files](https://en.wikipedia.org/wiki/Sidecar_file) to store the extended metadata in [xmp file format](https://en.wikipedia.org/wiki/Extensible_Metadata_Platform) instead. You can use the **apmJpg2xmp.cmd** batch to generate one xmp file per jpg file and copy these to android. You need to run "A Poto Manager"-s mediascanner to scan all jpg/xmp files which might take a long time if you need to (re)scan many files. See [apmXxxx.cmd](sync#cmd) below.
+<strike>Currently there is no library to read/write iptc-meta-data inside jpg files for android so i </strike>"a photo manager" can use [external sidecar files](https://en.wikipedia.org/wiki/Sidecar_file) to store the extended metadata in [xmp file format](https://en.wikipedia.org/wiki/Extensible_Metadata_Platform) <strike>instead</strike>. You can use the **apmJpg2xmp.cmd** batch to generate one xmp file per jpg file and copy these to android. You need to run "A Poto Manager"-s mediascanner to scan all jpg/xmp files which might take a long time if you need to (re)scan many files. See [apmXxxx.cmd](sync#cmd) below.
 
 ### (c) <a name='createCsv'>Create csv file</a>
 
-You can add all extended metadata into one csv file that "A Poto Manager" can process much faster using the "apm2Csv.cmd" batch. 
+You can add all extended metadata into one csv file that "A Poto Manager" where processing is much faster than rescan  using the "apm2Csv.cmd" batch. 
 
 * Execute apm2Csv.cmd in the pc images rootfolder.
   * Example: execute `apm2Csv.cmd` in folder C:\Users\MyUserName\Pictures\managedPhotos`
