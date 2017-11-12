@@ -29,6 +29,7 @@
 		* done
 			* Dirpicker with "§ ..." directory contains a ".apm" rule file as visual clue: if 
 			* edit ".apm" rule file
+			* reimplementaion of "Edit Exif" processing which will also become the basis for autoprocessing.
 		* todo
 			* 
 	
@@ -38,6 +39,7 @@
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [#21 language translations](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com / stringlate: 
 		* added missing Dutch translations by ookikgavertalen.
+	* [#103 bugfix:on non-root android-5.0ff cannot select destinationdir for copy/move/mediascanner](https://github.com/k3b/APhotoManager/issues/103) 
 
 
 ## [v0.6.1.170816 (32)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.1.170816)  bugfixes, available soon
