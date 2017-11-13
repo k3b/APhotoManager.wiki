@@ -26,12 +26,12 @@ find, sort, view, copy, delete, set gps exif data, send, ... .
 	* Searchcriteria can be saved to and later be retrieved from [Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks).
 * Show results in a scrollable [gallery view](https://github.com/k3b/APhotoManager/wiki/Gallery-View) with 
 	* support for multiple photo selection
-	* file operations copy, move, delete, share, show in map, set geo
+	* file operations copy, move, delete, share, show in map, set geo, set tags (keywords), edit exif
 * [Image view](https://github.com/k3b/APhotoManager/wiki/Image-View) features
     * image zoom
     * swiping for next/previous image
     * show extended image info (Exif, IPTC, XMP, ICC)
-	* file operations copy, move, delete, rename, share, show in map, set geo
+	* file operations copy, move, delete, rename, share, show in map, set geo, set tags (keywords), edit exif
 	* can be opened from any filemanager or android-s gallery 
 * [Edit jpg exifdata](Exif-Edit) of photo(s).
 * The [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) 
@@ -41,7 +41,7 @@ find, sort, view, copy, delete, set gps exif data, send, ... .
 	* can open and show *.gpx and *.kml files.
 * File operations 
 	* will also update Android's image content-provider-database
-	* update xmp-sidecar-files
+	* update xmp-sidecar-files (either file.xmp or file.jpg.xmp) (See also [Settings Meta Write changes](settings#metawrite) and [Settings xmp sidecar file](settings#xmptype))
 	* preserve file date if local android supports it.
 
 ### See also:

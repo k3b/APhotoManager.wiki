@@ -2,13 +2,15 @@
 
 The [Geographic-Map](Geographic-Map) shows markers where photos where taken/geo-tagged. It is also used as geo-picker.
 
-Note: The geograpic data in the map come from [openstreetmap servers](http://www.openstreetmap.org) and is cached on the android device. You need an internet connection to download the data.
+Note: The geograpic data in the map come from [openstreetmap servers](http://www.openstreetmap.org) and is cached on the android device. 
+You need an internet connection to download this map data.
+To use the map completely offline see [Mapsforge offline data](Geographic-Map#mapsforge) below.
 
 You can reach the [Geographic-Map](Geographic-Map) via
 
 * the "map filter symbol" (or menu "Map Area Filter") in the [Gallery-View](Gallery-View)
 * menu "Show in map" in the [Gallery-View](Gallery-View) or  [Image-View](Image-View)
-* the "location picker" in the [Filter-View](Filter-View)
+* the "location picker" "..." in the [Filter-View](Filter-View) and [Exif Editor](Exif-Edit).
 * from any app that support [intents with "geo:"- uris](https://github.com/k3b/APhotoManager/wiki/intentapi) (VIEW/SEND/SENDTO/SEND_MULTIPLE/PICK)
 * opening from android-s app manager
 
@@ -61,8 +63,8 @@ For more details see https://github.com/mapsforge/mapsforge/blob/master/docs/
 
 If you want to use the mapsforge modul 
 
-* you have to store the * .map file in the [Settings View](settings) **Mapsforge offline Folder** and 
-* check [Settings View](settings) **Use Mapsforge offline map**.
+* you have to store the * .map file in the [Settings View/Mapsforge](settings#Mapsforge) **Mapsforge offline Folder** and 
+* check [Settings View/Mapsforge]](settings#Mapsforge) **Use Mapsforge offline map**.
 * you should have at least **world.map** plus any area where you have interest in.
 
 Unchecking **Use Mapsforge offline map** reverts to "cached online" mode.

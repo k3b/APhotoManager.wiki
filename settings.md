@@ -25,17 +25,17 @@ You can reach the [Settings View](settings) via the **settings** menu of
 	* **Thumbnail folder** defines the filesystem's directory where precalculated-mini-images (thumbnails) are stored and loaded from.
 	* **Bookmark folder** defines the filesystem's directory where [Bookmark files](https://github.com/k3b/APhotoManager/wiki/Bookmarks) are stored.
 * Show in Map
-	* **Use Mapsforge offline map**: if checked use [mapsforge offline map data](https://github.com/k3b/APhotoManager/wiki/geographic-map#mapsforge) else use cached online data.
+	* **<a name='Mapsforge'>Use Mapsforge offline map</a>**: if checked use [mapsforge offline map data](https://github.com/k3b/APhotoManager/wiki/geographic-map#mapsforge) else use cached online data.
 	* **Mapsforge offline Folder**: Where [mapsforge offline map data](https://github.com/k3b/APhotoManager/wiki/geographic-map#mapsforge) is loaded from. 
 	* **Max. Sel-Markers in Map**: The maximum number of **Blue selection markers** in the [Geographic-Map](geographic-map).
 		* Note: This value is limited for performance/memory reason.
 * Edit
-	* **Write changes to** where modified meta data is stored. This setting also influences in which order metadata is read by the media scanner. For details see [supported meta data (exif,xmp,iptc)](https://github.com/k3b/APhotoManager/wiki/Metadata) and [#79](https://github.com/k3b/APhotoManager/issues/76) and (since 0.6.1): 
+	* **<a name='metawrite'>Write changes to</a>** where modified meta data is stored. This setting also influences in which order metadata is read by the media scanner. For details see [supported meta data (exif,xmp,iptc)](https://github.com/k3b/APhotoManager/wiki/Metadata) and [#79](https://github.com/k3b/APhotoManager/issues/76) and (since 0.6.1): 
 		* jpg and xmp (Create if not found)
 		* jpg (and xmp if exists)
 		* jpg file only (xmp sidecar file is not created/modified)
 		* xmp file only (jpg file is not modified; , Mediasanner prefers reading from xmp-sidecar befor looking into jpg)
-	* **Long xmp sidecar file name** [#84](https://github.com/k3b/APhotoManager/issues/84) (since 0.6.1. Oder versions only support short format "file.xmp")
+	* **<a name='xmptype'>Long xmp sidecar file name</a>** [#84](https://github.com/k3b/APhotoManager/issues/84) (since 0.6.1. Oder versions only support short format "file.xmp")
 		* [_] not checked means use short format "file.xmp"
 			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.xmp 
 			* use this setting if you use the pc software [digikam](https://jphototagger.org/) to mange your photos

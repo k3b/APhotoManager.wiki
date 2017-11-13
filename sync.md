@@ -32,7 +32,7 @@ which is not supported by android but by "A Poto Manager": tags(keywords), Image
 
 ### (a) <a name='copy'>Copy reduced images from pc to android</a>
 
-Because memory and display is limited on the android device i usually create a scalee down copy of the images on the pc to 1024*x or x*1024 using [irfanview batch processing](https://en.wikipedia.org/wiki/IrfanView) which can be downloaded [here](http://www.irfanview.com/).
+Because memory and display is limited on the android device i usually create a scaled down copy of the images on the pc to 1024 x xxx or xxx x 1024 using [irfanview batch processing](https://en.wikipedia.org/wiki/IrfanView) which can be downloaded [here](http://www.irfanview.com/).
 The reduced images contain all meta data. 
 
 If you do not need to transfer the iptc-meta-data (tags(keywords), Image-Title, Image-Description, Image-Rating) to android you are done. 
@@ -41,11 +41,11 @@ If you do not need to transfer the iptc-meta-data (tags(keywords), Image-Title, 
 
 ### (b) <a name='createXmp'>Create xmp files</a>
 
-<strike>Currently there is no library to read/write iptc-meta-data inside jpg files for android so i </strike>"a photo manager" can use [external sidecar files](https://en.wikipedia.org/wiki/Sidecar_file) to store the extended metadata in [xmp file format](https://en.wikipedia.org/wiki/Extensible_Metadata_Platform) <strike>instead</strike>. You can use the **apmJpg2xmp.cmd** batch to generate one xmp file per jpg file and copy these to android. You need to run "A Poto Manager"-s mediascanner to scan all jpg/xmp files which might take a long time if you need to (re)scan many files. See [apmXxxx.cmd](sync#cmd) below.
+<strike>Currently there is no library to read/write iptc-meta-data inside jpg files for android so i </strike>"A Poto Manager" can use [external sidecar files](https://en.wikipedia.org/wiki/Sidecar_file) to store the extended metadata in [xmp file format](https://en.wikipedia.org/wiki/Extensible_Metadata_Platform) <strike>instead</strike>. You can use the **apmJpg2xmp.cmd** batch to generate one xmp file per jpg file and copy these to android. You need to run "A Poto Manager"-s mediascanner to scan all jpg/xmp files which might take a long time if you need to (re)scan many files. See [apmXxxx.cmd](sync#cmd) below.
 
 ### (c) <a name='createCsv'>Create csv file</a>
 
-You can add all extended metadata into one csv file that "A Poto Manager" where processing is much faster than rescan  using the "apm2Csv.cmd" batch. 
+You can add all extended metadata into one csv file that "A Poto Manager" can read. This processing is much faster than rescan. The "apm2Csv.cmd" batch can generate this csv file on a pc. 
 
 * Execute apm2Csv.cmd in the pc images rootfolder.
   * Example: execute `apm2Csv.cmd` in folder C:\Users\MyUserName\Pictures\managedPhotos`
@@ -109,31 +109,31 @@ Copy the batches into the ExifTool install dir and make shure that this director
 
 * apmXmp2Jpg.cmd 
 	* transfers meta data from one xmp sidecar file back to it-s jpg
-	* example: `apmXmp2Jpg.cmd path/to/file.jpg` adds content of path/to/file.xmp to file.jpg
+	* example: `apmXmp2Jpg.cmd path/to/file.jpg` adds content of path/to/file(.jpg).xmp to file.jpg
 	* apmXmp2jpg.args define how xmp meta data are mapped to jpg exif/iptc data
 		* must be copied to the same directory as apmXmp2Jpg.cmd
 * apmJpg2xmp.cmd  
 	* transfers meta data from jpg file to xmp sidecar file. Updates existing or creates new xmp file.
-	* example: `apmJpg2xmp.cmd path/to/file.jpg` updates/creates path/to/file.xmp
+	* example: `apmJpg2xmp.cmd path/to/file.jpg` updates/creates path/to/file(.jpg).xmp
 	* apmJpg2xmp.args  define how jpg exif/iptc meta data are mapped to xmp data
 		* must be copied to the same directory as apmJpg2xmp.cmd
 * apmGps.cmd 
 	* set geo location (latitude/longitude) data to jpg/xmp file
-	* Example `CALL apmGps path/to/file.jpg 53.169414 8.627358` sets geo info to file.jpg and to file.xmp (if xmp exists)
+	* Example `CALL apmGps path/to/file.jpg 53.169414 8.627358` sets geo info to file.jpg and to file(.jpg).xmp (if xmp exists)
 * apm2Csv.cmd generates csv with meta data of all xmp/jpg of current directory and subdirectories. Execute in pc image root directory
 * apmCopy.cmd 
 	* copy image and corresponding xmp from one directory to an other  
-	* Example `CALL apmCopy path/to/some/file.jpg path/to/otherfile.jpg` copy file.jpg and file.xmp (if xmp exists) to an other directory
+	* Example `CALL apmCopy path/to/some/file.jpg path/to/otherfile.jpg` copy file.jpg and file(.jpg).xmp (if xmp exists) to an other directory
 * apmMove.cmd 
 	* move image and corresponding xmp from one directory to an other  or renames it.
-	* Example `CALL apmMove path/to/some/file.jpg path/to/other/file.jpg` move file.jpg and file.xmp (if xmp exists) to an other directory
-	* Example `CALL apmMove path/to/oldFileName.jpg path/to/newFileName.jpg` rename oldFileName.jpg and oldFileName.xmp (if xmp exists) to newFileName.*
+	* Example `CALL apmMove path/to/some/file.jpg path/to/other/file.jpg` move file.jpg and file(.jpg).xmp (if xmp exists) to an other directory
+	* Example `CALL apmMove path/to/oldFileName.jpg path/to/newFileName.jpg` rename oldFileName.jpg and oldFileName(.jpg).xmp (if xmp exists) to newFileName.*
 * apmDelete.cmd 
 	* delete image and corresponding xmp  
-	* Example `CALL apmDelete path/to/some/file.jpg` deletes file.jpg and file.xmp (if xmp exists)
+	* Example `CALL apmDelete path/to/some/file.jpg` deletes file.jpg and file(.jpg).xmp (if xmp exists)
 * apmTagsAdd.cmd 
 	* add tags(keywords) to jpg and xmp.
-	* Example `call apmTagsAdd path/to/some/file.jpg "peter" "harbour"` adds the tags "peter" and "harbour" to the already existing tags of file.jpg and file.xmp (if xmp exists)
+	* Example `call apmTagsAdd path/to/some/file.jpg "peter" "harbour"` adds the tags "peter" and "harbour" to the already existing tags of file.jpg and file(.jpg).xmp (if xmp exists)
 * apmTagsRemove.cmd 
 	* remove tags(keywords) from jpg and xmp.
-	* Example `call apmTagsRemove path/to/some/file.jpg "peter" "harbour"` removes the tags "peter" and "harbour" to file.jpg and file.xmp (if xmp exists)
+	* Example `call apmTagsRemove path/to/some/file.jpg "peter" "harbour"` removes the tags "peter" and "harbour" to file.jpg and file(.jpg).xmp (if xmp exists)
