@@ -5,35 +5,33 @@ find, sort, view, copy, delete, set gps exif data, send, ... .
 
 ## Features
 
-* Free, opensource, no adds, no user tracking, available on [f-droid](https://f-droid.org/)
-* Geotagging: Shows photos in a [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) from [openstreetmap](http://www.openstreetmap.org)
-* Buildin file manager for photos: find, sort, view, copy, delete, Show in map, set gps exif data, send, ... .
-* Fast [find](https://github.com/k3b/APhotoManager/wiki/Filter-View) local photos by (sub-)folder, date and/or geographic map.
+* Can handle big image collections (20000+ images in 1000+ folders).
+* Uses Android's image content-provider. No initial image scan neccessary.
+* Extended photo media scanner for Exif, IPTC, XMP
+* Free, opensource, no adds, no user tracking, available on [f-droid](https://f-droid.org/) but not on google-play
 * [Translations](https://crowdin.com/project/AndroFotoFinder): &nbsp;ar,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;nl,&nbsp;pl,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/tr-home">tr</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-CN-home">zh-CN</a>&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-TW-home">zh-TW</a>
 	* [![Crowdin](https://d322cqt584bo4o.cloudfront.net/androFotoFinder/localized.svg)](https://crowdin.com/project/androFotoFinder)<a href="https://github.com/k3b/APhotoManager/issues/21">Help us to translate into other languages.</a>
 		
 ---
 
-* Can handle big image collections (15000+ images in 1000+ folders)
-* Can be uses without big upfront image scan. 
 * The [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View) can find images via
     * folder (with hierarchical [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker)). 
 		* Non-relevant folders are hidden from folder picker (i.e. they have no images inside) .
     * wildcards that match folder/filename
-    * date
     * area in [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) (if image has GPS Exif info)
-	* Tags (Keyword), title, description (new in version 0.6.0)
+	* [tags(keywords)](https://github.com/k3b/APhotoManager/wiki/Tags), 
+	* date, title, description, rating
 	* Searchcriteria can be saved to and later be retrieved from [Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks).
 * Show results in a scrollable [gallery view](https://github.com/k3b/APhotoManager/wiki/Gallery-View) with 
 	* support for multiple photo selection
-	* file operations copy, move, delete, share, show in map, set geo, set tags (keywords), edit exif
+	* file operations copy, move, delete, share, show in map, set geo, set [tags(keywords)](https://github.com/k3b/APhotoManager/wiki/Tags), [edit jpg exifdata](Exif-Edit)
 * [Image view](https://github.com/k3b/APhotoManager/wiki/Image-View) features
     * image zoom
     * swiping for next/previous image
     * show extended image info (Exif, IPTC, XMP, ICC)
-	* file operations copy, move, delete, rename, share, show in map, set geo, set tags (keywords), edit exif
+	* file operations copy, move, delete, rename, share, show in map, set geo, set tags (keywords), [edit jpg exifdata](Exif-Edit)
 	* can be opened from any filemanager or android-s gallery 
-* [Edit jpg exifdata](Exif-Edit) of photo(s).
+* [Edit jpg exifdata](Exif-Edit) of photo(s): date, title, description, [tags(keywords)](https://github.com/k3b/APhotoManager/wiki/Tags), geo, rating, ....
 * The [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) 
     * shows markers at places where photos were taken.
 	* can be opened as a map-viewer from any app that support "geo:"-uri-s 
@@ -59,4 +57,3 @@ find, sort, view, copy, delete, set gps exif data, send, ... .
 ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/FolderPicker.png)
 
 ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/Filter.png) 
- 

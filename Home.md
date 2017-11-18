@@ -13,12 +13,47 @@ find, sort, view, copy, delete, set gps exif data, set tags(Keywords), send, ...
 
 ## Features
 
-* Free, opensource, no adds, no user tracking, available on [f-droid](https://f-droid.org/)
-* Geotagging: Shows photos in a [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) from [openstreetmap](http://www.openstreetmap.org)
-* Buildin file manager for photos: find, sort, view, copy, delete, Show in map, set gps exif data, set tags(Keywords), send, ... .
-* Fast [find](https://github.com/k3b/APhotoManager/wiki/Filter-View) local photos by (sub-)folder, date, [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) or [tags (keywords)](https://github.com/k3b/APhotoManager/wiki/Tags).
+<ul>
+     <li>Fast <a href="https://github.com/k3b/APhotoManager/wiki/Filter-View">
+		find photos</a> by 
+		<a href="https://github.com/k3b/APhotoManager/wiki/Tags">
+		tags(keywords)</a>, 
+		<a href="https://github.com/k3b/APhotoManager/wiki/Folder-Picker">
+		(sub-)folder</a>, date, 
+		<a href="https://github.com/k3b/APhotoManager/wiki/geographic-map">
+		geographic map</a>, title, rating, ...
+</li><li>Display result in 
+		<a href="https://github.com/k3b/APhotoManager/wiki/Gallery-View">
+		gallery</a> or 
+		<a href="https://github.com/k3b/APhotoManager/wiki/geographic-map">
+		geographic map</a> from openstreetmap.
+</li><li><a href="https://github.com/k3b/APhotoManager/wiki/Image-View">
+		Detail view</a> features zooming, swiping for next/previous image.
+</li><li>Buildin file manager for photos: find, sort, view, copy, 
+		delete, send, ... .
+</li><li><a href="https://github.com/k3b/AndroFotoFinder/wiki/Exif-Edit">
+		Edit exif metadata</a>: date, title, description, 
+		<a href="https://github.com/k3b/APhotoManager/wiki/Tags">
+		tags(keywords)</a>, geo, rating, ....
+</li><li>Can handle big image collections (20000+ images in 1000+ folders).
+</li><li>Uses Android's image content-provider. No initial image scan 
+		neccessary.
+</li><li>Extended photo media scanner for Exif, IPTC, XMP
+</li></ul>
+
 * [Translations](https://crowdin.com/project/AndroFotoFinder): &nbsp;ar,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;nl,&nbsp;pl,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/tr-home">tr</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-CN-home">zh-CN</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-TW-home">zh-TW</a>
 	* [![Crowdin](https://d322cqt584bo4o.cloudfront.net/androFotoFinder/localized.svg)](https://crowdin.com/project/androFotoFinder)<a href="https://github.com/k3b/APhotoManager/issues/21">Help us to translate into other languages.</a>
+
+Required Android Permissions:
+
+<ul>
+     <li>INTERNET: to download map data from Open Streetmap Server
+</li><li>ACCESS_NETWORK_STATE and ACCESS_WIFI_STATE: to find out if 
+		wifi/internet is online to start downloaded geodata
+</li><li>WRITE_EXTERNAL_STORAGE to cache downloaded map data 
+		in local file system and to do file operations with the photos
+</li><li>READ_LOGS to read and save potential crash-logs to a textfile.
+</li></ul>
 	
 ---
 

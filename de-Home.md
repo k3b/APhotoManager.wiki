@@ -5,25 +5,54 @@ mit &#39;A Photo Map&#39; und &#39;AndroFotoFinder&#39;
 * [<img src="uptodown.png" alt="available on upToDown store" height="82" width="324">](https://a-photo-manager.de.uptodown.com/android) [<img src="fdroid.png" alt="available on F-Droid app store" height="82" width="324">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
 * [<img src="https://img.shields.io/github/license/k3b/APhotoManager.svg"></img>](https://github.com/k3b/APhotoManager/blob/master/LICENSE)
 
-Android [Gallery App](https://github.com/k3b/APhotoManager/wiki/Gallery-View) zur Verwaltung 
-lokaler Bildersammlungen: suchen und anzeigen (auch per [Landkarte](https://github.com/k3b/APhotoManager/wiki/geographic-map)), 
-sortieren, kopieren, löschen, senden, ändern von gps exif daten und Tags(Suchbegriffe), ... .
+Verwalte lokale Photos: Suchen/Kopieren/Exif bearbeiten/Gallerie/Landkarte.
 
-## Merkmale
+## Merkmale :
 
-* Frei, opensource, keine Werbung, download per [f-droid](https://f-droid.org/).
-* Geotagging und Anzeige der Bilder per [Landkarte](https://github.com/k3b/APhotoManager/wiki/geographic-map)  aus [openstreetmap](http://www.openstreetmap.org)
-* Eingebaute Dateiverwaltung für Bilder: filtern, sorieren, anzeigen, kopieren, löschen, senden, gps exif daten und Tags(Suchbegriffe) ändern, ... .
-* Schnelle [Suche und Filterung](https://github.com/k3b/APhotoManager/wiki/Filter-View) der Bilder per Datei(unter)ordner, Datum, Tags(Suchbegriffe) und/oder Landkarte.
+* Frei, opensource, keine Werbung oder Nutzer-Verfolgung (user tracking)
+* Verfügbar in [f-droid](https://f-droid.org/) (aber nicht in google play store).
 * [Übersetzungen](https://crowdin.com/project/AndroFotoFinder): &nbsp;ar,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;nl,&nbsp;pl,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/tr-home">tr</a>&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-CN-home">zh-CN</a>&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-TW-home">zh-TW</a>
 	* [![Crowdin](https://d322cqt584bo4o.cloudfront.net/androFotoFinder/localized.svg)](https://crowdin.com/project/androFotoFinder)<a href="https://github.com/k3b/APhotoManager/issues/21">Help us to translate into other languages.</a>
 	
----
+<ul>
+     <li> <a href='https://github.com/k3b/APhotoManager/wiki/Filter-View'>
+		Schnelle Suche</a> per 
+		<a href='https://github.com/k3b/APhotoManager/wiki/Tags'>
+		Tags(Suchbegriffe)</a>, 
+		<a href='https://github.com/k3b/APhotoManager/wiki/Folder-Picker'>
+		Datei(unter)ordner</a>, Datum, 
+		<a href='https://github.com/k3b/APhotoManager/wiki/geographic-map'>
+		Geo-Daten</a>, Titel, Bewertung, ...
+</li><li>Anzeige in 
+		<a href='https://github.com/k3b/APhotoManager/wiki/Gallery-View'>
+		Gallerie</a> oder 
+		<a href='https://github.com/k3b/APhotoManager/wiki/geographic-map'>
+		Landkarte</a> (Openstreetmap)
+</li><li><a href='https://github.com/k3b/APhotoManager/wiki/Image-View'>
+		Photoansicht</a> mit stufenloser Vergrößerung (Zoom), links/rechts wischen für nächstes/vorheriges Bild.
+</li><li>Eingebaute Dateiverwaltung für Bilder: Suchen, Sorieren, Kopieren, Löschen, Teilen/Senden, ... .
+</li><li><a href='https://github.com/k3b/AndroFotoFinder/wiki/Exif-Edit'>
+		Exif-Daten bearbeiten</a>: Datum, Titel, Beschreibung, 
+		<a href='https://github.com/k3b/APhotoManager/wiki/Tags'>
+		Tags(Suchbegriffe)</a>, 
+		Geo, Bewerung, ....
+</li><li>Verwaltet große Bildersammlungen (20000+ Bilder in 1000+ Ordnern)
+</li><li>Funktioniert auch ohne vorherigem Media-Scan (Android native media content-provider).
+</li><li>Erweiterter Media-Scanner für Bilder: Exif, IPTC, XMP.
+</li></ul>
 
-  <br />Merkmale:
+## Android Berechtigungen :
+
+<ul>
+     <li>INTERNET: Download Landkarten von Openstreetmap.
+</li><li>ACCESS_NETWORK_STATE und ACCESS_WIFI_STATE: Feststellen ob wifi/internet verfügbar ist für Landkarten download.
+</li><li>WRITE_EXTERNAL_STORAGE Zwichenspeichern von Landkarten und Dateioperationen mit Bildern.
+</li><li>READ_LOGS Speichere Programmabsturz-Infos in lokaler Textdatei.
+</li></ul>
+
+## Details :
+
   <ul>
-    <li>verwaltet große Bildersammlungen (15000+ Bilder in 1000+ Ordnern)</li>
-    <li>verwendet Androids interne Mediendatenbank. Kein initialer Bild-Scan notwendig.</li>
     <li>
     <a href="https://github.com/k3b/APhotoManager/wiki/Filter-View">Bilder finden</a>, per
       <ul>
@@ -31,8 +60,8 @@ sortieren, kopieren, löschen, senden, ändern von gps exif daten und Tags(Suchb
 		<li>Ordner (mit hirachischer
         <a href="https://github.com/k3b/APhotoManager/wiki/Folder-Picker">Ordnerauswahl</a>)</li>
         <li>Ordner/Dateinamen mit Platzhaltern</li>
-        <li>Datum</li>
-		<li>Enthaltene/nicht enthaltene Tags(Suchbegriffe) mit Platzhaltern </li>
+        <li>Datum, Bewertung</li>
+		<li>Enthaltene/nicht enthaltene <a href='https://github.com/k3b/APhotoManager/wiki/Tags'>Tags(Suchbegriffe)</a> mit Platzhaltern </li>
         <li>Gebiet auf einer
         <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map">Landkarte</a> (für Bilder mit Gps-Exif-Infos)</li>
       </ul>
@@ -41,7 +70,7 @@ sortieren, kopieren, löschen, senden, ändern von gps exif daten und Tags(Suchb
     <a href="https://github.com/k3b/APhotoManager/wiki/Gallery-View">Galerie-Ansicht</a>
       <ul>
         <li>Unterstützung für Mehrfach-Auswahl</li>
-        <li>Dateiverarbeitung zum Kopieren, Verschieben, Löschen, Senden, Exif-Geo und Tags(Suchbegriffe) Ändern</li>
+        <li>Dateiverarbeitung zum Kopieren, Verschieben, Löschen, Senden, Exif-Geo und <a href='https://github.com/k3b/APhotoManager/wiki/Tags'>Tags(Suchbegriffe)</a> Ändern</li>
       </ul>
     </li>
     <li>
@@ -50,13 +79,13 @@ sortieren, kopieren, löschen, senden, ändern von gps exif daten und Tags(Suchb
         <li>stufenloser Vergrößerung (Zoom)</li>
         <li>links/rechts wischen für nächstes/vorheriges Bild</li>
         <li>Anzeige für erweiterte Bildinformationen (Exif, IPTC, XMP, ICC)</li>
-        <li>zum Kopieren, Verschieben, Löschen, Umbenennen, Teilen/Senden von Bildern, Exif-Geo und Tags(Suchbegriffe) Ändern</li>
+        <li>zum Kopieren, Verschieben, Löschen, Umbenennen, Teilen/Senden von Bildern, Exif-Geo und <a href='https://github.com/k3b/APhotoManager/wiki/Tags'>Tags(Suchbegriffe)</a> ändern</li>
       </ul>
     </li>
     <li>Die
     <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map">geografische Karte</a> zeigt Marker an den Orten, an denen
     Fotos aufgenommen wurden</li>
-    <li>Änderungen an den Photo-Metadaten (Exif-Geo, Tags(Suchbegriffe), Pfad, Dateiname, ...) können
+    <li>Änderungen an den Photo-Metadaten (Exif-Geo, <a href='https://github.com/k3b/APhotoManager/wiki/Tags'>Tags(Suchbegriffe)</a>, Pfad, Dateiname, ...) können
     zwischen MS-Windows-Pc und Android übertragen werden .
     Details siehe <a href="https://github.com/k3b/APhotoManager/wiki/sync">Sync between Android and PC</a>.</li>
     <li>Alle Dateioperationen
