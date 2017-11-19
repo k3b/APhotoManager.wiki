@@ -32,8 +32,12 @@
 			* reimplementaion of "Edit Exif" processing which will also become the basis for autoprocessing.
 		* todo
 			* 
-	
-## ready for next release 0.6.2
+
+## ready for next release 0.6.3
+
+* [#21 language translations](https://github.com/k3b/APhotoManager/issues/21): New: Indonesian by "isaideureka". Updated: Japanese by "naofum" (via crowdin.com).
+			
+## [v0.6.2.171114 (33)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.2.171114)
 
 * [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
@@ -42,7 +46,7 @@
 	* [#103 bugfix:on non-root android-5.0ff cannot select destinationdir for copy/move/mediascanner](https://github.com/k3b/APhotoManager/issues/103) 
 
 
-## [v0.6.1.170816 (32)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.1.170816)  bugfixes, available soon
+## [v0.6.1.170816 (32)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.1.170816)  
 
 * [#96:](https://github.com/k3b/APhotoManager/issues/96) fixed possible app crash on android-7.1 
 * [#83](https://github.com/k3b/APhotoManager/issues/83) Thumbnails are huge (i.e. 1gb for thumbnails) 
@@ -50,7 +54,7 @@
 	* Rename the foldername in the settings if the cache is already bigger than this limit please. This will delete and recreate the cache. 
 * #21: added missing arabic translations with placeholders.
 		
-## [v0.6.1.170803 (31)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.1.170803)  available in [F-Droid app store](https://f-droid.org) since 2017-08-07)
+## [v0.6.1.170803 (31)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.1.170803)  
 
 * [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
 	* [#87 Edit Exif](https://github.com/k3b/APhotoManager/issues/87)
