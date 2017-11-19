@@ -45,7 +45,7 @@
 		<li>ar,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;
+<a href="https://github.com/k3b/APhotoManager/wiki/id-home">id</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr</a>,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;
 nl,&nbsp;

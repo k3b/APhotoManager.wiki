@@ -25,6 +25,7 @@ Other languages:
 
 * [de german Deutsch](https://github.com/k3b/APhotoManager/wiki/de-home)
 * [fr french Français](https://github.com/k3b/APhotoManager/wiki/fr-home)
+* [id Indonesian Indonesia](https://github.com/k3b/APhotoManager/wiki/id-home)
 * [it italian Italianio](https://github.com/k3b/APhotoManager/wiki/it-home)
 * [ja japanese 日本人](https://github.com/k3b/APhotoManager/wiki/ja-home)
 * [ro romanian Român](https://github.com/k3b/APhotoManager/wiki/ro-Home)
