@@ -7,6 +7,10 @@
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 
+	
+    #102 Mediascanner should also remove items if files in scan-directory where deleted 4 days ago
+	
+	
 ## work in progress	
 
 * [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
@@ -33,18 +37,18 @@
 		* todo
 			* 
 
-## ready for next release 0.6.3
+## [0.6.2.171126 (34)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.2.171114) bugfix for v0.6.2.171114 (33)
 
-* [#21 language translations](https://github.com/k3b/APhotoManager/issues/21): New: Indonesian by "isaideureka". Updated: Japanese by "naofum" (via crowdin.com).
-			
-## [v0.6.2.171114 (33)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.2.171114)
-
-* [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+	* [#106 Hotfix : app crash in "Set Tags" (introduced in 0.6.2.171114 (33))](https://github.com/k3b/APhotoManager/issues/103)
+	* [#103 Bugfix:on non-root android-5.0ff cannot select destinationdir for copy/move/mediascanner](https://github.com/k3b/APhotoManager/issues/103) 
 	* [#21 language translations](https://github.com/k3b/APhotoManager/issues/21) translations via crowdin.com / stringlate: 
-		* added missing Dutch translations by ookikgavertalen.
-	* [#103 bugfix:on non-root android-5.0ff cannot select destinationdir for copy/move/mediascanner](https://github.com/k3b/APhotoManager/issues/103) 
+		* New: Indonesian by "isaideureka". 
+		* Updated: Japanese by "naofum",Dutch by ookikgavertalen.
 
+## 0.6.2.171114 (33)
+
+* Do not use. Contains bug. Use 0.6.2.171126 (34) instead
 
 ## [v0.6.1.170816 (32)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.1.170816)  
 
