@@ -37,6 +37,8 @@
 		* todo
 			* 
 
+* Gallery view: Added sort by (image-)width, (file-)size			
+			
 ## [0.6.2.171126 (34)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.2.171114) bugfix for v0.6.2.171114 (33)
 
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)

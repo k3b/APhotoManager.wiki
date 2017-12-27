@@ -1,4 +1,4 @@
-Generated on Mon Jul 03 19:45:26 UTC 2017 with fotolib2/src/tests/de.k3b.media.MediaMappingTests
+Generated on Wed Dec 27 20:24:28 CET 2017 with fotolib2/src/tests/de.k3b.media.MediaMappingTests
 
 **de.k3b.media.MediaCsvItem**
 
@@ -12,6 +12,7 @@ Generated on Mon Jul 03 19:45:26 UTC 2017 with fotolib2/src/tests/de.k3b.media.M
 | Description | XMP-dc.description | 
 | Tags | XMP-dc.subject | 
 | Rating | XMP-xmp.Rating | 
+| Visibility | apm.Visibility | 
 
 **de.k3b.media.ImageMetaReader**
 
@@ -24,6 +25,7 @@ Generated on Mon Jul 03 19:45:26 UTC 2017 with fotolib2/src/tests/de.k3b.media.M
 | Description | Exif.IMAGE_DESCRIPTION | ExternalXmp.Description | Exif.XPCOMMENT | Exif.USER_COMMENT | JpegComment.COMMENT | InternalXmp.Description | Iptc.CAPTION | 
 | Tags | ExternalXmp.Tags | Exif.XPKEYWORDS | Iptc.KEYWORDS | InternalXmp.Tags | 
 | Rating | ExternalXmp.Rating | Exif.RATING | InternalXmp.Rating | 
+| Visibility | Exif.XPKEYWORDS(PRIVATE) | ExternalXmp.apm.Visibility | InternalXmp.apm.Visibility | 
 
 **de.k3b.media.ExifInterfaceEx**
 
@@ -36,7 +38,7 @@ Generated on Mon Jul 03 19:45:26 UTC 2017 with fotolib2/src/tests/de.k3b.media.M
 | Description | Exif.IMAGE_DESCRIPTION | xmp.Description | Exif.XPSUBJECT | Exif.XPCOMMENT | Exif.USER_COMMENT | 
 | Tags | xmp.Tags | Exif.XPKEYWORDS | 
 | Rating | xmp.Rating | Exif.XPRATING | 
-
+| Visibility | Exif.XPKEYWORDS(PRIVATE)='PUBLIC' | xmp.apm.visibility
 **de.k3b.media.MediaXmpSegment**
 
 | property | #1 | #2 | #3 | #4 | #5 | #6 | #7 | #8 | #9 |
@@ -48,4 +50,4 @@ Generated on Mon Jul 03 19:45:26 UTC 2017 with fotolib2/src/tests/de.k3b.media.M
 | Description | XMP-dc.description | 
 | Tags | XMP-dc.subject | MicrosoftPhoto.LastKeywordXMP | MicrosoftPhoto.LastKeywordIPTC | 
 | Rating | XMP-xmp.Rating | 
-
+| Visibility | apm.Visibility | 
