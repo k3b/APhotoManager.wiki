@@ -11,16 +11,21 @@
     #102 Mediascanner should also remove items if files in scan-directory where deleted 4 days ago
 	
 	
-## work in progress	
+## (35) work in progress	
+
+	* [#105](https://github.com/k3b/APhotoManager/issues/100) Mark images as "PRIVATE" and allow filtering include/exclude "PRIVATE"
+			
+## done will be available in next release (35)	
 
 * [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
-	* #93 Folder based autoprocessing for copy/move photo(s)
-		* if a folder name in the folderpicker starts with a leading "§ ..." then there is a ".apm" rulefile
+	* [#93](https://github.com/k3b/APhotoManager/issues/93) Folder based autoprocessing for copy/move photo(s)
+		* Example: If you move IMG_20170921_085715.jpg to folder .../holiday/2017Crete/Hotel/ it will be automatically renamed to 201709krete022.jpg and gets tags holiday, greece, krete, hotel if you define a rule for that folder.
+		* if a folder name in the folderpicker starts with a leading " ..." then there is a ".apm" rulefile
 		* the command "Edit Photo Autoprocessing" in the folder-long-press-contextmenu in the folderpicker allows you to edit a ".apm" rulefile
 		* example: 
 			* the folder /sdcard/DCIM/photos/holiday/2017Crete/Hotel has a ".apm" rulefile with these rules
 			* filename: [yyyymm]CreteHotel[001]
-			* tags: holyday, hotel, greece
+			* tags: holiday, hotel, greece
 			* geo lat/lon: 35.5/23.9
 			* title: holyday crete 2017 hotel
 		* if you copy/move images to folder /sdcard/DCIM/photos/holiday/2017Crete/Hotel
@@ -30,14 +35,14 @@
 				* geo is only applied if the photo does not have geo yet
 				* date/time values are relative so you can fix the photo date if you forgot to set camera date
 				* title/description starting with "+" will be appended to existing title/description 
-		* done
-			* Dirpicker with "§ ..." directory contains a ".apm" rule file as visual clue: if 
-			* edit ".apm" rule file
-			* reimplementaion of "Edit Exif" processing which will also become the basis for autoprocessing.
-		* todo
-			* 
-
-* Gallery view: Added sort by (image-)width, (file-)size			
+	* [#100](https://github.com/k3b/APhotoManager/issues/100) Mark images as "PRIVATE" and allow filtering include/exclude "PRIVATE"
+	* Gallery view: Added sort by (image-)width, (file-)size						
+* Translations and Translationupdates: 
+	* Chinese Simplified and Chinese Traditional by Liu Feng (pitumaomao)
+	* French by Poussinou
+	* Hindi by jznsamuel (jasonsamuel88)
+	* Indonesian by riesky and isaideureka
+	* Japanese by naofum
 			
 ## [0.6.2.171126 (34)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.2.171114) bugfix for v0.6.2.171114 (33)
 
