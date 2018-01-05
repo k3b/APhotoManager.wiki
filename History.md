@@ -13,8 +13,11 @@
 	
 ## (35) work in progress	
 
-	* [#105](https://github.com/k3b/APhotoManager/issues/100) Mark images as "PRIVATE" and allow filtering include/exclude "PRIVATE"
-			
+* [#105](https://github.com/k3b/APhotoManager/issues/105) Support advanced [Appplication pinning](https://developer.android.com/about/versions/android-5.0.html#ScreenPinning) (aka "Kiosk Mode", "LockTask")
+	* Appplication pinning is part of the Android operating system to lock the current app so that exiting the app or starting an other app is not permitted while pinning is active. Here is an [android-5  tutorial]( https://www.cnet.com/how-to/ho-to-pin-apps-in-android-5-lollipop/).
+	* advanced pinning means that dangerous app-commands like edit/copy/delete/share/settings and [changing the basefilter](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) are disabled while the app is pinned.
+	* usecase: [Filter which photos your customer is allowed to see](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) , enable "appplication pinning(Kiosk Mode)" and hande the android device over to the customer.
+	
 ## done will be available in next release (35)	
 
 * [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
