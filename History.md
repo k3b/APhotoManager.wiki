@@ -13,9 +13,10 @@
 	
 ## (35) work in progress	
 
-* [#105](https://github.com/k3b/APhotoManager/issues/105) Support advanced [Appplication pinning](https://developer.android.com/about/versions/android-5.0.html#ScreenPinning) (aka "Kiosk Mode", "LockTask")
+* [#105](https://github.com/k3b/APhotoManager/issues/105) New mode [App protected/pinned(Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning) (aka "Kiosk Mode", "LockTask")
+	* Allow to savley hand over your phone to someone else and allow him/her to view only those images that you have chosen before.
 	* Appplication pinning is part of the Android operating system to lock the current app so that exiting the app or starting an other app is not permitted while pinning is active. Here is an [android-5  tutorial]( https://www.cnet.com/how-to/ho-to-pin-apps-in-android-5-lollipop/).
-	* advanced pinning means that dangerous app-commands like edit/copy/delete/share/settings and [changing the basefilter](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) are disabled while the app is pinned.
+	* Advanced pinning means that dangerous app-commands like edit/copy/delete/share/settings and [changing the basefilter](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) are disabled while the app is pinned.
 	* usecase: [Filter which photos your customer is allowed to see](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) , enable "appplication pinning(Kiosk Mode)" and hande the android device over to the customer.
 	
 ## done will be available in next release (35)	

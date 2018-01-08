@@ -18,6 +18,7 @@ English:
   * [supported meta data (exif,xmp,iptc)](https://github.com/k3b/APhotoManager/wiki/Metadata)
   * [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi) for other apps to use APhotoManager
 * Howtos
+  * [Protect-mode (Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning): Limit photos a user can see
   * [geotag-multible-photos](https://github.com/k3b/APhotoManager/wiki/Howto-geotag-multible-photos)
   * [pc android meta sync](https://github.com/k3b/APhotoManager/wiki/sync)
 
