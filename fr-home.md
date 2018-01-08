@@ -4,53 +4,23 @@
 * [<img src="uptodown.png" alt="available on upToDown store" height="82" width="324">](https://a-photo-manager.fr.uptodown.com/android) [<img src="fdroid.png" alt="available on F-Droid app store" height="82" width="324">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
 * [<img src="https://img.shields.io/github/license/k3b/APhotoManager.svg"></img>](https://github.com/k3b/APhotoManager/blob/master/LICENSE)
 
-App et page d'accueil Internet disponibles dans ces langues: <ul>
-		<li>ar,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/id-home">id</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;
-nl,&nbsp;
-pl,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru&nbsp;
-  <a href="https://github.com/k3b/APhotoManager/wiki/tr-home">tr</a>
-  &nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-CN-home">zh-CN</a>&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-TW-home">zh-TW</a>
-        </li>
-		<li><a href="https://github.com/k3b/APhotoManager/issues/21">Aidez-nous à traduire dans d'autres langues.</a></li>
-		</ul>
+Gérez vos photos locales : Trouvez / Copiez / Éditez les Exif et affichez vos photos dans la Galerie ou sur une Carte.
 
----
+Fonctionnalités :
 
-  <br />Caractéristiques:
-  <ul>
-    <li> Peut gérer de grandes collections d'images (15000+ images dans plus de 1000 dossiers) </li>
-    <li> Utilise le contenu de l'image du fournisseur d'Android. Pas de scan de l'image initiale nécessaire. </li>
-    <li>
-    <a href="https://github.com/k3b/APhotoManager/wiki/Filter-View">Trouver des images</a> via
-      <ul>
-        <li> dossier (hiérarchique
-        <a href="https://github.com/k3b/APhotoManager/wiki/Folder-Picker"> dossier Picker </a>) </li>
-        <li> jokers qui correspondent dossier / nom de fichier </li>
-        <li> Date </li>
-        <li> zone
-        <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map"> carte géographique </a> (si l'image a des informations Exif GPS) </li>	  
-      </ul>
-    </li>
-    <li> Afficher le résultat dans un défilement 
-    <a href="https://github.com/k3b/APhotoManager/wiki/Image-View"> Photo-détail-vue </a> avec
-      <ul>
-        <li> glisser pour aller à l'image suivante / précédente </li>
-        <li> Les opérations de fichiers: Copier, Déplacer, Supprimer, Renommer, Partagez </li>
-      </ul>
-    </li>
-    <li> La <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map"> carte géographique </a> affiche des marqueurs aux endroits où les photos ont été prises.</li>
-    <li> Opérations sur les fichiers:
-      <ul>
-        <li> Mis à jour de la base de données des images du fournisseur de contenu Android </li>
-        <li> Préserve la date des fichiers si la version d&#39;Android installée le permet.</li>
-        <li> Les fichiers XMP sidecar ce tiennent à jour </li> 		
-      </ul>
-    </li>
-  </ul>
-  <br />
+* Trouvez rapidement vos photos par tag(mot-clé), (sous-)dossier, date, géolocalisation, titre...
+* Affichez les résultats dans la Galerie ou une carte géographique d'OpenStreetMap.
+* Les fonctions d'affichage permettent de zoomer, de glisser pour afficher l'image suivante / précédente.
+* Gestionnaire de fichiers intégré pour les photos: trouver, trier, afficher, copier, supprimer, envoyer...
+* Éditez les métadonnées exif : date, titre, description, tag(mot-clé), géolocalisation, évaluation...
+* Peut manipuler de grandes collections d'images (+ de 20000 images dans + de 1000 dossiers).
+* Utilise le fournisseur de contenu d'image d'Android. Aucun scan d'image initial nécessaire.
+* Scan étendu d'images pour les formats Exif, IPTC, XMP
+
+Permissions Android nécessaires:
+
+* INTERNET : pour télécharger les données cartographiques à partir du serveur OpenStreetMap
+* ACCESS_NETWORK_STATE et ACCESS_WIFI_STATE : pour savoir si le Wi-Fi/internet est activé pour commencer à télécharger des géodonnées
+* WRITE_EXTERNAL_STORAGE : pour mettre en cache les données cartographiques téléchargées dans le système de fichiers local et pour faire des opérations de fichiers avec les photos
+* READ_LOGS : pour lire et enregistrer des journaux de plantage potentiels dans un fichier texte.
+.
