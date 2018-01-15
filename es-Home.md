@@ -5,63 +5,22 @@ con 'A Photo Map' y 'AndroFotoFinder'
 * [<img src="uptodown.png" alt="available on upToDown store" height="82" width="324">](https://a-photo-manager.uptodown.com/android) [<img src="fdroid.png" alt="available on F-Droid app store" height="82" width="324">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
 * [<img src="https://img.shields.io/github/license/k3b/APhotoManager.svg"></img>](https://github.com/k3b/APhotoManager/blob/master/LICENSE)
 
-App y página de Internet disponible en idiomas siguientes tesis: <ul>
-		<li>ar,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/id-home">id</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;
-nl,&nbsp;
-pl,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru&nbsp;
-  <a href="https://github.com/k3b/APhotoManager/wiki/tr-home">tr</a>
-  &nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-CN-home">zh-CN</a>&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-TW-home">zh-TW</a>
-        </li>
-<li> <a href="https://github.com/k3b/APhotoManager/issues/21"> Ayúdanos a traducir a otros idiomas. </a> </li>
-</ul>
+Gestiona fotos locales: Encontrar/Copiar/Editar-Exif y mostrar en galería o Mapa.
 
----
-  <br /> Características:
-  <ul>
-    <li> maneja grandes colecciones de imágenes (15000+ imágenes en carpetas 1000+) </li>
-    <li> androides utiliza base de datos de medios de comunicación interna. Sin exploración imagen inicial requerida. </li>
-    <li>
-    <a href="https://github.com/k3b/APhotoManager/wiki/Filter-View"> imágenes de código</a>, a través
-      <ul>
-        <li> carpeta (con hirachischer
-        <a href="https://github.com/k3b/APhotoManager/wiki/Folder-Picker"> código de selección de carpeta) </li>
-        <li> carpeta / nombre de archivo con comodines </li>
-        <li> Fecha </li>
-        <li> área de la
-        <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map"> código del mapa (para imágenes con GPS información EXIF) </li>
-      </ul>
-    </li>
-    <li> Ver resultados en
-    ver galería <a href="https://github.com/k3b/APhotoManager/wiki/Gallery-View">
-      <ul>
-        <li> Soporte para selección múltiple </li>
-        <li> procesamiento de archivos para copiar, mover, borrar, enviar, Exif Geo Cambio </li>
-      </ul>
-    </li>
-    <li>
-    <a href="https://github.com/k3b/APhotoManager/wiki/Image-View"> Foto Ver código con
-      <ul>
-        <li> magnificación infinitamente variable (zoom) </li>
-        <li> Izquierda / Derecha para limpiar imagen anterior / siguiente </li>
-        <li> Pantalla de información de la imagen avanzada (Exif, IPTC, XMP, ICC) </li>
-        <li> para copiar, mover, borrar, renombrar, partes / envío de imágenes, Exif Geo Cambio </li>
-      </ul>
-    </li>
-    <li> El
-    <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map"> código de mapa geográfico muestra marcadores en los lugares donde
-    Las fotos fueron tomadas </li>
-    <li> Todas las operaciones de archivo
-      <ul>
-        <li> actualizar la base de datos multimedia Android </li>
-        <li> obtener la fecha de archivo (si Android soporta) </li>
-        <li> actualización también archivos XMP sidecar </li>
-      </ul>
-    </li>
-  </ul>
-  <br />
+Características:
+
+* Encontrar rápido fotos por etiquetas(palabras claves), (sub-)carpeta, fecha, mapa geográfico, título, ...
+* Mostrar resultado en galería o mapa geográfico desde el mapa de calle público.
+* Vista detallada características del enfoque, deslizar para imagen siguiente/anterior.
+* Creando el manejador de archivos para fotos: encontrar, ordenar, ver, copiar, eliminar, enviar, ... .
+* Editar metadata de exif: fecha, título, descripción, etiquetas(palabras claves), geo, valoración, ....
+* Puede manejar grandes colecciones de imágenes (20000+ imágenes en 1000+ carpetas).
+* Usa el proveedor de contenido de imágenes de Android. No es necesario un escaneo inicial de imágenes.
+* Escaneo extendido de multimedia de imágenes para Exif, IPTC, XMP
+
+Permisos requeridos de Android:
+
+* INTERNET: para descargar el mapa de datos del servidor público de Streetmap
+* ACCESS_NETWORK_STATE y ACCESS_WIFI_STATE: para determinar si esta conectado al  wifi/internet para comenzar a descargar la datos geográficos
+* WRITE_EXTERNAL_STORAGE para guardar los datos del mapa descargado en el sistema de archivos local y realizar operaciones de archivos con las fotos
+* READ_LOGS para leer y salvar los registros de fallas potenciales en un archivo de texto.

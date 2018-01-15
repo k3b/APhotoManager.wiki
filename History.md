@@ -42,11 +42,14 @@
 	* [#100](https://github.com/k3b/APhotoManager/issues/100) Mark images as "PRIVATE" and allow filtering include/exclude "PRIVATE"
 	* Gallery view: Added sort by (image-)width, (file-)size						
 * Translations and Translationupdates: 
-	* Chinese Simplified and Chinese Traditional by Liu Feng (pitumaomao)
-	* French by Poussinou
+	* Chinese Simplified (100%) and Chinese Traditional by Liu Feng (pitumaomao)
+	* French (100%) by Poussinou
 	* Hindi by jznsamuel (jasonsamuel88)
 	* Indonesian by riesky and isaideureka
-	* Japanese by naofum
+	* Japanese (100%) by naofum
+	* Spanish (100%) by Dani Certad (daniconejito)
+	* German (100%) and English (100%)
+* Fix update tags/geo also update lastModified in mediadb always in format secs since 1970. Else "sort by last modified" does not work.
 			
 ## [0.6.2.171126 (34)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.2.171114) bugfix for v0.6.2.171114 (33)
 
