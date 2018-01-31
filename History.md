@@ -13,18 +13,18 @@
 	
 ## (35) work in progress	
 
-* [#105](https://github.com/k3b/APhotoManager/issues/105) New mode [App protected/pinned(Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning) (aka "Kiosk Mode", "LockTask")
-	* Allow to savley hand over your phone to someone else and allow him/her to view only those images that you have chosen before.
-	* Appplication pinning is part of the Android operating system to lock the current app so that exiting the app or starting an other app is not permitted while pinning is active. Here is an [android-5  tutorial]( https://www.cnet.com/how-to/ho-to-pin-apps-in-android-5-lollipop/).
-	* Advanced pinning means that dangerous app-commands like edit/copy/delete/share/settings and [changing the basefilter](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) are disabled while the app is pinned.
-	* usecase: [Filter which photos your customer is allowed to see](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) , enable "appplication pinning(Kiosk Mode)" and hande the android device over to the customer.
 	
 ## done will be available in next release (35)	
 
 * [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
-	* [#93](https://github.com/k3b/APhotoManager/issues/93) Folder based autoprocessing for copy/move photo(s)
+	* new [#105](https://github.com/k3b/APhotoManager/issues/105) New mode [App protected/pinned(Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning) (aka "Kiosk Mode", "LockTask")
+		* Allow to savley hand over your phone to someone else and allow him/her to view only those images that you have chosen before.
+		* Appplication pinning is part of the Android operating system to lock the current app so that exiting the app or starting an other app is not permitted while pinning is active. Here is an [android-5  tutorial]( https://www.cnet.com/how-to/ho-to-pin-apps-in-android-5-lollipop/).
+		* Advanced pinning means that dangerous app-commands like edit/copy/delete/share/settings and [changing the basefilter](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) are disabled while the app is pinned.
+		* usecase: [Filter which photos your customer is allowed to see](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) , enable "appplication pinning(Kiosk Mode)" and hande the android device over to the customer.
+	* new [#93](https://github.com/k3b/APhotoManager/issues/93) Folder based autoprocessing for copy/move photo(s)
 		* Example: If you move IMG_20170921_085715.jpg to folder .../holiday/2017Crete/Hotel/ it will be automatically renamed to 201709krete022.jpg and gets tags holiday, greece, krete, hotel if you define a rule for that folder.
-		* if a folder name in the folderpicker starts with a leading " ..." then there is a ".apm" rulefile
+		* if a folder name in the folderpicker starts with a leading "..." then there is a ".apm" rulefile
 		* the command "Edit Photo Autoprocessing" in the folder-long-press-contextmenu in the folderpicker allows you to edit a ".apm" rulefile
 		* example: 
 			* the folder /sdcard/DCIM/photos/holiday/2017Crete/Hotel has a ".apm" rulefile with these rules
@@ -39,17 +39,17 @@
 				* geo is only applied if the photo does not have geo yet
 				* date/time values are relative so you can fix the photo date if you forgot to set camera date
 				* title/description starting with "+" will be appended to existing title/description 
-	* [#100](https://github.com/k3b/APhotoManager/issues/100) Mark images as "PRIVATE" and allow filtering include/exclude "PRIVATE"
-	* Gallery view: Added sort by (image-)width, (file-)size						
+	* new[#100](https://github.com/k3b/APhotoManager/issues/100) Mark images as "PRIVATE" and allow filtering include/exclude "PRIVATE". Private Images are hidden from other Gallery-Apps and image pickers by changing media_type to 1001 and fileextension to ".jpg-p".
+	* Fix update tags/geo also update lastModified in mediadb (always in format secs since 1970). Else "sort by last modified" does not work.
+	* Gallery view: Added sort by (image-)width, (file-)size
 * Translations and Translationupdates: 
 	* Chinese Simplified (100%) and Chinese Traditional by Liu Feng (pitumaomao)
-	* French (100%) by Poussinou
+	* French (100%) by Poussinou and Tuuux
 	* Hindi by jznsamuel (jasonsamuel88)
 	* Indonesian by riesky and isaideureka
 	* Japanese (100%) by naofum
 	* Spanish (100%) by Dani Certad (daniconejito)
 	* German (100%) and English (100%)
-* Fix update tags/geo also update lastModified in mediadb always in format secs since 1970. Else "sort by last modified" does not work.
 			
 ## [0.6.2.171126 (34)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.2.171114) bugfix for v0.6.2.171114 (33)
 
