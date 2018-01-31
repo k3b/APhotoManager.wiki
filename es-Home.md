@@ -1,5 +1,4 @@
-<h1> 'A Photo Manager'</ h1>
-con 'A Photo Map' y 'AndroFotoFinder'
+# 'A Photo Manager' con 'A Photo Map' y 'AndroFotoFinder'
 
 * <img src="https://img.shields.io/github/release/k3b/APhotoManager.svg?maxAge=3600" />
 * [<img src="uptodown.png" alt="available on upToDown store" height="82" width="324">](https://a-photo-manager.uptodown.com/android) [<img src="fdroid.png" alt="available on F-Droid app store" height="82" width="324">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
