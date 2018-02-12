@@ -14,6 +14,8 @@ You can reach the [Gallery-View](Gallery-View) via
 
 Note: [Gallery-View](Gallery-View) is started with the [last used filter-settings](Gallery-View#CurrentSet) if it was started without [intent-extra-de.k3b.extra.FILTER parameter](intentapi#filter) and without [de.k3b.extra.SQL string string](intentapi#EXTRA_SQL).
 
+Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning) is active potentially harmfull operations (copy/move/delete/edit/change Basefilter/...) are not available  
+
 The [Gallery-View](Gallery-View) show photos in a scrollable view:
 
 * If you swipe up or down you will see more photos.
@@ -60,14 +62,20 @@ The [Gallery-View](Gallery-View) has these elements:
 * via the **CurrentFolder** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) (or menu item "Folder Filter") you can open a [Folder-Picker](Folder-Picker) to pick the CurrentFolder.
 * via the **CurrentGeoArea** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) (or menu item "Map Area Filter") you can open a [Geographic-Map](Geographic-Map) to pick the CurrentGeoArea.
 * via the **CurrentTags** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png) (or menu item "Select Tags") you can open a [Tag picker]() to pick included/excluded tags.
-
 * via the menu item "Sort xxx" you see the current sort order. 
     * Example "Sort: Name ^" means "sort by name ascending". "^" means ascending; "v" means descending.
     * If you click on the "Sort xxx" menuitem you get a submenu with the different sort criteria.
     * If you select the same sort criteria again you toggle between ascending and descending.
         * Example: if current sort is "Sort: Name ^" and you select "Name" again the sort will become "Sort: Name v".
-* [Load Bookmark from](Bookmarks) opens a file chooser to load a previously saved filter or bookmark file.
-* "Selection: Add all visible" add items to [selection](Gallery-View#Multiselection)
+	* Note: **Sort by Date** is the date when the photo was taken. This date should never change. 
+	* Note: **Sort by Last Modified**: This Date changes every time you modify the image (i.e. if you modify exif).
+* the Menu **[Load Bookmark from](Bookmarks)** opens a file chooser to load a previously saved filter or bookmark file.
+* the Menu **Settings** opens the [Settings View](settings).
+* the Menu **More ...** show more menu options because some menuoptions do not fit into current menu.
+	* "Selection: Add all visible": add items to [selection](Gallery-View#Multiselection)
+	* the Menu **Media Scanner** is used to scan the filesystem for new or modified photo meta data.
+	* the Menu **Details** show infos about the current gallery selection.
+	* the Menu **[App protected/pinned)](https://github.com/k3b/APhotoManager/wiki/AppPinning)** will disable potentially harmfull operations (copy/move/delete/edit/change Basefilter/...)* the Menu **About** opens the [](https://github.com/k3b/APhotoManager/wiki/) where you can
 		
 ###Example Usecase
 

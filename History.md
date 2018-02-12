@@ -6,15 +6,17 @@
 	* todo #92: Exif-Edit: Set Tags via "Select from photo with tags"
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
+	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted 4 days ago
+	* [todo #110](https://github.com/k3b/APhotoManager/issues/110) Copy&Past support for AutoProcessingMode 	
+	
+## (36) work in progress	
+	
+* [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+	* [#111](https://github.com/k3b/APhotoManager/issues/111) AutoProcessingMode Filenamepattern: Popupmenu with goldername based predifined rules #111
 
+## done will be available in next release (36)
 	
-    #102 Mediascanner should also remove items if files in scan-directory where deleted 4 days ago
-	
-	
-## (35) work in progress	
-
-	
-## done will be available in next release (35)	
+## [0.6.3.180211 (35)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.3.180211) Extended Applocking; Autoprocessingmode for copy/move; Private images
 
 * [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
 	* new [#105](https://github.com/k3b/APhotoManager/issues/105) New mode [App protected/pinned(Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning) (aka "Kiosk Mode", "LockTask")
@@ -51,7 +53,7 @@
 	* Spanish (100%) by Dani Certad (daniconejito)
 	* German (100%) and English (100%)
 			
-## [0.6.2.171126 (34)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.2.171114) bugfix for v0.6.2.171114 (33)
+## [0.6.2.171126 (34)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.2.171114) bugfix for v0.6.2.171114
 
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [#106 Hotfix : app crash in "Set Tags" (introduced in 0.6.2.171114 (33))](https://github.com/k3b/APhotoManager/issues/103)
