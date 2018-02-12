@@ -12,6 +12,7 @@ English:
 * [Tags](https://github.com/k3b/APhotoManager/wiki/Tags)
 * [Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
 * [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker)
+* [AutoProcessing](https://github.com/k3b/APhotoManager/wiki/AutoProcessing) Automatic rename/apply exif on move/copy
 * [Settings](https://github.com/k3b/APhotoManager/wiki/settings)
 * [History](https://github.com/k3b/APhotoManager/wiki/History)
 * Technical infos

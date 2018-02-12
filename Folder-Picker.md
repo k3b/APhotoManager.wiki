@@ -4,8 +4,8 @@ The [Folder-Picker](Folder-Picker) is used to select or pick a folder/file-direc
 
 You can reach the [Folder-Picker](Folder-Picker) via
 
-* the "folder symbol" ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) or menu "Folder Filter" in the [Gallery-View](Gallery-View)
-* the menu "Copy" or "Move" in the [Gallery-View](Gallery-View) in multiselection mode
+* the "folder symbol" ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) or menu **"Folder Filter"** in the [Gallery-View](Gallery-View)
+* the menu **"Copy"** or **"Move"** in the [Gallery-View](Gallery-View) in multiselection mode
 * the "folder picker" and the "date picker" in the [Filter-View](Filter-View)
 
 In the top area is the **"path bar"** : a list of button where each button represent a folder in the current path.
@@ -18,9 +18,9 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
 
 ## Features:
 
-* Foldernames surrounded by [...] are **hidden folders** (i.e. contain a ".nomedia" file or folder name starts with ".").
+* Foldernames surrounded by "[...]" or "* [...]" are **hidden folders** (i.e. contain a ".nomedia" file or folder name starts with ".").
   * you can move or copy images here but images in hidden folders will not be visible in the gallery.
-  * when you "scan media" on a "*[...]" folder this folder will be unhidden. 
+  * when you "scan media" on a "* [...]" folder this folder will be unhidden. 
 * Foldernames that start with **"§"** contain a [".apm"-AutoProcessingRule-File](AutoProcessing)
   * If you move or copy one or more images into this folder then filename will be changed and exif-metadata (tags, gps, title, ....) will be added if neccessary.
 * Note: The numers behind the folder-names indicate how many sub-folders/photos belong to the folder. Example _"AgiosNicolaus (2):(33+15)"_ has the following meaning:
@@ -43,7 +43,7 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
   * **Hide Images**: Make all images and video below this folder invisible: Remove files from media-db and add ".nomedia" file that prevents the media scanner from re-adding them.
     * the hidden folder will be displayed as "*[...]"
 	* Hide is blocked while Media Scanner is active to avoid conflicts/inconsistent data.
-	* you can undo this via the **Media Scanner** menu in the gallery
+	* you can undo "hiding images" if you select a hidden folder "*[...]" and select **Media Scanner**.
 * The "Ok" button takes the current folder-path and updates the caller:
   * [Gallery-View](Gallery-View): to update which photos are visible.
   * [Filter-View](Filter-View): set the path value.

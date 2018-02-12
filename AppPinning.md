@@ -1,8 +1,10 @@
 A Photo Manager-s "Protect-mode (Extended App Pinning)" Allows you to savley hand over your phone to someone else and allow him/her to view only those images that you have chosen before. 
 
-Since Android-5.0 (Lollipop) Appplication pinning is part of the Android operating system to lock the current app so that exiting the app or starting an other app is not permitted while pinning is active. 
+Since Android-5.0 (Lollipop) Appplication pinning is part of the Android operating system to lock the current app so 
+that exiting the app or starting an other app is not permitted while pinning is active. 
 
-Advanced pinning means that dangerous app-commands like edit/copy/delete/share/settings and [changing the basefilter](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) are disabled while the app is pinned.
+Advanced pinning means that dangerous app-commands like edit/copy/delete/share/settings and [changing the basefilter](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) 
+are disabled while the app is pinned.
 
 App Pinning is also known as [Screen-Pinning](https://developer.android.com/about/versions/android-5.0.html#ScreenPinning), Kiosk-Mode or [Lock-Task](https://developer.android.com/reference/android/app/Activity.html#startLockTask())
 
@@ -16,5 +18,6 @@ Example
 * hand over to customer
 * after receiving device back: end protect mode.
 
-Here is an [android-5  tutorial]( https://www.cnet.com/how-to/ho-to-pin-apps-in-android-5-lollipop/).	
-
+See also:
+* [android-5 tutorial that demonstrates app-pinning]( https://www.cnet.com/how-to/ho-to-pin-apps-in-android-5-lollipop/).	
+* [#105](https://github.com/k3b/APhotoManager/issues/105) implementation details.

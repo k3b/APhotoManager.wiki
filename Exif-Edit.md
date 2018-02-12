@@ -4,7 +4,10 @@ Meta data is used by [Filter-View](Filter-View) to find photos.
 You can reach the [Exif-Edit](Exif-Edit) via
 * [Image-View](Image-View) via the **Edit Exif** menu.
 * [Gallery-View](Gallery-View) in multi selection mode via the **Edit Exif** menu.
+* [".apm"-AutoProcessingRule-File editor](AutoProcessing) where you can define which exif-metadata should be added to to the image.
 * Form any android app that supports "edit" jpg
+
+Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning) is active potentially harmfull operations (i.e. edit exif) are not available  
 
 ## Features:
 
@@ -25,7 +28,6 @@ You can reach the [Exif-Edit](Exif-Edit) via
 	* Note: If Description starts with "+" see title. 
 	* Note: Twitter-like tagging with "#" see title.
 * **Rating** a quality value for the photo. 5=best, 1=worst, 0=unknown
-* **[Tags](Tags)** (aka keywords, categories, searchtearm)
 * **Date** when the photo was taken. 
 	* you can pick the date with the first "..." button. 
 	* you can pick the time with the second "..." button. 
@@ -39,12 +41,19 @@ You can reach the [Exif-Edit](Exif-Edit) via
 			* you change datetime to 2017-07-03T14:22:52. You added 16 years 6 months 2 days 10 hours and 11 minutes.
 			* after applying the changes with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) the datetime values of all selected photo will added 16 years 6 months 2 days 10 hours and 11 minutes.
 			* the new values will become 2017-07-03T14:22:52, 2017-07-05T18:17:05, 2017-07-06T19:23:08
+* **Visibility public/private**	(new in version 0.6.3)
+	* Public images are visible in any Gallery-app/Photo-Picker that use the android-system-media-database.
+	* Private images are only visible in "A Photo Manager" if the in private images are enabled in the [filter](Filter-View).
+		* technically private images are filename.jpg files renamed to filename.jpg-p that get an additional TAG "PRIVATE".
+	* In the [Exif-Editor](Exif-Edit) you can make a public image private (and vice versa) by selecting Public or Private.
+	* "Public" or "Private" can be stored in [Bookmark-filter-files](Bookmarks) and [".apm"-AutoProcessingRule-Files](AutoProcessing).
+	* See also [#100](https://github.com/k3b/APhotoManager/issues/100)
+* **[Tags (aka keywords, categories, searchtearm)](Tags)** You can [edit tags](Tags#Filter) of the selected image(s) with the "..." button.
 * **Latitude and Longitude** geo info where the photo was taken.
 	* you can pick the location with the "..." button. 
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) or "Ok" button takes the changes and apply them to current/selected photos.
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_cancel.png) or "Cancel" button or the back button closes the the view without affecting the photos.
 		
-
 Note: When you tab the **history button** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_history)
 at the end of an edit field you get a popup where you can select one of the 10 previous values.			
 			

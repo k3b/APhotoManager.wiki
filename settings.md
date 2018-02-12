@@ -43,6 +43,7 @@ You can reach the [Settings View](settings) via the **settings** menu of
 			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.jpg.xmp 
 			* use this setting if you use the pc software [digikam](https://www.digikam.org/) to mange your photos
 		* this setting is important if you want to use xmp-sidecar-files with other apps
+	* **Rename PRIVATE ...jpg to ...jpg-p: when checked PRIVATE images get a properitary fileextension .jpg-p so other image apps do not see them.
 	* **Clear Multi-Selection after**: If checked [multi selection mode](Gallery-View#Multiselection) in [Gallery-View](Gallery-View) is canceled after a command from Actionbar or Menu
 	* History Settings for the **Set geo** command available in [Gallery-View](Gallery-View) and [Image-View](Image-View)
 		* The History shows last picked geo-s as additional **blue selection markers** in the picker

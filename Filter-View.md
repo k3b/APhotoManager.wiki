@@ -5,6 +5,8 @@ You can reach the [Filter-View](Filter-View) via
 * tapping the filter symbol or filter menu in the [Gallery-View](Gallery-View)
 * tapping the filter symbol or filter menu in the [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
 
+Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning) is active potentially harmfull operations (i.e. this filter view) are not available  
+
 ## You can search by zero, one ore more criteria:
 
 ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/Filter.png)
@@ -23,7 +25,13 @@ You can reach the [Filter-View](Filter-View) via
 		* searching for date "2007-01-01" and "" will show photos taken since 2007.
 		* searching for date "" and "2008-01-01" will show photos taken before jan 1st 2008.
 		* searching for date "2007-01-01" and "2008-01-01" will show photos taken in 2007.
-* **[ ] public images** and/or **[ ] private Images** (private images are not implemented yet)
+* **[ ] public images** and/or **[ ] private Images** 
+	* Public images are visible in any Gallery-app/Photo-Picker that use the android-system-media-database.
+	* Private images are only visible in "A Photo Manager" if the in private images are enabled in the [filter](Filter-View).
+		* technically private images are filename.jpg files renamed to filename.jpg-p that get an additional TAG "PRIVATE".
+	* In the [Exif-Editor](Exif-Edit) you can make a public image private (and vice versa) by selecting Public or Private (new in version 0.6.3).
+	* "Public" or "Private" can be stored in [Bookmark-filter-files](Bookmarks) and [".apm"-AutoProcessingRule-Files](AutoProcessing)
+	* See also [#100](https://github.com/k3b/APhotoManager/issues/100)
 * [Tags](Tags)
 	* **[ ] With no Tags**: if checked Images with no Tags are shown
 	* **+Tags** Images that contain all these Tags are shown (logical AND)
