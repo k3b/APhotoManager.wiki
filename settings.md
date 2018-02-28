@@ -63,6 +63,7 @@ There are these diagnostics settings:
 * **LogCat SQL**: If enabled: Write Database activity to logcat.
 * **LogCat Grid/Listview**: If enabled: Writes infos about "Grid View Items" of Gallery and other lists to logcat.
 * **LogCat Memory Consumption**: If enabled: Writes infos about Memory Consumption to logcat.
+* **LogCat jpg**: If enabled: trace photo file operations (copy/move/delete). (since 0.6.4)
 * **LogCat jpg/xmp metadata**: If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat. (since 0.6.1)
 	* Note: if enabled meta data is re-read after write so this can slow down internal mediascanner.
 * **LogCat libs**: If enabled: Writes infos about of 3rd paty libs to logcat.

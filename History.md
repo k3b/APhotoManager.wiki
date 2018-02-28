@@ -12,9 +12,24 @@
 ## (36) work in progress	
 	
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
-	* [#111](https://github.com/k3b/APhotoManager/issues/111) AutoProcessingMode Filenamepattern: Popupmenu with goldername based predifined rules #111
+	* [#110](https://github.com/k3b/APhotoManager/issues/110) AutoProcessingMode Filenamepattern: Copy&Past support
+		* Enhancement to #93: After "copy" (to clipboard) in folderpicker or AutoProcessingMode-Editor you can "paste" ".apm-Rule-files" in AutoprocessingEditor.
+		* If copy-source directory contains a ".apm-Rule-file" the content of AutoProcessingMode-Editor will be replaced by the content of clipboard-.apm file.
+		* If copy-source directory does not contains a ".apm-Rule-file" those current .apm-rule-fields that are empty are updated from the *.jpg files of the clipboard-source directory.
+		* All tags from the jpg-s in the clipboard-source directory are added to editor content.
+		* Intelligent Filenamepattern update: If the "name-part" of the Filenamepattern will be updated automatically if they contain coldernames:
+		* Example: When copying from .../holidays/2016Teneriffe/Hotel/.apm to ../holidays/2018Crete/Camping/.apm the Filenamepattern "{yyyy}Teneriffe-Hotel{001}" will become "{yyyy}Crete-Camping{001}"
 
 ## done will be available in next release (36)
+
+* [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+	* [#111](https://github.com/k3b/APhotoManager/issues/111) AutoProcessingMode Filenamepattern: Popupmenu with foldername based predifined rules
+		* Example: When editing .../holidays/2016Teneriffe/Hotel/.apm you can select from popupmenu
+			* "2016Teneriffe-Hotel001" and
+			* "2016Hotel001"
+		* The Date- and Number-rules are those that where used in last ".apm"-edit.
+		* The Name-part are based on current folder/parent-folder without the numbers.
+	* [#112](https://github.com/k3b/APhotoManager/issues/112) Bugfix AutoProcessingMode Filenamepattern now uses "DatePhotoTaken" instead of  "LastModifiedFileDate"
 	
 ## [0.6.3.180211 (35)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.3.180211) Extended Applocking; Autoprocessingmode for copy/move; Private images
 
