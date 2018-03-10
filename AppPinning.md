@@ -3,7 +3,7 @@ A Photo Manager-s "Protect-mode (Extended App Pinning)" Allows you to savley han
 Since Android-5.0 (Lollipop) Appplication pinning is part of the Android operating system to lock the current app so 
 that exiting the app or starting an other app is not permitted while pinning is active. 
 
-Advanced pinning means that dangerous app-commands like edit/copy/delete/share/settings and [changing the basefilter](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) 
+Extended pinning means that dangerous app-commands like edit/copy/delete/share/settings and [changing the current album or basefilter](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) 
 are disabled while the app is pinned.
 
 App Pinning is also known as [Screen-Pinning](https://developer.android.com/about/versions/android-5.0.html#ScreenPinning), Kiosk-Mode or [Lock-Task](https://developer.android.com/reference/android/app/Activity.html#startLockTask())
