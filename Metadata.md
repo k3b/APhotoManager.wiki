@@ -1,6 +1,7 @@
 This Page shows technical details of supported image meta data
 
-In "A Photo Manager" **image meta data** is used to [find photos](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View).
+In "A Photo Manager" **image meta data** is used to [find photos](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) 
+and to define [Virtual ALbums](https://github.com/k3b/APhotoManager/wiki/Bookmarks).
 
 ## <a name='fields'>Supported properties:</a> 
 

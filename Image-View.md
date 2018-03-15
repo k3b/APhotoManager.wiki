@@ -23,6 +23,9 @@ You can reach the [Image-View](Image-View) via
 * menu command **details** : show extended image info (Exif, IPTC, XMP, ICC). See also [Metadata](https://github.com/k3b/AndroFotoFinder/wiki/Metadata)
 * menu command **slideshow** : automatic showing next image every 1.5 seconds. Tuching the image stops the slideshow
 	* Note: You can change the slide time through **Slide Show Intervall in millisecs** in the [Settings View](settings).
+* menu command **slideshow** : **[Open in Filemanager](https://github.com/k3b/APhotoManager/issues/99)**: open this directory in a filemanager app.
+  * only available if at least one filemanager is installed that supports ACTION_VIEW with mime either "resource/folder" or "vnd.android.document/directory".
+  * (i.e. Simple filemanager)
 * menu command **Show in new Gallery** : opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) that is prefiltered by the directory of the current image. 
 * menu command **Show in map** : show the current image in the [Geografic-Map](geographic-map) with a red marker. 
 	* Note: This menu command is only available if the photo has geo-info.
@@ -77,7 +80,7 @@ TODO
 * ImageContextSqlDef.properties
 * '|' = newline
 * ${sqlexpresson} and ${sqlexpresson|}
-	* **Bookmark folder** defines the filesystem's directory where [Bookmark files](https://github.com/k3b/APhotoManager/wiki/Bookmarks) are stored.
+	* **Virtual Album/Bookmark folder** defines the filesystem's directory where [Virtual Album/Bookmark files](https://github.com/k3b/APhotoManager/wiki/Bookmarks) are stored.
 
 Note: You can change folder through **Report Folder** in the [Settings View](settings).
 

@@ -1,4 +1,5 @@
-A Photo Manager-s "Protect-mode (Extended App Pinning)" Allows you to savley hand over your phone to someone else and allow him/her to view only those images that you have chosen before. 
+A Photo Manager-s ["Vault Protect-mode (Extended App Pinning)"](https://github.com/k3b/APhotoManager/wiki/AppPinning) Allows you to savley hand over 
+your phone to someone else and allow him/her to view only those images that you have chosen before. 
 
 Since Android-5.0 (Lollipop) Appplication pinning is part of the Android operating system to lock the current app so 
 that exiting the app or starting an other app is not permitted while pinning is active. 
@@ -17,9 +18,9 @@ Example
 	
 * Preparatoin:
   * [Filter which photos your customer is allowed to see](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View)
-  * Save the filter as [filter-bookmark ("virtual album")](Bookmarks)
-* before hand over to customer: Load predefined [filter-bookmark](Bookmarks)
-* enter "Protect-mode (Extended App Pinning)"
+  * Save the filter as ["virtual album" (filter-bookmark)](Bookmarks)
+* before handing over to customer: Load/open predefined ["virtual album" (filter-bookmark)](Bookmarks)
+* enter "Vault Protect-mode (Extended App Pinning)"
 * hand over to customer
 * after receiving device back: end protect mode.
 

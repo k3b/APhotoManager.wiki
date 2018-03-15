@@ -10,6 +10,7 @@ See also [older History before 2018](History-2017)
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted 4 days ago
+	* [todo #115](https://github.com/k3b/APhotoManager/issues/115) Virtual Albums in Directory Tree (Improved [Bookmarks](Bookmarks))
 	
 ## (37) work in progress	
 	
@@ -18,7 +19,7 @@ See also [older History before 2018](History-2017)
 
 ## done will be available in next release (37)
 
-## [0.6.4.180314 (36)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.4.180314) Extended Applocking; Autoprocessingmode for copy/move; Private images
+## [0.6.4.180314 (36)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.4.180314) More Autoprocessing, Folder Remame, Lib Update
 
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [#112](https://github.com/k3b/APhotoManager/issues/112) Bugfix AutoProcessingMode Filenamepattern now uses "DatePhotoTaken" instead of  "LastModifiedFileDate"
@@ -51,7 +52,7 @@ See also [older History before 2018](History-2017)
 		* usecase: [Filter which photos your customer is allowed to see](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) , enable "appplication pinning(Kiosk Mode)" and hande the android device over to the customer.
 	* new [#93](https://github.com/k3b/APhotoManager/issues/93) Folder based [autoprocessing](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing) for copy/move photo(s)
 		* Example: If you move IMG_20170921_085715.jpg to folder .../holiday/2017Crete/Hotel/ it will be automatically renamed to 201709krete022.jpg and gets tags holiday, greece, krete, hotel if you define a rule for that folder.
-		* if a folder name in the folderpicker starts with a leading **"§"** then there is a ".apm" rulefile
+		* if a folder name in the folderpicker starts with a leading **&sect;** then there is a ".apm" rulefile
 		* the command "Edit Photo Autoprocessing" in the folder-long-press-contextmenu in the folderpicker allows you to edit a ".apm" rulefile
 		* example: 
 			* the folder /sdcard/DCIM/photos/holiday/2017Crete/Hotel has a ".apm" rulefile with these rules

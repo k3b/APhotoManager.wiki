@@ -1,4 +1,4 @@
-The [Exif-Edit](Exif-Edit) view is used to show and edit [meta data of photos](https://github.com/k3b/APhotoManager/wiki/Metadata).
+The [Exif-Edit](https://github.com/k3b/APhotoManager/wiki/Exif-Edit) view is used to show and edit [meta data of photos](https://github.com/k3b/APhotoManager/wiki/Metadata).
 Meta data is used by [Filter-View](Filter-View) to find photos.
 
 You can reach the [Exif-Edit](Exif-Edit) via
@@ -41,12 +41,12 @@ Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/Ap
 			* you change datetime to 2017-07-03T14:22:52. You added 16 years 6 months 2 days 10 hours and 11 minutes.
 			* after applying the changes with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) the datetime values of all selected photo will added 16 years 6 months 2 days 10 hours and 11 minutes.
 			* the new values will become 2017-07-03T14:22:52, 2017-07-05T18:17:05, 2017-07-06T19:23:08
-* **Visibility public/private**	(new in version 0.6.3)
+* <a name='Visibility'>**Visibility public/private**</a>	(new in version 0.6.3)
 	* Public images are visible in any Gallery-app/Photo-Picker that use the android-system-media-database.
 	* Private images are only visible in "A Photo Manager" if the in private images are enabled in the [filter](Filter-View).
 		* technically private images are filename.jpg files renamed to filename.jpg-p that get an additional TAG "PRIVATE".
 	* In the [Exif-Editor](Exif-Edit) you can make a public image private (and vice versa) by selecting Public or Private.
-	* "Public" or "Private" can be stored in [Bookmark-filter-files](Bookmarks) and [".apm"-AutoProcessingRule-Files](AutoProcessing).
+	* "Public" or "Private" can be stored in [Virtual Albums/Bookmark-filter-files](Bookmarks) and [".apm"-AutoProcessingRule-Files](AutoProcessing).
 	* See also [#100](https://github.com/k3b/APhotoManager/issues/100)
 * **[Tags (aka keywords, categories, searchtearm)](Tags)** You can [edit tags](Tags#Filter) of the selected image(s) with the "..." button.
 * **Latitude and Longitude** geo info where the photo was taken.

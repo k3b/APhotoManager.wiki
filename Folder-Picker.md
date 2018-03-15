@@ -1,6 +1,6 @@
 # ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) [Folder-Picker](Folder-Picker)
 
-The [Folder-Picker](Folder-Picker) is used to select or pick a folder/file-directory.
+The [Folder-Picker](Folder-Picker) is used to select or pick a album/folder/file-directory.
 
 You can reach the [Folder-Picker](Folder-Picker) via
 
@@ -21,7 +21,7 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
 * Foldernames surrounded by "[...]" or "* [...]" are **hidden folders** (i.e. contain a ".nomedia" file or folder name starts with ".").
   * you can move or copy images here but images in hidden folders will not be visible in the gallery.
   * when you "scan media" on a "* [...]" folder this folder will be unhidden. 
-* Foldernames that start with **""** contain a [".apm"-AutoProcessingRule-File](AutoProcessing)
+* Foldernames that start with **"&sect;"** contain a [".apm"-AutoProcessingRule-File](AutoProcessing)
   * If you move or copy one or more images into this folder then filename will be changed and exif-metadata (tags, gps, title, ....) will be added if neccessary.
 * Note: The numers behind the folder-names indicate how many sub-folders/photos belong to the folder. Example _"AgiosNicolaus (2):(33+15)"_ has the following meaning:
   * "(2)" The folder "AgiosNicolaus" has 2 subfolders with images
@@ -33,10 +33,14 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
 * If you long tap on a (sub)folder in the **list** or a button in the **path bar** you get a context menu for the folder
   * **Copy** copy current folderpath to clipboard
     * You can **Paste** the path when you _Create a new Folder_ or when you [Edit a ".apm"-AutoProcessingRule-File](AutoProcessing).
-  * [**Edit Photo Autoprocessing**](AutoProcessing) to create or modify the ".apm"-AutoProcessingRule-File for this folder.
   * **Create Folder** to create a folder when copying/moving files.
+  * **Rename** Folder   
+  * [**Edit Photo Autoprocessing**](AutoProcessing) to create or modify the ".apm"-AutoProcessingRule-File for this folder.
   * **"Show Photo(s)"** opens the [Image-View](Image-View) filtered by selected folder (or date)
   * **"Show in new Gallery"** opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) filtered by selected folder (or date)
+  * **[Open in Filemanager](https://github.com/k3b/APhotoManager/issues/99)**: open this directory in a filemanager app.
+	  * only available if at least one filemanager is installed that supports ACTION_VIEW with mime either "resource/folder" or "vnd.android.document/directory".
+	  * (i.e. Simple filemanager)
   * **Details**: show infos about the selected folders: Number of photo-files/ Megabytes.
   * **Repair duplicates** : The gallery may show identical images at different folders. This command will try to fix this type of problem. (only visible when the folder is a sym-link-folder which should not be in the media db)
     * Example: the media db may contain /storage/sdcard0/hello.jpg and /mnt/sd/hello.jpg which are physically the same jpg.

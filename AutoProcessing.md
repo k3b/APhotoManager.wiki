@@ -8,7 +8,7 @@
 * In the [Folder-Picker](Folder-Picker) select the directory where you want to move the selected photos to.
   * Choose the ".../0709Kreta/§ Hotel" folder.
   * ![](apm/2-apmEditDir.png) 
-    * Note: the **** in front of "Hotel" indicates that Hotel is a **smart autoprocessing folder** 
+    * Note: the **&sect;** in front of "Hotel" indicates that Hotel is a **smart autoprocessing folder** 
   * Press ok to execute moving the selected photos to the "Hotel" folder.
 * The smart Photo Autoprocessing Folder in this example 
   * automatically **renames jpg files** to 0708Kreta-Hotel001.jpg, 0708Kreta-Hotel002.jpg, ... 0708Kreta-Hotel005.jpg, 

@@ -23,7 +23,7 @@ You can reach the [Settings View](settings) via the **settings** menu of
 		* Thumbnails means memoryefficient, fast, but lower-quality.
 		* As soon as you zoom the full resolution image is loaded.
 	* **Thumbnail folder** defines the filesystem's directory where precalculated-mini-images (thumbnails) are stored and loaded from.
-	* **Bookmark folder** defines the filesystem's directory where [Bookmark files](https://github.com/k3b/APhotoManager/wiki/Bookmarks) are stored.
+	* **Bookmark folder** defines the filesystem's directory where [Virtual Albums/Bookmark files](https://github.com/k3b/APhotoManager/wiki/Bookmarks) are stored.
 * Show in Map
 	* **<a name='Mapsforge'>Use Mapsforge offline map</a>**: if checked use [mapsforge offline map data](https://github.com/k3b/APhotoManager/wiki/geographic-map#mapsforge) else use cached online data.
 	* **Mapsforge offline Folder**: Where [mapsforge offline map data](https://github.com/k3b/APhotoManager/wiki/geographic-map#mapsforge) is loaded from. 

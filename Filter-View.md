@@ -30,7 +30,7 @@ Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/Ap
 	* Private images are only visible in "A Photo Manager" if the in private images are enabled in the [filter](Filter-View).
 		* technically private images are filename.jpg files renamed to filename.jpg-p that get an additional TAG "PRIVATE".
 	* In the [Exif-Editor](Exif-Edit) you can make a public image private (and vice versa) by selecting Public or Private (new in version 0.6.3).
-	* "Public" or "Private" can be stored in [Bookmark-filter-files](Bookmarks) and [".apm"-AutoProcessingRule-Files](AutoProcessing)
+	* "Public" or "Private" can be stored in [Virtual Album/Bookmark-filter-files](Bookmarks) and [".apm"-AutoProcessingRule-Files](AutoProcessing)
 	* See also [#100](https://github.com/k3b/APhotoManager/issues/100)
 * [Tags](Tags)
 	* **[ ] With no Tags**: if checked Images with no Tags are shown
@@ -62,12 +62,12 @@ at the end of an edit field you get a popup where you can select one of the 10 p
 			
 Menu commands
 
-* If you press the "Save Bookmark as ..." menu you will be asked for the name of a [Bookmark](Bookmarks) file where the [Current criteria](Gallery-View#CurrentSet) will be saved to.
-* If you press the "Load Bookmark from ..." menu  you can choose which [Bookmark](Bookmarks) file should be loaded into the filter fields.
-	* If you long-press on a [Bookmark](Bookmarks)-file you get a contextmenu
-		* Edit to load the selected [Bookmark](Bookmarks)-file into a text editor
-		* Rename to change the name of the selected [Bookmark](Bookmarks)-file
-		* Delete to delete the selected [Bookmark](Bookmarks)-file
+* If you press the "Save Virtual Album/Bookmark as ..." menu you will be asked for the name of a [Virtual Album/Bookmark](Bookmarks) file where the [Current criteria](Gallery-View#CurrentSet) will be saved to.
+* If you press the "Load Virtual Album/Bookmark from ..." menu  you can choose which [Virtual Album/Bookmark](Bookmarks) file should be loaded into the filter fields.
+	* If you long-press on a [Virtual Album/Bookmark](Bookmarks)-file you get a contextmenu
+		* Edit to load the selected [Virtual Album/Bookmark](Bookmarks)-file into a text editor
+		* Rename to change the name of the selected [Virtual Album/Bookmark](Bookmarks)-file
+		* Delete to delete the selected [Virtual Album/Bookmark](Bookmarks)-file
 
 See also
 

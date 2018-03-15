@@ -24,7 +24,7 @@ The [Gallery-View](Gallery-View) show photos in a scrollable view:
 * The Symbol(s) in the actionbar and the menu item(s)
     * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_unchecked.png) ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png)
     * define which photos you want to see (see [Current Visible Photos](Gallery-View#CurrentSet) below).
-	* Allows you to load (or manage) a [Bookmark](Bookmarks) file.
+	* Allows you to load (or manage) a [Virtual Album/Bookmark](Bookmarks) file.
 
 ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/Gallery.png)
 
@@ -42,7 +42,7 @@ This visibility is either the result of
 
 The **[Search Fiter](https://github.com/k3b/APhotoManager/wiki/Filter-View)**
 ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png)
-is used to find a set of photos by search criteria and can be saved to and loaded from a [Bookmark](Bookmarks) file.
+is used to find a set of photos by search criteria and can be saved to and loaded from a [Virtual Album/Bookmark](Bookmarks) file.
 
 Note: If opened from a parent activity via the menu "Show in new Gallery" the 
 [Search Fiter](https://github.com/k3b/APhotoManager/wiki/Filter-View) of the [Gallery-View](Gallery-View) is is prepopulated with values from the parent´s context.
@@ -69,7 +69,7 @@ The [Gallery-View](Gallery-View) has these elements:
         * Example: if current sort is "Sort: Name ^" and you select "Name" again the sort will become "Sort: Name v".
 	* Note: **Sort by Date** is the date when the photo was taken. This date should never change. 
 	* Note: **Sort by Last Modified**: This Date changes every time you modify the image (i.e. if you modify exif).
-* the Menu **[Load Bookmark from](Bookmarks)** opens a file chooser to load a previously saved filter or bookmark file.
+* the Menu **[Load Virtual Album/Bookmark from](Bookmarks)** opens a file chooser to load a previously saved filter or bookmark file.
 * the Menu **Settings** opens the [Settings View](settings).
 * the Menu **More ...** show more menu options because some menuoptions do not fit into current menu.
 	* "Selection: Add all visible": add items to [selection](Gallery-View#Multiselection)
