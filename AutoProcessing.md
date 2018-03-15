@@ -6,7 +6,7 @@
   * ![](apm/1-apmMultiSelect.png) 
 * From menu choose the **Move command**
 * In the [Folder-Picker](Folder-Picker) select the directory where you want to move the selected photos to.
-  * Choose the ".../0709Kreta/ Hotel" folder.
+  * Choose the ".../0709Kreta/§ Hotel" folder.
   * ![](apm/2-apmEditDir.png) 
     * Note: the **** in front of "Hotel" indicates that Hotel is a **smart autoprocessing folder** 
   * Press ok to execute moving the selected photos to the "Hotel" folder.
@@ -31,6 +31,9 @@ The Photo Autoprocessing editor contain 3 areas
 * Context information
 * a filename pattern
 * exif data.
+
+Note: If you create a new ".apm" (Auto ProcessingRule-) File while you have selected one or more photo files the meta data of the .apm file
+is prepopulated from the selected  photos
 
 ### The example context information
 
