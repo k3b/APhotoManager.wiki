@@ -19,9 +19,10 @@ See also [older History before 2018](History-2017)
 
 ## done will be available in next release (37)
 
-## [0.6.4.180314 (36)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.4.180314) More Autoprocessing, Folder Remame, Lib Update
+## [0.6.4.180321 (37)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.4.180321) More Autoprocessing, Folder Remame, Lib Update, Hotfix for v0.6.4.180314 (36)
 
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+	* [#116](https://github.com/k3b/APhotoManager/issues/116) Hotfix repairing crash in v0.6.4.180314
 	* [#112](https://github.com/k3b/APhotoManager/issues/112) Bugfix AutoProcessingMode Filenamepattern now uses "DatePhotoTaken" instead of  "LastModifiedFileDate"
 	* [#111](https://github.com/k3b/APhotoManager/issues/111) AutoProcessingMode Filenamepattern: Popupmenu with foldername based predifined rules
 		* Example: When editing .../holidays/2016Teneriffe/Hotel/.apm you can select from popupmenu
@@ -41,6 +42,8 @@ See also [older History before 2018](History-2017)
 		sql update file set path = newBegin + substing(path, begin+len) where path like newBegin+'%'
 			    public static final String SQL_EXPR_FOLDER = "substr(" + SQL_COL_PATH + ",1,length(" + SQL_COL_PATH + ") - length(" + MediaStore.Images.Media.DISPLAY_NAME + "))";
 	* Updated libraries for OsmDroid and Mapsforge
+
+## v0.6.4.180314 (36) Do not use. Use 0.6.4.180321 (37) instead
 	
 ## [0.6.3.180211 (35)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.3.180211) Extended Applocking; Autoprocessingmode for copy/move; Private images
 
