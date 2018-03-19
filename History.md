@@ -12,7 +12,7 @@ See also [older History before 2018](History-2017)
 	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted 4 days ago
 	* [todo #115](https://github.com/k3b/APhotoManager/issues/115) Virtual Albums in Directory Tree (Improved [Bookmarks](Bookmarks))
 	
-## (37) work in progress	
+## (38) work in progress	
 	
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [todo #113](https://github.com/k3b/APhotoManager/issues/113) Add an optional search bar in gallery view
