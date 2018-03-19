@@ -11,7 +11,9 @@ Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/Ap
 
 ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/Filter.png)
 
-* **Find** searchtext: any photo that contains searchtext in path, filename, title, description or tag will be shown.
+* <a name='Find-Field'>**Find** searchtext:</a> any photo that contains searchtext in path, filename, title, description or tag will be shown.
+	* You can enter sub-expressons seperated by a blank " " (new in verson 0.7.0, #113)
+		* Example if you enter Find="crete friday" you may find a photo that has tag="crete" and description="We arrived friday evening" (which contains "friday). "crete" and "friday" are sub-expressions seperated by " ".
 * **Path** name: a combination of folders and photo file name
 	* you can [pick a folder](Folder-Picker) with the "..." button.
 	* you can enter a search pattern using the **%** as wildcard.

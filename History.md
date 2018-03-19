@@ -17,7 +17,11 @@ See also [older History before 2018](History-2017)
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [todo #113](https://github.com/k3b/APhotoManager/issues/113) Add an optional search bar in gallery view
 
-## done will be available in next release (37)
+## done will be available in next release (38)
+
+* [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+	* [#113](https://github.com/k3b/APhotoManager/issues/113) In [Filter Find Field](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View#Find-Field) allow to search for subexpressions seperated by " " 
+		* Example if you enter Find="crete friday" you may find a photo that has tag="crete" and description="We arrived friday evening" (which contains "friday). "crete" and "friday" are sub-expressions seperated by " ".
 
 ## [0.6.4.180321 (37)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.4.180321) More Autoprocessing, Folder Remame, Lib Update, Hotfix for v0.6.4.180314 (36)
 
