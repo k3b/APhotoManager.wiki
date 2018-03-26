@@ -10,16 +10,16 @@ See also [older History before 2018](History-2017)
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted 4 days ago
-	* [todo #115](https://github.com/k3b/APhotoManager/issues/115) Virtual Albums in Directory Tree (Improved [Bookmarks](Bookmarks))
 	
 ## (38) work in progress	
 	
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
-	* [todo #113](https://github.com/k3b/APhotoManager/issues/113) Add an optional search bar in gallery view
+	* [todo #115](https://github.com/k3b/APhotoManager/issues/115) Virtual Albums in Directory Tree (Improved [Bookmarks](Bookmarks))
 
 ## done will be available in next release (38)
 
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+	* [#113](https://github.com/k3b/APhotoManager/issues/113) Added search bar in gallery view to fast find photos by text contained in tag, title, description, path.
 	* [#113](https://github.com/k3b/APhotoManager/issues/113) In [Filter Find Field](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View#Find-Field) allow to search for subexpressions seperated by " " 
 		* Example if you enter Find="crete friday" you may find a photo that has tag="crete" and description="We arrived friday evening" (which contains "friday). "crete" and "friday" are sub-expressions seperated by " ".
 

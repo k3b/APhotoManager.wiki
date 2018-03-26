@@ -35,20 +35,23 @@ The [Gallery-View](Gallery-View) show the photos of the device which are _curren
 
 This visibility is either the result of
 
-* SearchFiter ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) + CurrentFolder ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) + Sorter or
-* SearchFiter ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) + CurrentGeoArea ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) + Sorter
-* SearchFiter ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) + CurrentTags ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png) + Sorter
+* Base-Search-Fiter + Searchbar ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) + Sorter or (New in Version 0.7.0)
+* Base-Search-Fiter + CurrentFolder ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) + Sorter or
+* Base-Search-Fiter + CurrentGeoArea ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) + Sorter
+* Base-Search-Fiter + CurrentTags ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png) + Sorter
 * or shows the selected items ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_checked.png) (See [Multi Selection](Gallery-View#Multiselection) below)
 
-The **[Search Fiter](https://github.com/k3b/APhotoManager/wiki/Filter-View)**
-![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png)
+The **[Base-Search-Fiter](https://github.com/k3b/APhotoManager/wiki/Filter-View)**
 is used to find a set of photos by search criteria and can be saved to and loaded from a [Virtual Album/Bookmark](Bookmarks) file.
 
 Note: If opened from a parent activity via the menu "Show in new Gallery" the 
-[Search Fiter](https://github.com/k3b/APhotoManager/wiki/Filter-View) of the [Gallery-View](Gallery-View) is is prepopulated with values from the parent´s context.
+[Base-Search-Fiter](https://github.com/k3b/APhotoManager/wiki/Filter-View) of the [Gallery-View](Gallery-View) is is prepopulated with values from the parent´s context.
 
-The **CurrentFolder** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) **CurrentGeoArea** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) or **CurrentTags** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png)
-is used to navigate in the SearchFiter`s resultset.
+The **Searchbar** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png), 
+**CurrentFolder** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png), 
+**CurrentGeoArea** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) or 
+**CurrentTags** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png)
+is used to navigate in the Base-Search-Fiter`s resultset.
 
 The **Sorter** determines the order in which the 
 result photos are presented in the [Gallery-View](Gallery-View) and 
@@ -58,7 +61,8 @@ in the [Image-View](Image-View).
 
 The [Gallery-View](Gallery-View) has these elements:
 
-* via the **SearchFiter** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) (or menu item "Filter") you can open the [Filter-View](Filter-View) to define the SearchFiter. 
+* via the menu item "Filter" you can open the [Filter-View](Filter-View) to define the Base-Search-Fiter. 
+* pressing the ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) symbol opens the searchbar. 
 * via the **CurrentFolder** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) (or menu item "Folder Filter") you can open a [Folder-Picker](Folder-Picker) to pick the CurrentFolder.
 * via the **CurrentGeoArea** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) (or menu item "Map Area Filter") you can open a [Geographic-Map](Geographic-Map) to pick the CurrentGeoArea.
 * via the **CurrentTags** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png) (or menu item "Select Tags") you can open a [Tag picker]() to pick included/excluded tags.
