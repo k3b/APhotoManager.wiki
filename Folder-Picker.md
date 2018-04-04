@@ -1,6 +1,6 @@
 # ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) [Folder-Picker](Folder-Picker)
 
-The [Folder-Picker](Folder-Picker) is used to select or pick a album/folder/file-directory.
+The [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker) is used to select or pick a album/folder/file-directory.
 
 You can reach the [Folder-Picker](Folder-Picker) via
 

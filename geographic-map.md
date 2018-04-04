@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) [Geographic-Map](Geographic-Map)
 
-The [Geographic-Map](Geographic-Map) shows markers where photos where taken/geo-tagged. It is also used as geo-picker.
+The [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/Geographic-Map) shows markers where photos where taken/geo-tagged. It is also used as geo-picker.
 
 Note: The geograpic data in the map come from [openstreetmap servers](http://www.openstreetmap.org) and is cached on the android device. 
 You need an internet connection to download this map data.
@@ -11,6 +11,7 @@ You can reach the [Geographic-Map](Geographic-Map) via
 * the "map filter symbol" (or menu "Map Area Filter") in the [Gallery-View](Gallery-View)
 * menu "Show in map" in the [Gallery-View](Gallery-View) or  [Image-View](Image-View)
 * the "location picker" "..." in the [Filter-View](Filter-View) and [Exif Editor](Exif-Edit).
+* from any filemanager when opening a [virtual album file '*.album'](Bookmarks).
 * from any app that support [intents with "geo:"- uris](https://github.com/k3b/APhotoManager/wiki/intentapi) (VIEW/SEND/SENDTO/SEND_MULTIPLE/PICK)
 * opening from android-s app manager
 
@@ -80,10 +81,11 @@ If you use the Geographic-Map as a ["geo:" picker](https://github.com/k3b/APhoto
 
 The [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi) support
 
-* action=VIEW/SEND/SENDTO to show map
+* action=VIEW/SEND/SENDTO to show map (either with geo uri or uri to '*.album'-file)
 * action=PICK to open a ["geo:" picker](https://github.com/k3b/APhotoManager/wiki/geographic-map#picker) 
 * mime=" * / * " or mime=null
-* [geo: uri format](intentapi#uri-geo) (required)
+* [geo: uri format](intentapi#uri-geo) (either geo: or file:-albumb required)
+* file: to uri ['*.album'-file](intentapi#EXTRA_SQL) (either geo: or file:-albumb required)
 * [de.k3b.extra.SELECTED_ITEMS string](intentapi#SelectedItems) define the blue markers (optional)
 * [android.intent.extra.TITLE string](intentapi#EXTRA_TITLE) (optional)
 * [extra[de.k3b.extra.FILTER]](intentapi#filter)

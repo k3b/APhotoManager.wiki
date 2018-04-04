@@ -1,4 +1,4 @@
-The [Gallery-View](Gallery-View) shows several miniatur images of the [current photos](Gallery-View#CurrentSet).
+The [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) shows several miniatur images of the [current photos](Gallery-View#CurrentSet).
 From here you can [view an image](Image-View) or enter [Multiselction mode](Gallery-View#Multiselection) to process
 one or more images (copy, delete, send, set-Geo, ...)
 
@@ -8,7 +8,8 @@ You can reach the [Gallery-View](Gallery-View) via
 * the [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)'s contextmenu by long tapping a marker and selecting menu "Show in new Gallery".
 * the [Folder- or Date-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker)'s contextmenu by long tapping a folder and selecting menu "Show in new Gallery".
 * the [Image-View](Image-View)'s menu "Show in new Gallery"
-* the "location picker" in the [Filter-View](Filter-View) (gallery as "Pick Geo from Photo")
+* the "location picker" in the [Filter-View](Filter-View) (gallery as "Pick Geo from Photo.
+* from any filemanager when opening a [virtual album file '*.album'](Bookmarks).
 * from any app that support [PICK intents with "geo:"- uris](https://github.com/k3b/APhotoManager/wiki/intentapi)  (gallery as "Pick Geo from Photo")
 * from any app that wants to pick image [PICK/GET_CONTENT intents with mimeType="image/ *"- uris](https://github.com/k3b/APhotoManager/wiki/intentapi) (gallery as "Pick Photo")
 
@@ -127,6 +128,9 @@ Note: If you have checked **Clear Multi-Selection** in the [Settings View](setti
 
 ## <a name='api'>Intent-API</a>
 
+* action=VIEW/SEND/SENDTO
+	* mime="* / *"
+	* data=file:/path/to/['*.album'](intentapi#EXTRA_SQL) to load gallery from sql that defines a * [virtual album file '*.album'](Bookmarks).
 * action=VIEW/SEND/SENDTO
 	* mime="image/ *"
 	* data=file:{xxx} or extra [android.intent.extra.STREAM]=file:{xxx}

@@ -14,15 +14,20 @@ See also [older History before 2018](History-2017)
 ## (38) work in progress	
 	
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
-	* [todo #115](https://github.com/k3b/APhotoManager/issues/115) Virtual Albums in Directory Tree (Improved [Bookmarks](Bookmarks))
+	* [#117](https://github.com/k3b/APhotoManager/issues/117) New Logo/Icons for APhotoManager by Md Nazmul Hasan. 
+		* Betta with icons available [here](https://github.com/k3b/APhotoManager/releases/tag/Betta117.1-0.7.0).
+	* [#115](https://github.com/k3b/APhotoManager/issues/115) 
+		* [Virtual Albums](Bookmarks) in [Directory Tree](https://github.com/k3b/APhotoManager/wiki/Folder-Picker) (Improved [Bookmarks](Bookmarks))
+		* ".album" files: edit with [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View); open with [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) and [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/Geographic-Map). 
 
 ## done will be available in next release (38)
 
+* Fixed bug in [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/Geographic-Map) introduced in version 0.6.4: Zoombar and Zoom-to-fit now works with zoomfactor > 19. 
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
-	* [#113](https://github.com/k3b/APhotoManager/issues/113) Added search bar in gallery view to fast find photos by text contained in tag, title, description, path.
-	* [#113](https://github.com/k3b/APhotoManager/issues/113) In [Filter Find Field](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View#Find-Field) allow to search for subexpressions seperated by " " 
+	* [#113](https://github.com/k3b/APhotoManager/issues/113) Added search bar in [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) to fast find photos by text contained in tag, title, description, path.
+	* [#113](https://github.com/k3b/APhotoManager/issues/113) In [Filter-View in field "Find"](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View#Find-Field) allow to search for subexpressions seperated by " " 
 		* Example if you enter Find="crete friday" you may find a photo that has tag="crete" and description="We arrived friday evening" (which contains "friday). "crete" and "friday" are sub-expressions seperated by " ".
-
+		
 ## [0.6.4.180321 (37)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.4.180321) More Autoprocessing, Folder Remame, Lib Update, Hotfix for v0.6.4.180314 (36)
 
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)

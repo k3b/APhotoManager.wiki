@@ -1,9 +1,10 @@
-The [Filter-View](Filter-View) is used to find a set of photos by search criteria. 
+The [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View) is used to find a set of photos by search criteria. 
 
 You can reach the [Filter-View](Filter-View) via
 
 * tapping the filter symbol or filter menu in the [Gallery-View](Gallery-View)
 * tapping the filter symbol or filter menu in the [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
+* from any filemanager when opening a [virtual album file '*.album'](Bookmarks).
 
 Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning) is active potentially harmfull operations (i.e. this filter view) are not available  
 

@@ -1,4 +1,4 @@
-# **Virtual Albums** (former known as [Filter-Bookmarks](Bookmarks))
+# **Virtual Albums** (former known as [Filter-Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks))
 
 ## Background
 

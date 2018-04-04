@@ -74,7 +74,8 @@ Other Android apps can use parts of "a Photo Manager" throught the "Intent api".
 	* used when opening a sub-[gallery view](Gallery-View)
 	* used when opening a [Geografic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map) 
 	* used when navigating to [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) so that the image view show the same images and in the same order as the originating Gallery-View
-* format: the same as [Internal sql format of .query files](intentapi#sql) generated in the [Virtual Album/bookmark menues](Bookmarks) of [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View).
+	* used when opening a ['*.album' or '*.query' file](https://github.com/k3b/APhotoManager/wiki/Bookmarks).
+* format: the same as [Internal sql format of .album or .query files](intentapi#sql) generated in the [Virtual Album/bookmark menues](Bookmarks) of [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View).
 * technically this defines a complete sql including sql-where, ordering and colums formulas. 
 	
 ### <a name='OFFSET'>OFFSET</a>
