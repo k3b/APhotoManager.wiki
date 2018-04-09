@@ -6,7 +6,7 @@
   * ![](apm/1-apmMultiSelect.png) 
 * From menu choose the **Move command**
 * In the [Folder-Picker](Folder-Picker) select the directory where you want to move the selected photos to.
-  * Choose the ".../0709Kreta/§ Hotel" folder.
+  * Choose the ".../0709Kreta/&sect; Hotel" folder.
   * ![](apm/2-apmEditDir.png) 
     * Note: the **&sect;** in front of "Hotel" indicates that Hotel is a **smart autoprocessing folder** 
   * Press ok to execute moving the selected photos to the "Hotel" folder.
