@@ -21,7 +21,7 @@ English:
 * Howtos
   * [Protect-mode (Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning): Limit photos a user can see
   * [geotag-multible-photos](https://github.com/k3b/APhotoManager/wiki/Howto-geotag-multible-photos)
-  * [Workflow: Take photo till processed synced photo on pc and android](https://github.com/k3b/APhotoManager/wiki/cameraworflow) 
+  * [Workflow: Take photo till processed synced photo on pc and android](https://github.com/k3b/APhotoManager/wiki/cameraworkflow) 
   * [pc android meta sync](https://github.com/k3b/APhotoManager/wiki/sync)
 
 Other languages:
