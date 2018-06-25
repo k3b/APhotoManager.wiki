@@ -71,7 +71,7 @@ if you tap on "/mnt/extsd/media/photos/Urlaub (2+7)(+200)"
 * the folder opens 
 * in the lower right corner you see an image that is inside the selected folder
 * you see the contained subfolders
-  * 0804GranCanaria/vonXXXX/PuertoDeGogan (4)(40+22)
+  * 0804GranCanaria/vonXXXX/PuertoDeMogan (4)(40+22)
   * 16GranCanaria (2)(+111)
 
 In this example I have been twice in PuertoDeGogan in 2008 and 2016. All matching photos are shown in one gallery view.

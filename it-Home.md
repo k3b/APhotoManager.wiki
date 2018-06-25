@@ -16,7 +16,7 @@
       <li>caratteri jolly che corrispondo a cartelle/nomi di file</li>
       <li>data</li>
       <li>area in una
-      <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map">mappa geografica</a> (se l'immagine ha informazioni Exif GPS)</li>
+      <a href="https://github.com/k3b/APhotoManager/wiki/example-geosearch">mappa geografica</a> (se l'immagine ha informazioni Exif GPS)</li>
     </ul></li>
     <li>Mostra i risultati in una
     <a href="https://github.com/k3b/APhotoManager/wiki/Gallery-View">galleria</a> scorrevole con

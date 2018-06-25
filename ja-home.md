@@ -33,7 +33,7 @@ pl,&nbsp;
   <li>フォルダー (階層 <a href="https://github.com/k3b/APhotoManager/wiki/Folder-Picker"> フォルダー ピッカー</a>)&nbsp;</li>
   <li>フォルダー/ファイル名に一致するワイルドカード&nbsp;</li>
   <li>日付&nbsp;</li>
-  <li><a href="https://github.com/k3b/APhotoManager/wiki/geographic-map">地理情報地図</a> にエリア (イメージに GPS Exif 情報がある場合)</li>
+  <li><a href="https://github.com/k3b/APhotoManager/wiki/example-geosearch">地理情報地図</a> にエリア (イメージに GPS Exif 情報がある場合)</li>
  </ul></li>
  <li>スクロール可能な <a href="https://github.com/k3b/APhotoManager/wiki/Gallery-View"> ギャラリー ビュー</a> で結果を表示
  <ul>

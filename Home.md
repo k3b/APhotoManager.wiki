@@ -3,7 +3,7 @@
 Enhanced, privacy aware Android **[Gallery App](https://github.com/k3b/APhotoManager/wiki/Gallery-View)** to manage local photos: 
 
 Highlights:
-* [geotagging with map](https://github.com/k3b/APhotoManager/wiki/geographic-map), 
+* [geotagging with map](https://github.com/k3b/APhotoManager/wiki/example-geosearch), 
 * [Virtual Albums](https://github.com/k3b/APhotoManager/wiki/Bookmarks) filesystem-folder indepenant,
 * management:  on-move automatically [rename photo-files](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing) and/or [add metadata](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing),
 * find, sort, view, copy, delete, set gps exif data, set [tags(keywords)](https://github.com/k3b/APhotoManager/wiki/Tags), send, ... .
@@ -30,7 +30,7 @@ Privacy:
 		tags(keywords)</a>, 
 		<a href="https://github.com/k3b/APhotoManager/wiki/Folder-Picker">
 		(sub-)folder</a>, date, 
-		<a href="https://github.com/k3b/APhotoManager/wiki/geographic-map">
+		<a href="https://github.com/k3b/APhotoManager/wiki/example-geosearch">
 		geographic map</a>, title, rating, ...
 </li><li>Display result in 
 		<a href="https://github.com/k3b/APhotoManager/wiki/Gallery-View">

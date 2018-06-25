@@ -39,7 +39,7 @@
       <li>日期</li>
       <li>包含/排除 标签(关键字)支持通配符 （0.6.0或更新版本）</li>
       <li>在
-      <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map">地图中使用图片的地理信息</a>
+      <a href="https://github.com/k3b/APhotoManager/wiki/example-geosearch">地图中使用图片的地理信息</a>
       （如果图像有 GPS Exif 信息） 中的</li>
     </ul>
     <a href="https://github.com/k3b/APhotoManager/wiki/Filter-View">筛选图片</a></li>

@@ -1,6 +1,6 @@
 # ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png) "A Photo Manager" with "A Photo Map", AndroFotoFinder
 
-Enhanced Android [Gallery App](https://github.com/k3b/APhotoManager/wiki/Gallery-View) to manage local photos: [geo map](https://github.com/k3b/APhotoManager/wiki/geographic-map), 
+Enhanced Android [Gallery App](https://github.com/k3b/APhotoManager/wiki/Gallery-View) to manage local photos: [geo map](https://github.com/k3b/APhotoManager/wiki/example-geosearch), 
 find, sort, view, copy, delete, set gps exif data, send, ... .
 
 ## Features
@@ -18,7 +18,7 @@ find, sort, view, copy, delete, set gps exif data, send, ... .
     * folder (with hierarchical [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker)). 
 		* Non-relevant folders are hidden from folder picker (i.e. they have no images inside) .
     * wildcards that match folder/filename
-    * area in [geographic map](https://github.com/k3b/APhotoManager/wiki/geographic-map) (if image has GPS Exif info)
+    * area in [geographic map](https://github.com/k3b/APhotoManager/wiki/example-geosearch) (if image has GPS Exif info)
 	* [tags(keywords)](https://github.com/k3b/APhotoManager/wiki/Tags), 
 	* date, title, description, rating
 	* Searchcriteria can be saved to and later be retrieved from [Virtual Albums/Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks).

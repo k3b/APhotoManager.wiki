@@ -50,7 +50,7 @@ Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/Ap
 		* only photos without geo-infos are visible
 		* input fields for latitude/longitude are hidden.
 	* **Geo Area** where the photo was taken as Lat(itude north) and Lon(gitude east).  The first field is **from** the second field is **to** .
-		* you can pick a geo area through the [Geographic-Map](Geographic-Map) with the "..." button. 
+		* you can pick a geo area through the [Geographic-Map](example-geosearch) with the "..." button. 
 		* you can enter a start and/or a end valus in decimal degrees format.
 		* negative values indicate latitude south or longitude "west".
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) or "Ok" button takes the current filter and updates the caller:

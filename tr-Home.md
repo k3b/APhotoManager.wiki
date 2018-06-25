@@ -41,7 +41,7 @@
       <li>tarih</li>
 	  <li>joker karakterler ile dahil edilen/hariç tutulan etiketler (anahtar kelimeler) (0.6.0 sürümünde yeni)</li>
       <li>konum
-      <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map">coğrafik haritada</a> (eğer görüntünün GPS Exif bilgisi varsa)</li>
+      <a href="https://github.com/k3b/APhotoManager/wiki/example-geosearch">coğrafik haritada</a> (eğer görüntünün GPS Exif bilgisi varsa)</li>
     </ul></li>
     <li>Sonuçları kaydırılabilir
     <a href="https://github.com/k3b/APhotoManager/wiki/Gallery-View">galeri görüntüsü</a> olarak aşağıdakilerle destekleyerek gösterir

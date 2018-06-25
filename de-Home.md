@@ -21,7 +21,7 @@ Verwalte lokale Photos: Suchen/Kopieren/Exif bearbeiten/Gallerie/Landkarte.
 		Tags(Suchbegriffe)</a>, 
 		<a href='https://github.com/k3b/APhotoManager/wiki/Folder-Picker'>
 		Datei(unter)ordner</a>, Datum, 
-		<a href='https://github.com/k3b/APhotoManager/wiki/geographic-map'>
+		<a href='https://github.com/k3b/APhotoManager/wiki/example-geosearch'>
 		Geo-Daten</a>, Titel, Bewertung, ...
 </li><li>Anzeige in 
 		<a href='https://github.com/k3b/APhotoManager/wiki/Gallery-View'>
@@ -66,7 +66,7 @@ Verwalte lokale Photos: Suchen/Kopieren/Exif bearbeiten/Gallerie/Landkarte.
         <li>Datum, Bewertung</li>
 		<li>Enthaltene/nicht enthaltene <a href='https://github.com/k3b/APhotoManager/wiki/Tags'>Tags(Suchbegriffe)</a> mit Platzhaltern </li>
         <li>Gebiet auf einer
-        <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map">Landkarte</a> (für Bilder mit Gps-Exif-Infos)</li>
+        <a href="https://github.com/k3b/APhotoManager/wiki/example-geosearch">Landkarte</a> (für Bilder mit Gps-Exif-Infos)</li>
       </ul>
     </li>
     <li>Ergebnisanzeige in

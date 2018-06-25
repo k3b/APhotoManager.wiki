@@ -17,7 +17,7 @@
 		* Fisierele nerelevant sunt ascunse in fisierul colector (i.e. fisierul este gol) .
     * Metacaracterele care armonizeaza fisierul/numele fisierului
     * date
-    * in zona [harta geografica ](https://github.com/k3b/APhotoManager/wiki/geographic-map) (daca imaginea are fixate informatii GPS )
+    * in zona [harta geografica ](https://github.com/k3b/APhotoManager/wiki/example-geosearch) (daca imaginea are fixate informatii GPS )
 	* Criteriul de cautare poate fi salvat si accesat oricand din [Marcaje](Marcaje).
 *  Rezultate aratate in meniul desfasurabil [Vizualizare Galerie](https://github.com/k3b/APhotoManager/wiki/Gallery-View) cu 
 	* posibilitatea selectarii multiple a fotografiilor
