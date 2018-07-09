@@ -1,6 +1,6 @@
 # ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) [Folder-Picker](Folder-Picker)
 
-The [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker) is used to select or pick a album/folder/file-directory.
+The [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker) of the android app ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) is used to select or pick a album/folder/file-directory.
 
 You can reach the [Folder-Picker](Folder-Picker) via
 
@@ -23,6 +23,7 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
   * when you "scan media" on a "* [...]" folder this folder will be unhidden. 
 * Foldernames that start with **"&sect;"** contain a [".apm"-AutoProcessingRule-File](AutoProcessing)
   * If you move or copy one or more images into this folder then filename will be changed and exif-metadata (tags, gps, title, ....) will be added if neccessary.
+* Foldernames that are sorounded with **{..}** are [**Virtual Albums**](https://github.com/k3b/APhotoManager/wiki/Bookmarks).
 * Note: The numers behind the folder-names indicate how many sub-folders/photos belong to the folder. Example _"AgiosNicolaus (2):(33+15)"_ has the following meaning:
   * "(2)" The folder "AgiosNicolaus" has 2 subfolders with images
   * ":(33+15)" The folder "AgiosNicolaus" contains 33 photos and subfolders of it contain +15 photos.
@@ -54,6 +55,12 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
   * When called from _move/copy photo to_ executes the move/copy command.
 * The "Cancel" button or the back button closes the picker without affecting [Gallery-View](Gallery-View), [Filter-View](Filter-View) or aborting current move/copy command.
 * You can swipe the **path bar** to left/right to scroll to path-buttons on the right or left.
+
+Note: 
+
+If you have photos from more that 20 different years you can configure the date picker in [Filter-View](Filter-View) 
+to shows an additional hirarchy level "decade" which means "10-years". Example the decade "2010*" means between 2010..2019. 
+For details see [Settings View](settings) under **Date Picker as decades**.
 
 See also
 

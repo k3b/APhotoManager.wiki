@@ -3,6 +3,20 @@ to keep images and their meta data (geo-latitude/longitude, tags, filepath/names
 
 This page describes technical details how this could be done 
 
+See also:
+
+* [edit metadata](https://github.com/k3b/APhotoManager/wiki/Exif-Edit)
+* [find photos](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) 
+* [define Virtual ALbums](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
+* [autoprocessing](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing)
+* [supported meta data (exif,xmp,iptc)](supported meta data (exif,xmp,iptc))
+* [pc android meta sync](https://github.com/k3b/APhotoManager/wiki/sync)
+* [Example: Take photos on android, autoprocessing (rename and add exif while move), transfer to pc](https://github.com/k3b/APhotoManager/wiki/cameraworkflow) 
+
+---
+
+# Howto sync metadata changes of jpg photos between Android and PC 
+
 * [Technical background](#background): Imagefiles, Android-Mediadatabase and meta data
 * [Copy from pc to android](#pc2android)
 * [Copy from android to pc](#android2pc)

@@ -1,5 +1,8 @@
 # **Virtual Albums** (former known as [Filter-Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks))
 
+The android app ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) can supports virtual albums 
+that are independant of locaton in the physical-filesystem.
+
 ## Background
 
 A photo (jpg-file) is stored in exactly one physical-filesystem-folder (a.k.a. **Album**).
@@ -20,6 +23,8 @@ Examples:
 * the virtual album "me-as-a-child" contains the photos that are tagged with my name and date between x and y.
 
 Physical and virtual albums are typically grouped around Activities, People, Places, Themes, Projects.
+
+In the [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker) Virtual Albums are displayed sorounding with **{..}**
 
 ----
 

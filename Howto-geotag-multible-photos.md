@@ -1,4 +1,10 @@
-You can use your android device to geotag local photos (i.e. add/modify latitude/longitude to photo(s)).
+# How To geotag multiple photo files on an android phone after you have taken them?
+
+The android app ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) has powerfull support for geotagged photos: [Show and find through a map](https://github.com/k3b/APhotoManager/wiki/Geographic-Map).
+
+![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/SelectArea.png)
+
+This page describes how you can use your android device to geotag local photos (i.e. add/modify latitude/longitude to photo(s)).
 
 * Start APhotoManager in gallery view
 * use the ["filter" menu/icon](Filter-View) to find photos you want to tag:
@@ -13,3 +19,12 @@ You can use your android device to geotag local photos (i.e. add/modify latitude
     * select "pick from map" if you want to pick the geo-location from a map
     * select "pick from photo" if you want to pick the geo-location from a photo that has  geo-location
     * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/SelectArea.png)
+	
+	
+See also
+
+* [Example: how to search through a map](https://github.com/k3b/APhotoManager/wiki/example-geosearch)
+* [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/Geographic-Map)
+* [Edit meta data](https://github.com/k3b/APhotoManager/wiki/Exif-Edit)
+* [Find through meta data](https://github.com/k3b/APhotoManager/wiki/Filter-View)
+* [supported meta data (exif,xmp,iptc)](https://github.com/k3b/APhotoManager/wiki/Metadata)

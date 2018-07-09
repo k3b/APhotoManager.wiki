@@ -27,7 +27,10 @@ See also [older History before 2018](History-2017)
 	* [#113](https://github.com/k3b/APhotoManager/issues/113) Added search bar in [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) to fast find photos by text contained in tag, title, description, path.
 	* [#113](https://github.com/k3b/APhotoManager/issues/113) In [Filter-View in field "Find"](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View#Find-Field) allow to search for subexpressions seperated by " " 
 		* Example if you enter Find="crete friday" you may find a photo that has tag="crete" and description="We arrived friday evening" (which contains "friday). "crete" and "friday" are sub-expressions seperated by " ".
-		
+	* In Gallery-View: Added gobal menu "Filter by Date".
+	* date picker with optional additional hirarchy level "decade" (10 years). 
+		* Example "2000*" means between 2000..2009, "2010*" means between 2010..2019, ....
+	* [#118](https://github.com/k3b/APhotoManager/issues/118)  Fix: Open image via filemanager with app specific content urls (i.e. OI File Manager)		
 ## [0.6.4.180321 (37)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.4.180321) More Autoprocessing, Folder Remame, Lib Update, Hotfix for v0.6.4.180314 (36)
 
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)

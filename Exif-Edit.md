@@ -1,6 +1,17 @@
 The [Exif-Edit](https://github.com/k3b/APhotoManager/wiki/Exif-Edit) view is used to show and edit [meta data of photos](https://github.com/k3b/APhotoManager/wiki/Metadata).
 Meta data is used by [Filter-View](Filter-View) to find photos.
 
+See also:
+
+* [define Virtual ALbums](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
+* [autoprocessing](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing)
+* [pc android meta sync](https://github.com/k3b/APhotoManager/wiki/sync)
+* [Example: Take photos on android, autoprocessing (rename and add exif while move), transfer to pc](https://github.com/k3b/APhotoManager/wiki/cameraworkflow) 
+
+---
+
+# Edit Meta Data (exif, xmp)
+
 You can reach the [Exif-Edit](Exif-Edit) via
 * [Image-View](Image-View) via the **Edit Exif** menu.
 * [Gallery-View](Gallery-View) in multi selection mode via the **Edit Exif** menu.

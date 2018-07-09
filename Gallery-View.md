@@ -1,4 +1,5 @@
-The [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) shows several miniatur images of the [current photos](Gallery-View#CurrentSet).
+The [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) of the android app ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) 
+shows several miniatur images of the [current photos](Gallery-View#CurrentSet).
 From here you can [view an image](Image-View) or enter [Multiselction mode](Gallery-View#Multiselection) to process
 one or more images (copy, delete, send, set-Geo, ...)
 
@@ -37,9 +38,10 @@ The [Gallery-View](Gallery-View) show the photos of the device which are _curren
 This visibility is either the result of
 
 * Base-Search-Fiter + Searchbar ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) + Sorter or (New in Version 0.7.0)
-* Base-Search-Fiter + CurrentFolder ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) + Sorter or
-* Base-Search-Fiter + CurrentGeoArea ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) + Sorter
-* Base-Search-Fiter + CurrentTags ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png) + Sorter
+* Base-Search-Fiter + current Folder ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) + Sorter or
+* Base-Search-Fiter + current Geo Area ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) + Sorter
+* Base-Search-Fiter + current DateRange ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_date.png) + Sorter
+* Base-Search-Fiter + current Tags ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png) + Sorter
 * or shows the selected items ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_checked.png) (See [Multi Selection](Gallery-View#Multiselection) below)
 
 The **[Base-Search-Fiter](https://github.com/k3b/APhotoManager/wiki/Filter-View)**
@@ -49,9 +51,10 @@ Note: If opened from a parent activity via the menu "Show in new Gallery" the
 [Base-Search-Fiter](https://github.com/k3b/APhotoManager/wiki/Filter-View) of the [Gallery-View](Gallery-View) is is prepopulated with values from the parent´s context.
 
 The **Searchbar** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png), 
-**CurrentFolder** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png), 
-**CurrentGeoArea** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) or 
-**CurrentTags** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png)
+current **Folder** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png), 
+current **Geo Area** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) or 
+current **Date range** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_date.png) or 
+current **Tags** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png)
 is used to navigate in the Base-Search-Fiter`s resultset.
 
 The **Sorter** determines the order in which the 
@@ -64,9 +67,10 @@ The [Gallery-View](Gallery-View) has these elements:
 
 * via the menu item "Filter" you can open the [Filter-View](Filter-View) to define the Base-Search-Fiter. 
 * pressing the ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) symbol opens the searchbar. 
-* via the **CurrentFolder** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) (or menu item "Folder Filter") you can open a [Folder-Picker](Folder-Picker) to pick the CurrentFolder.
-* via the **CurrentGeoArea** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) (or menu item "Map Area Filter") you can open a [Geographic-Map](Geographic-Map) to pick the CurrentGeoArea.
-* via the **CurrentTags** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png) (or menu item "Select Tags") you can open a [Tag picker]() to pick included/excluded tags.
+* via the current **Folder** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) (or menu item "Folder Filter") you can open a [Folder-Picker](Folder-Picker) to pick the current Folder.
+* via the current **Geo Area** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) (or menu item "Map Area Filter") you can open a [Geographic-Map](example-geosearch) to pick the current Geo Area.
+* via the current **Date range** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_date.png) (or menu item "Date Filter") you can open a [Date-Picker](Folder-Picker) to pick the current Date range.
+* via the current **Tags** symbol ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png) (or menu item "Select Tags") you can open a [Tag picker]() to pick included/excluded tags.
 * via the menu item "Sort xxx" you see the current sort order. 
     * Example "Sort: Name ^" means "sort by name ascending". "^" means ascending; "v" means descending.
     * If you click on the "Sort xxx" menuitem you get a submenu with the different sort criteria.

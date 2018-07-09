@@ -1,6 +1,8 @@
 ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) [Geographic-Map](Geographic-Map)
 
-The [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/Geographic-Map) shows markers where photos where taken/geo-tagged. It is also used as geo-picker.
+The [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/Geographic-Map) of the android app
+["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) shows markers where photos where 
+taken/geo-tagged. It is also used as geo-picker.
 
 Note: The geograpic data in the map come from [openstreetmap servers](http://www.openstreetmap.org) and is cached on the android device. 
 You need an internet connection to download this map data.

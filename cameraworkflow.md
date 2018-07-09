@@ -1,6 +1,13 @@
-# camera-worflow
+You can use ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) as a [android gallery app](https://github.com/k3b/APhotoManager/wiki/Gallery-View) 
+that supports editing of photo metadata (exif, xmp, iptc).
 
-This text describes a photo workflow from taking a photo on android to having a managed collection of photos with exif meta data which is synchronized on pc and android.
+Usually you also have a pc (and other android-devices) where you may also update photo metadata.
+
+This text describes how to keep photo meta data in sync: a photo workflow from 
+taking a photo on android to having a managed collection of photos with exif meta data 
+which is synchronized on pc and android.
+
+# camera-worflow
 
 ![](camera-worflow-simple.png)
 

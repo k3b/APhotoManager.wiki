@@ -1,4 +1,4 @@
-The [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View) is used to find a set of photos by search criteria. 
+The [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View) of the android app ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki)  is used to find a set of photos by search criteria. 
 
 You can reach the [Filter-View](Filter-View) via
 

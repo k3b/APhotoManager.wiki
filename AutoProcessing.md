@@ -1,6 +1,28 @@
+Photomanagement for new photos usually means
+
+* move related photos to a commonon folder/album with a meaningfull name
+* optional: rename photos from their standard name to a more meaningfull name
+* optional: add metadata (tags, geodata, title, description)
+* optional: fix photo date
+
+The android app ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) can do these in one 
+step through autoprocessing if you define rulefiles per target folder.
+
+See also:
+
+* [edit metadata](https://github.com/k3b/APhotoManager/wiki/Exif-Edit)
+* [find photos](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) 
+* [define Virtual ALbums](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
+* [autoprocessing](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing)
+* [supported meta data (exif,xmp,iptc)](supported meta data (exif,xmp,iptc))
+* [pc android meta sync](https://github.com/k3b/APhotoManager/wiki/sync)
+* [Example: Take photos on android, autoprocessing (rename and add exif while move), transfer to pc](https://github.com/k3b/APhotoManager/wiki/cameraworkflow) 
+
+---
+
 ## Folder based [autoprocessing](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing) for copy/move photo(s)
 
-### Use case:
+### Example use:
 
 * [select some potos](Gallery-View#Multiselection) that show the hotel of your kreta/greece holyday ("kreta" is the german name for the island of "crete")
   * ![](apm/1-apmMultiSelect.png) 

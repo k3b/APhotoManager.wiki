@@ -1,4 +1,5 @@
-Tags are a powerful tool to find and group photos. 
+The android app ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) can use
+Tags as a powerful tool to find and group photos in a [gallery view](https://github.com/k3b/APhotoManager/wiki/Gallery-View). 
 
 Example: Show all photos 
 of *peter* at a *harbour* at *night*. 

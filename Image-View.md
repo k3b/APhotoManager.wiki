@@ -1,4 +1,5 @@
-The [Image-View](Image-View) shows one photo.
+The [Image-View](Image-View) of the android app ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) shows one photo at a time.
+
 From here you can process the image (zoom, copy, delete, send, set-Geo, ...) or swipe to next/previous photo.
 
 You can reach the [Image-View](Image-View) via
