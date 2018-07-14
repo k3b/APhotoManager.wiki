@@ -71,6 +71,7 @@ Menu commands
 		* Edit to load the selected [Virtual Album/Bookmark](Bookmarks)-file into a text editor
 		* Rename to change the name of the selected [Virtual Album/Bookmark](Bookmarks)-file
 		* Delete to delete the selected [Virtual Album/Bookmark](Bookmarks)-file
+* menu command **details** : show the sql that belongs to current filter plus the number of matching photos. 
 
 See also
 

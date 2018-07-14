@@ -4,7 +4,7 @@ Tags as a powerful tool to find and group photos in a [gallery view](https://git
 Example: Show all photos 
 of *peter* at a *harbour* at *night*. 
 
-*peter*, *harbour", *night* (and other words you choose) are tags that 
+*peter*, *harbour*, *night* (and other words you choose) are tags that 
 can be attached to photos.
 
 Keywords, Categories, Searchterms, Descriptionelements or Virtual-Albums are synonyms for Tags.
@@ -12,8 +12,8 @@ Keywords, Categories, Searchterms, Descriptionelements or Virtual-Albums are syn
 The Tag Dialog is used in these Scenarios:
 
 * [Usage](Tags#Usage): How to use/find/mark/add/delete Tagnames
-* [Find/Filter](Tags#Filter): Example: I want to see photos of *peter* at a *harbour" at *night*
-* [Edit Photo](Tags#Photo): Example: In Selected Photos add tags *peter*, *harbour", *night* and remove tag "winter"
+* [Find/Filter](Tags#Filter): Example: I want to see photos of *peter* at a *harbour* at *night*
+* [Edit Photo](Tags#Photo): Example: In Selected Photos add tags *peter*, *harbour*, *night* and remove tag "winter"
 
 ## <a name='Usage'>Usage: How to use/find/mark/add/delete Tagnames</a>
 
@@ -72,7 +72,7 @@ In Filtermode the checkmarks in the tag list have this meaning
 
 * Images must contain **all** tags that are marked with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_add.png).
 * Images must **not** contain any tags marked with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_remove.png)
-	* Example: if you mark the tags *peter*, *harbour", *night* with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_add.png) and the tag "winter" with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_remove.png) then you will get all pictures of *peter* at a *harbour" at *night* that are not related to "winter". 
+	* Example: if you mark the tags *peter*, *harbour*, *night* with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_add.png) and the tag "winter" with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_remove.png) then you will get all pictures of *peter* at a *harbour* at *night* that are not related to "winter". 
 * Tags bookmarked with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_bookmark.png) will not be removed by the search filter
 
 
