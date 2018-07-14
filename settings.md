@@ -52,6 +52,7 @@ You can reach the [Settings View](settings) via the **settings** menu of
 		* **Set Geo History File**: The file where the geo-pick history ist stored.
 
 <a name='Diagnostics'/>		
+
 ## Diagnostics
 
 The Diagnostics group defines settings to support finding errors.
