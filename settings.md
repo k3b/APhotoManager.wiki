@@ -9,7 +9,7 @@ You can reach the [Settings View](settings) via the **settings** menu of
 
 "A Photo Manager" has these settings
 
-##settings
+## Settings
 
 * **Language**: Allows to set gui language. Default is (device language).
 * **Translate**: Starts the [Stringlate app](https://github.com/LonamiWebs/Stringlate/) to translate "A Photo Manager" to other languages. Option to automatically install Stringlate from [F-Droid app store](https://f-droid.org) if not found.
@@ -52,7 +52,7 @@ You can reach the [Settings View](settings) via the **settings** menu of
 		* **Set Geo History File**: The file where the geo-pick history ist stored.
 
 <a name='Diagnostics'/>		
-##Diagnostics
+## Diagnostics
 
 The Diagnostics group defines settings to support finding errors.
 
