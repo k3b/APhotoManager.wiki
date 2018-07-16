@@ -51,7 +51,8 @@ You can reach the [Settings View](settings) via the **settings** menu of
 		* **Set Geo History Max**: The maximum number of items of the geo-pick history
 		* **Set Geo History File**: The file where the geo-pick history ist stored.
 
-<a name='Diagnostics'/>		
+<a name='Diagnostics'/>	
+	
 ## Diagnostics
 
 The Diagnostics group defines settings to support finding errors.
@@ -61,7 +62,7 @@ When "A Photo Manager" crashes the content of the logcat is saved to a file for 
 
 There are these diagnostics settings:
 
-* **Error Log Folder**: Defines the filesystem's directory where logcat infos or crash reports are written to.
+* <a name='logfolder'>**Error Log Folder**</a>: Defines the filesystem's directory where logcat infos or crash reports are written to.
 * **LogCat SQL**: If enabled: Write Database activity to logcat.
 * **LogCat Grid/Listview**: If enabled: Writes infos about "Grid View Items" of Gallery and other lists to logcat.
 * **LogCat Memory Consumption**: If enabled: Writes infos about Memory Consumption to logcat.
