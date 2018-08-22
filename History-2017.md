@@ -250,7 +250,7 @@ see also https://github.com/k3b/APhotoManager/milestone/10
 ## [v0.4.1.150911](https://github.com/k3b/APhotoManager/issues?q=milestone%3Av0.4.1) available in [F-Droid app store](https://f-droid.org) since 2015-09-12
 
 * [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) :
-	* [Selection](https://github.com/k3b/APhotoManager/wiki/Gallery-View#Multiselection): add/remove [all visible](https://github.com/k3b/APhotoManager/wiki/Gallery-View#CurrentSet)
+	* [Selection](https://github.com/k3b/APhotoManager/wiki/Gallery-View#Multiselection): add/remove [all visible](https://github.com/k3b/APhotoManager/wiki/filterconcept)
 	* [#4 set geo: modify photo-s gps-location using a map view](https://github.com/k3b/APhotoManager/issues/4)
 * [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View) : 
 	* [#2 Share/Edit](https://github.com/k3b/APhotoManager/issues/2)/Rename/Delete/Copy/Move

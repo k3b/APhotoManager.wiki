@@ -4,6 +4,7 @@ English:
 * [Download](https://github.com/k3b/APhotoManager/wiki/Download)
 * [Walk Through: Gallery, Filter, Map, Folder picker](example-geosearch)
 * [Overview](https://github.com/k3b/APhotoManager/wiki/features)
+* [How to search/find/filter Photos](filterconcept)
 * [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View)
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
 * [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)

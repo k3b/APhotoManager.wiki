@@ -65,7 +65,7 @@ at the end of an edit field you get a popup where you can select one of the 10 p
 			
 Menu commands
 
-* If you press the "Save Virtual Album/Bookmark as ..." menu you will be asked for the name of a [Virtual Album/Bookmark](Bookmarks) file where the [Current criteria](Gallery-View#CurrentSet) will be saved to.
+* If you press the "Save Virtual Album/Bookmark as ..." menu you will be asked for the name of a [Virtual Album/Bookmark](Bookmarks) file where the [Current criteria](filterconcept) will be saved to.
 * If you press the "Load Virtual Album/Bookmark from ..." menu  you can choose which [Virtual Album/Bookmark](Bookmarks) file should be loaded into the filter fields.
 	* If you long-press on a [Virtual Album/Bookmark](Bookmarks)-file you get a contextmenu
 		* Edit to load the selected [Virtual Album/Bookmark](Bookmarks)-file into a text editor

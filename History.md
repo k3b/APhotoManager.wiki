@@ -11,26 +11,33 @@ See also [older History before 2018](History-2017)
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted 4 days ago
 	
-## (38) work in progress	
+## (39) work in progress	
 	
+## done will be available in next release (39)
+
+## 0.7.0.180823 (38)
+
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [#117](https://github.com/k3b/APhotoManager/issues/117) New Logo/Icons for APhotoManager by Md Nazmul Hasan. 
-		* Betta with icons available [here](https://github.com/k3b/APhotoManager/releases/tag/Betta117.1-0.7.0).
 	* [#115](https://github.com/k3b/APhotoManager/issues/115) 
 		* [Virtual Albums](Bookmarks) in [Directory Tree](https://github.com/k3b/APhotoManager/wiki/Folder-Picker) (Improved [Bookmarks](Bookmarks))
 		* ".album" files: edit with [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View); open with [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) and [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/Geographic-Map). 
-
-## done will be available in next release (38)
-
-* Fixed bug in [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/Geographic-Map) introduced in version 0.6.4: Zoombar and Zoom-to-fit now works with zoomfactor > 19. 
-* [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
-	* [#113](https://github.com/k3b/APhotoManager/issues/113) Added search bar in [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) to fast find photos by text contained in tag, title, description, path.
-	* [#113](https://github.com/k3b/APhotoManager/issues/113) In [Filter-View in field "Find"](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View#Find-Field) allow to search for subexpressions seperated by " " 
-		* Example if you enter Find="crete friday" you may find a photo that has tag="crete" and description="We arrived friday evening" (which contains "friday). "crete" and "friday" are sub-expressions seperated by " ".
-	* In Gallery-View: Added gobal menu "Filter by Date".
-	* date picker with optional additional hirarchy level "decade" (10 years). 
-		* Example "2000*" means between 2000..2009, "2010*" means between 2010..2019, ....
+	* [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/Geographic-Map) 
+		* added optional path/date/tag-filter (phone: menu; tablet: toolbar)
+		* Fixed bug: (introduced in version 0.6.4:) Zoombar and Zoom-to-fit now works with zoomfactor > 19. 
+		* Fixed bug: now correctly zooms to initial position: when used as show-in-map or gpx-file-viewer or as external geo- or area-picker.
+	* [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View)
+		* [#113](https://github.com/k3b/APhotoManager/issues/113) Added search bar to fast find photos by text contained in tag, title, description, path.
+		* In Gallery-View: Added gobal menu "Filter by Date".
+	* [Filter-View](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View#Find-Field)
+		* [#113](https://github.com/k3b/APhotoManager/issues/113) In [field "Find"](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View#Find-Field) allow to search for subexpressions seperated by " " 
+			* Example if you enter Find="crete friday" you may find a photo that has tag="crete" and description="We arrived friday evening" (which contains "friday). "crete" and "friday" are sub-expressions seperated by " ".
+	* date picker:
+		* optional additional hirarchy level "decade" (10 years). 
+			* Example "2000*" means between 2000..2009, "2010*" means between 2010..2019, ....
 	* [#118](https://github.com/k3b/APhotoManager/issues/118)  Fix: Open image via filemanager with app specific content urls (i.e. OI File Manager)		
+	* [#21 Translation Updates](https://github.com/k3b/APhotoManager/issues/21): ar,de,en,es,fr,it,ja,ru,tr,zh-CN.  (7 = 100%, 5 > 90%, 5 < 65%)
+	
 ## [0.6.4.180321 (37)](https://github.com/k3b/APhotoManager/releases/tag/v0.6.4.180321) More Autoprocessing, Folder Remame, Lib Update, Hotfix for v0.6.4.180314 (36)
 
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
