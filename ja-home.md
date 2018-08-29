@@ -1,10 +1,5 @@
 <h1>A Photo Manager </h1>
 と 'A Photo Map'  'AndroFotoFinder' に '写真地図' <br/>
-
-* <img src="https://img.shields.io/github/release/k3b/APhotoManager.svg?maxAge=3600" />
-* [<img src="uptodown.png" alt="available on upToDown store" height="82" width="324">](https://a-photo-manager.jp.uptodown.com/android) [<img src="fdroid.png" alt="available on F-Droid app store" height="82" width="324">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
-* [<img src="https://img.shields.io/github/license/k3b/APhotoManager.svg"></img>](https://github.com/k3b/APhotoManager/blob/master/LICENSE)
-
 App and internet homepage available in these languages:<ul>
 		<li>ar,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;

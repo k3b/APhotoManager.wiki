@@ -6,10 +6,7 @@
   <!-- this (without the links) will also become translation 'full_description.txt' in fdroid and part of github-wiki -->
   Особливості:
   <ul>
-    <li>Швидко 
-    <a href='https://github.com/k3b/APhotoManager/wiki/Filter-View'>пошук фотографій</a> by 
-    <a href='https://github.com/k3b/APhotoManager/wiki/Tags'>теги(ключові слова)</a>, 
-    <a href='https://github.com/k3b/APhotoManager/wiki/Folder-Picker'>(під-)папку</a>, date, 
+    <li>Швидко <a href='https://github.com/k3b/APhotoManager/wiki/Filter-View'>пошук фотографій</a> by <a href='https://github.com/k3b/APhotoManager/wiki/Tags'>теги(ключові слова)</a>, <a href='https://github.com/k3b/APhotoManager/wiki/Folder-Picker'>(під-)папку</a>, date, 
     <a href='https://github.com/k3b/APhotoManager/wiki/geographic-map'>географічна карта</a>, title, rating,
     ...</li>
     <li>Показати результат у 
