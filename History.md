@@ -11,9 +11,15 @@ See also [older History before 2018](History-2017)
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted 4 days ago
 	
-## (39) work in progress	
-	
+## (40) work in progress	
+
 ## done will be available in next release (39)
+
+## 0.7.1.180830 (39)
+
+* [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
+	* [#127](https://github.com/k3b/APhotoManager/issues/127) : v0.7.0 show in new gallery/show photos/show in map does not work any more
+	* [#21 Translation Updates](https://github.com/k3b/APhotoManager/issues/21): ru,uk.  (8 = 100%, 5 > 90%, 5 < 65%)
 
 ## 0.7.0.180823 (38)
 

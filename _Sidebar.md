@@ -27,6 +27,7 @@ English:
 
 Other languages:
 
+* [ar arabic العربية](https://github.com/k3b/APhotoManager/wiki/ar-home)
 * [de german Deutsch](https://github.com/k3b/APhotoManager/wiki/de-home)
 * [es spanish Espanol](https://github.com/k3b/APhotoManager/wiki/es-home)
 * [fr french Français](https://github.com/k3b/APhotoManager/wiki/fr-home)
@@ -38,5 +39,7 @@ Other languages:
     * [Filtru de Vizualizare](https://github.com/k3b/APhotoManager/wiki/ro-Filter-View)
     * [Marcaje](https://github.com/k3b/APhotoManager/wiki/ro-Bookmarks)
 * [tr Turkish Türk](https://github.com/k3b/APhotoManager/wiki/tr-home)
+* [uk ukrainian Українська](https://github.com/k3b/APhotoManager/wiki/uk-home)
 * [zh-CN Chinese traditional 繁体中文](https://github.com/k3b/APhotoManager/wiki/zh-CN-home)
 * [zh-TW Chinese simplified  简体中文](https://github.com/k3b/APhotoManager/wiki/zh-TW-home)
+
