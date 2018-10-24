@@ -9,11 +9,19 @@ See also [older History before 2018](History-2017)
 	* todo #92: Exif-Edit: Set Tags via "Select from photo with tags"
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
-	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted 4 days ago
+	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted
 	
-## (40) work in progress	
+## (41) work in progress	
 
-## done will be available in next release (39)
+## done will be available in next release (41)
+
+## 0.7.2.181027 (40)
+
+* [#129](https://github.com/k3b/APhotoManager/issues/129): some images where shown with wrong orientation
+* Fixed: Could not start media scanner from gallery menu
+
+* [#128](https://github.com/k3b/APhotoManager/issues/128): Folderpicker: animated pathbar makes it discoverable. stop animation once the pathbar is touched
+* updated russian translations.
 
 ## 0.7.1.180830 (39)
 
