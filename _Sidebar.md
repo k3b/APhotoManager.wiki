@@ -27,19 +27,19 @@ English:
 
 Other languages:
 
-* [ar arabic العربية](https://github.com/k3b/APhotoManager/wiki/ar-home)
-* [de german Deutsch](https://github.com/k3b/APhotoManager/wiki/de-home)
-* [es spanish Espanol](https://github.com/k3b/APhotoManager/wiki/es-home)
-* [fr french Français](https://github.com/k3b/APhotoManager/wiki/fr-home)
+* [ar Arabic العربية](https://github.com/k3b/APhotoManager/wiki/ar-home)
+* [de German Deutsch](https://github.com/k3b/APhotoManager/wiki/de-home)
+* [es Spanish Espanol](https://github.com/k3b/APhotoManager/wiki/es-home)
+* [fr French Français](https://github.com/k3b/APhotoManager/wiki/fr-home)
 * [id Indonesian Indonesia](https://github.com/k3b/APhotoManager/wiki/id-home)
-* [it italian Italianio](https://github.com/k3b/APhotoManager/wiki/it-home)
-* [ja japanese 日本人](https://github.com/k3b/APhotoManager/wiki/ja-home)
-* [ro romanian Român](https://github.com/k3b/APhotoManager/wiki/ro-Home)
+* [it Italian Italianio](https://github.com/k3b/APhotoManager/wiki/it-home)
+* [ja Japanese 日本人](https://github.com/k3b/APhotoManager/wiki/ja-home)
+* [ro Romanian Român](https://github.com/k3b/APhotoManager/wiki/ro-Home)
     * [Caracteristici](https://github.com/k3b/APhotoManager/wiki/ro-features)
     * [Filtru de Vizualizare](https://github.com/k3b/APhotoManager/wiki/ro-Filter-View)
     * [Marcaje](https://github.com/k3b/APhotoManager/wiki/ro-Bookmarks)
 * [tr Turkish Türk](https://github.com/k3b/APhotoManager/wiki/tr-home)
-* [uk ukrainian Українська](https://github.com/k3b/APhotoManager/wiki/uk-home)
+* [uk Ukrainian Українська](https://github.com/k3b/APhotoManager/wiki/uk-home)
 * [zh-CN Chinese traditional 繁体中文](https://github.com/k3b/APhotoManager/wiki/zh-CN-home)
 * [zh-TW Chinese simplified  简体中文](https://github.com/k3b/APhotoManager/wiki/zh-TW-home)
 
