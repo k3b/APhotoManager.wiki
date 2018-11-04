@@ -8,16 +8,6 @@ Photomanagement for new photos usually means
 The android app ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) can do these in one 
 step through autoprocessing if you define rulefiles per target folder.
 
-See also:
-
-* [edit metadata](https://github.com/k3b/APhotoManager/wiki/Exif-Edit)
-* [find photos](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) 
-* [define Virtual ALbums](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
-* [autoprocessing](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing)
-* [supported meta data (exif,xmp,iptc)](supported meta data (exif,xmp,iptc))
-* [pc android meta sync](https://github.com/k3b/APhotoManager/wiki/sync)
-* [Example: Take photos on android, autoprocessing (rename and add exif while move), transfer to pc](https://github.com/k3b/APhotoManager/wiki/cameraworkflow) 
-
 ---
 
 ## Folder based [autoprocessing](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing) for copy/move photo(s)
@@ -56,6 +46,8 @@ The Photo Autoprocessing editor contain 3 areas
 
 Note: If you create a new ".apm" (Auto ProcessingRule-) File while you have selected one or more photo files the meta data of the .apm file
 is prepopulated from the selected  photos
+
+Note: If you long press on the exif picker button "..." the auto-apply-exif-info is updated from the selected photos. (since 0.7.3 [#132](https://github.com/k3b/APhotoManager/issues/132))
 
 ### The example context information
 
@@ -121,6 +113,15 @@ If you press the [...] button behind "exif" you can [edit the exif](Exif-Edit).
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_undo.png) or "Delete/Clear Filter" sets all to empty which means "no autoprocessing".
 
 
-See also 
-	* [#93](https://github.com/k3b/APhotoManager/issues/93) implementation details.
+See also:
+
+* [edit metadata](https://github.com/k3b/APhotoManager/wiki/Exif-Edit)
+* [find photos](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) 
+* [define Virtual ALbums](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
+* [autoprocessing](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing)
+* [supported meta data (exif,xmp,iptc)](supported meta data (exif,xmp,iptc))
+* [pc android meta sync](https://github.com/k3b/APhotoManager/wiki/sync)
+* [Example: Take photos on android, autoprocessing (rename and add exif while move), transfer to pc](https://github.com/k3b/APhotoManager/wiki/cameraworkflow) 
+* [#93](https://github.com/k3b/APhotoManager/issues/93) and [#132](https://github.com/k3b/APhotoManager/issues/132) implementation details.
+
 
