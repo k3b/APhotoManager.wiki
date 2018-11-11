@@ -15,6 +15,7 @@ See also [older History before 2018](History-2017)
 
 ## done will be available in next release (41)
 
+* [#133](https://github.com/k3b/APhotoManager/issues/133): Additional [filtercriteria](https://github.com/k3b/APhotoManager/wiki/Filter-View) date-last-modified from ... to
 * [#132](https://github.com/k3b/APhotoManager/issues/132) Long press on Exif-Picker butten in [Autoprocessing-Editor](https://github.com/k3b/APhotoManager/wiki/AutoProcessing): get lat/lon/description/tags from selected photos
 
 ## 0.7.2.181027 (40)

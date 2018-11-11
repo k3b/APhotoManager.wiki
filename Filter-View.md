@@ -53,6 +53,7 @@ Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/Ap
 		* you can pick a geo area through the [Geographic-Map](example-geosearch) with the "..." button. 
 		* you can enter a start and/or a end valus in decimal degrees format.
 		* negative values indicate latitude south or longitude "west".
+* **Last Modified** when the photo was last modified (i.e. exif data was changed)  
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) or "Ok" button takes the current filter and updates the caller:
   * [Gallery-View](Gallery-View): to update which photos are visible.
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_cancel.png) or "Cancel" button or the back button closes the picker without affecting [Gallery-View](Gallery-View).
