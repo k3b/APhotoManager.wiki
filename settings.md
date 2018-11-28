@@ -51,13 +51,7 @@ You can reach the [Settings View](settings) via the **settings** menu of
 		* **Set Geo History Max**: The maximum number of items of the geo-pick history
 		* **Set Geo History File**: The file where the geo-pick history ist stored.
 
-<<<<<<< HEAD
 <a name='Diagnostics'/>	
-	
-=======
-<a name='Diagnostics'/>		
-
->>>>>>> 18316282a57f9f8761093e3e5b415f21bc305d12
 ## Diagnostics
 
 The Diagnostics group defines settings to support finding errors.

@@ -24,6 +24,7 @@ English:
   * [geotag-multible-photos](https://github.com/k3b/APhotoManager/wiki/Howto-geotag-multible-photos)
   * [Workflow: Camera + move + rename + exif(tag, geo) to pc](https://github.com/k3b/APhotoManager/wiki/cameraworkflow) 
   * [pc android meta sync](https://github.com/k3b/APhotoManager/wiki/sync)
+  * Remote Problem Analysis [Create a Logfile](https://github.com/k3b/APhotoManager/wiki/Problem-Reporting-Logfile-Howto)
 
 Other languages:
 

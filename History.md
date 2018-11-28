@@ -2,7 +2,6 @@
 
 See also [older History before 2018](History-2017)
 
-
 ## backlog/some future version ? (not implemented yet)
 
 * [Subproject Metadata](https://github.com/k3b/APhotoManager/projects/1)
@@ -12,6 +11,27 @@ See also [older History before 2018](History-2017)
 	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted
 	
 ## (41) work in progress	
+
+
+* #108 Zip-file export/backup (selected) photos to Zip-file
+	* concept
+		* where zip (folder + file)
+		* which lastModifiedSince + filter 
+		* what xmp/jpg + .apm + csv
+			
+	* ".apmZipConfig" file containing similar to ".apm" file
+		* lastModifiedSince [startdate for backup] 
+		* lastStartDate [previous execution date will become new lastModifiedSince]
+		* current album filter filter
+		* zip output dir
+		* zip file name from rule with datePattern+text+numberPattern
+		* files relative to directory
+		* zip-options: jpg/jpg+xmp/xmp-only/changelog-only/...?...		
+	* Zip-Export
+		* chooser with names of *.apmZipConfig files of one dir
+			* new/edit/delete
+		* full/incremental (based on previous lastStartDate = new last-modified-since)
+
 
 ## done will be available in next release (41)
 
