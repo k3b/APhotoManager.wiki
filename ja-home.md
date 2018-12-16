@@ -7,7 +7,7 @@ App and internet homepage available in these languages:<ul>
 <a href="https://github.com/k3b/APhotoManager/wiki/id-home">id</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr</a>,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;
-nl,&nbsp;
+<a href="https://github.com/k3b/APhotoManager/wiki/nl-Home">nl</a>,&nbsp;
 pl,&nbsp;
 <a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru&nbsp;
   <a href="https://github.com/k3b/APhotoManager/wiki/tr-home">tr</a>
