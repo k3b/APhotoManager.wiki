@@ -17,9 +17,12 @@ This page describes how you can use your android device to geotag local photos (
     * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/Gallery-MultiSelection.png)
 * use the "set geo" menu to start tagging
     * select "pick from map" if you want to pick the geo-location from a map
+      * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/SelectArea.png)
     * select "pick from photo" if you want to pick the geo-location from a photo that has  geo-location
-    * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/SelectArea.png)
-	
+	* select "GPS (Location Share)" if you want to use your current gps location. 
+	  * Note: You have to install the app [Location Share version 1.3.2 (or newer)](https://f-droid.org/de/packages/ca.cmetcalfe.locationshare/) to make this work.
+	* select "Pick geo from Adress" if you want to translate city/streename to geo via online-openstreetmap-query. 
+	  * Note: You have to install the app [Acastus Photon version 1.15 (or newer)](https://f-droid.org/de/packages/name.gdr.acastus_photon/) to make this work.
 	
 See also
 
