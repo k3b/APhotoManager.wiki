@@ -178,7 +178,7 @@ Purpose: show only images that
 
 <pre>
 WHERE 
-	# NOTE: there are no "AND-a between the colum-definitions.
+	# NOTE: there are no "AND-s" between the colum-definitions.
 	latitude >= ?
 	latitude &lt; ?
 	longitude >= ?

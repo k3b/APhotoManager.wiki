@@ -30,7 +30,7 @@ Note: A complete, up to date list can be found in [IMetaApi.java](https://github
 
 Note: In [Image-View](https://github.com/k3b/AndroFotoFinder/wiki/Image-View) menu command **details** you can see the image meta data (Exif, IPTC, XMP, ICC)
 
-Note: In [Exif-Edit](Exif-Edit) to edit the meta data of one or more photos.
+Note: Use [Exif-Edit](Exif-Edit) to edit the meta data of one or more photos.
 
 ## <a name='standards'>Exif, xmp and iptc:</a> 
 

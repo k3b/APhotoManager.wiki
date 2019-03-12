@@ -39,12 +39,12 @@ You can reach the [Settings View](settings) via the **settings** menu of
 	* **<a name='xmptype'>Long xmp sidecar file name</a>** [#84](https://github.com/k3b/APhotoManager/issues/84) (since 0.6.1. Oder versions only support short format "file.xmp")
 		* [_] not checked means use short format "file.xmp"
 			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.xmp 
-			* use this setting if you use the pc software [digikam](https://jphototagger.org/) to mange your photos
+			* use this setting if you do **not** use the pc software [digikam](https://jphototagger.org/) to mange your photos
 		* [X] checked means use long format "file.jpg.xmp"
 			* the photo file /path/to/file.jpg will use the sidecar file /path/to/file.jpg.xmp 
 			* use this setting if you use the pc software [digikam](https://www.digikam.org/) to mange your photos
 		* this setting is important if you want to use xmp-sidecar-files with other apps
-	* **Rename PRIVATE ...jpg to ...jpg-p: when checked PRIVATE images get a properitary fileextension .jpg-p so other image apps do not see them.
+	* **Rename PRIVATE** ...jpg to ...jpg-p: when checked PRIVATE images get a properitary fileextension .jpg-p so other image apps do not see them.
 	* **Clear Multi-Selection after**: If checked [multi selection mode](Gallery-View#Multiselection) in [Gallery-View](Gallery-View) is canceled after a command from Actionbar or Menu
 	* History Settings for the **Set geo** command available in [Gallery-View](Gallery-View) and [Image-View](Image-View)
 		* The History shows last picked geo-s as additional **blue selection markers** in the picker
@@ -52,6 +52,7 @@ You can reach the [Settings View](settings) via the **settings** menu of
 		* **Set Geo History File**: The file where the geo-pick history ist stored.
 
 <a name='Diagnostics'/>	
+
 ## Diagnostics
 
 The Diagnostics group defines settings to support finding errors.
@@ -69,7 +70,7 @@ There are these diagnostics settings:
 * **LogCat jpg/xmp metadata**: If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat. (since 0.6.1)
 	* Note: if enabled meta data is re-read after write so this can slow down internal mediascanner.
 * **LogCat zip-file**: If enabled: Writes infos about reading/writing zip-file or backup to logcat. (since 0.7.1)
-* **LogCat libs**: If enabled: Writes infos about of 3rd paty libs to logcat.
+* **LogCat libs**: If enabled: Writes infos about 3rd paty libs to logcat.
 * **LogCat Misc.**: If enabled: Writes infos about other components to logcat.
 * **Clear LogCat** clears the current logcat of the app.
 * **Save LogCat to file** writes the current logcat to a file.

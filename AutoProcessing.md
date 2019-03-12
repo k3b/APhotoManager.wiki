@@ -80,8 +80,8 @@ Note: If you long press on the exif picker button "..." the auto-apply-exif-info
 	* ...
 	* 00001 (5 digit suffix with leading zero)
 	
-The first file (from 2007-08-03) will get the name "0708Kreta-Hotel001.jpg", the next "0708Kreta-Hotel001.jpg" 
-if that filename does not exist in the destination folder yet.
+The first file (from 2007-08-03) will get the name "0708Kreta-Hotel001.jpg" 
+if that filename does not exist in the destination folder yet. The next "0708Kreta-Hotel002.jpg", then "...003.jpg"
 
 Note: If the source file name already contain the middle part "Kreta-Hotel"
 it will not be renamed. Example "Kreta-Hotel-panorama.jpg" will not be renamed.
