@@ -28,18 +28,16 @@ In the [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker) 
 
 ----
 
-**Note:** the following infos are for "A Photo Manager" Version up to "0.6.4". Once #115 ("Virtual Albums in Directory Tree) is implemented this will propably change.
-
 Virtual Albums / [Filter-Bookmarks](Bookmarks)
 
 * are used to store parameters for a [Filter-View](Filter-View)
 * are used to define the complete content of a [Gallery-View](Gallery-View)
-* are stored as [.query files](intentapi#sql) in folder /storage/sdcard0/databases/sql/ 
-	* Note: You can change this folder through **Report Folder** in the [Settings View](settings).
-* are created in [Filter-View](Filter-View) via menu "Save bookmark as ..."
-* are loaded into [Filter-View](Filter-View) via menu "Load bookmark from ..."
-* are loaded into [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) via menu "Load bookmark from ..."
+* can be stored in any folder as [.album files](intentapi#sql). 
+* can be used in the same way as physical albums/folder: 
+	* in the folder picker they are displayed as **"- {filename}"** 
+	* if you pick a virtual album the gallery loades the filter with the content of the file
+* are created in [Filter-View](Filter-View) via menu "Save album as ..."
+* are loaded into [Filter-View](Filter-View) via the folder picker
 
 ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/Filter.png)
 
-With #115 "Virtual Albums" can be stored in any folder and are displayed in the folder picker with a special symbol.
