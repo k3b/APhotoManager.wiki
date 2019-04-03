@@ -21,7 +21,7 @@ You can reach the [Image-View](Image-View) via
 	* The **set geo** menu allows you to change the photos geo location (latitude/longitude).
 	  * The previous geo-picks for "Set Geo" are shown as blue markers if you select the geo from a map.
 	  * Note: You can change size and filename of the previous geo-picks-history through **Set Geo History XXX** in the [Settings View](settings).
-* menu command **details** : show extended image info (Exif, IPTC, XMP, ICC). See also [Metadata](https://github.com/k3b/AndroFotoFinder/wiki/Metadata)
+* menu command **details** : show extended image properties (Exif, IPTC, XMP, ICC). See also [photo properties(exif)](https://github.com/k3b/AndroFotoFinder/wiki/Metadata)
 * menu command **slideshow** : automatic showing next image every 1.5 seconds. Tuching the image stops the slideshow
 	* Note: You can change the slide time through **Slide Show Intervall in millisecs** in the [Settings View](settings).
 * menu command **slideshow** : **[Open in Filemanager](https://github.com/k3b/APhotoManager/issues/99)**: open this directory in a filemanager app.

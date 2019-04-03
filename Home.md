@@ -5,7 +5,7 @@ Enhanced, privacy aware Android **[Gallery App](https://github.com/k3b/APhotoMan
 Highlights:
 * [geotagging with map](https://github.com/k3b/APhotoManager/wiki/example-geosearch), 
 * [Virtual Albums](https://github.com/k3b/APhotoManager/wiki/Bookmarks) filesystem-folder indepenant,
-* management:  on-move automatically [rename photo-files](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing) and/or [add metadata](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing),
+* management:  on-move automatically [rename photo-files](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing) and/or [add photo properties(exif)](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing),
 * find, sort, view, copy, delete, set gps exif data, set [tags(keywords)](https://github.com/k3b/APhotoManager/wiki/Tags), send, ... .
 * available in [many languages](https://github.com/k3b/APhotoManager/issues/21)
 
@@ -42,7 +42,7 @@ Privacy:
 </li><li>Buildin file manager for photos: find, sort, view, copy, 
 		delete, send, ... .
 </li><li><a href="https://github.com/k3b/AndroFotoFinder/wiki/Exif-Edit">
-		Edit exif metadata</a>: date, title, description, 
+		Edit photo properties (exif metadata)</a>: date, title, description, 
 		<a href="https://github.com/k3b/APhotoManager/wiki/Tags">
 		tags(keywords)</a>, geo, rating, ....
 </li><li>Can handle big image collections (20000+ images in 1000+ folders).

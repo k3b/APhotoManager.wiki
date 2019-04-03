@@ -1,10 +1,10 @@
 You can use ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) as a [android gallery app](https://github.com/k3b/APhotoManager/wiki/Gallery-View) 
-that supports editing of photo metadata (exif, xmp, iptc).
+that supports editing of photo properties (exif, xmp, iptc).
 
-Usually you also have a pc (and other android-devices) where you may also update photo metadata.
+Usually you also have a pc (and other android-devices) where you may also update photo properties.
 
-This text describes how to keep photo meta data in sync: a photo workflow from 
-taking a photo on android to having a managed collection of photos with exif meta data 
+This text describes how to keep photo properties in sync: a photo workflow from 
+taking a photo on android to having a managed collection of photos with photo properties (exif meta data). 
 which is synchronized on pc and android.
 
 # camera-worflow
@@ -15,7 +15,7 @@ which is synchronized on pc and android.
   * example photo file in the camera specific folder: .../DCIM/camera/IMG_00018837.jpg
 * (2) In "A Photo Manager" select one or more images in the camera-specific-folder that should go into one target-folder and move them to a topic specific tranfer-sub-folder "to-pc".
   * example: Select all holiday photos that are related to your hotel and move them to .../DCIM/toPc/holidays/0709Kreta/Hotel/ folder
-  * If the destination folder contains a [ .apm AutoProcessing Rule File](https://github.com/k3b/APhotoManager/wiki/AutoProcessing) photo files will be automatically renamed and exif-metadata will be applied if neccessary.
+  * If the destination folder contains a [ .apm AutoProcessing Rule File](https://github.com/k3b/APhotoManager/wiki/AutoProcessing) photo files will be automatically renamed and photo properties (exif-metadata) will be applied if neccessary.
     * example: IMG_00018837.jpg will be renamed to 07KretaHotel023.jpg if there is a corresponding file renaming rule and there are already 07KretaHotel001.jpg .. 07KretaHotel022.jpg
     * example: 07KretaHotel023.jpg will automatically get geo coordinates (35.5070123, 23.96321) if the the photo does not have geo data yet and the rule file contains these defaults.
     * example: 07KretaHotel023.jpg will automatically get the tags(keywords) "Holiday, Hotel, Kreta" if the the photo does not have them yet and the rule file contains these defaults.

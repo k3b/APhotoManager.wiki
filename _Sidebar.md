@@ -8,7 +8,7 @@ English:
 * [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View)
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
 * [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
-* [Exif-Edit](Exif-Edit) of photo(s).
+* [edit photo properties (exif)](Exif-Edit) of photo(s).
 * [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
 * [Tags](https://github.com/k3b/APhotoManager/wiki/Tags)
 * [Virtual Albums/Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
@@ -17,13 +17,13 @@ English:
 * [Settings](https://github.com/k3b/APhotoManager/wiki/settings)
 * [History](https://github.com/k3b/APhotoManager/wiki/History)
 * Technical infos
-  * [supported meta data (exif,xmp,iptc)](https://github.com/k3b/APhotoManager/wiki/Metadata)
+  * [supported photo properties (exif,xmp,iptc)](https://github.com/k3b/APhotoManager/wiki/Metadata)
   * [Intent API](https://github.com/k3b/APhotoManager/wiki/intentapi) for other apps to use APhotoManager
 * Howtos
   * [Protect-mode (Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning): Limit photos a user can see
   * [geotag-multible-photos](https://github.com/k3b/APhotoManager/wiki/Howto-geotag-multible-photos)
   * [Workflow: Camera + move + rename + exif(tag, geo) to pc](https://github.com/k3b/APhotoManager/wiki/cameraworkflow) 
-  * [pc android meta sync](https://github.com/k3b/APhotoManager/wiki/sync)
+  * [pc android photo properties (exif) sync](https://github.com/k3b/APhotoManager/wiki/sync)
   * Remote Problem Analysis [Create a Logfile](https://github.com/k3b/APhotoManager/wiki/Problem-Reporting-Logfile-Howto)
 
 Other languages:

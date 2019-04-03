@@ -28,6 +28,6 @@ See also
 
 * [Example: how to search through a map](https://github.com/k3b/APhotoManager/wiki/example-geosearch)
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/Geographic-Map)
-* [Edit meta data](https://github.com/k3b/APhotoManager/wiki/Exif-Edit)
-* [Find through meta data](https://github.com/k3b/APhotoManager/wiki/Filter-View)
+* [Edit photo properties (exif)](https://github.com/k3b/APhotoManager/wiki/Exif-Edit)
+* [Find through photo properties (meta data)](https://github.com/k3b/APhotoManager/wiki/Filter-View)
 * [supported meta data (exif,xmp,iptc)](https://github.com/k3b/APhotoManager/wiki/Metadata)

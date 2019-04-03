@@ -1,28 +1,28 @@
-If you have images on your pc and on your android device you need some mechanism
-to keep images and their meta data (geo-latitude/longitude, tags, filepath/names) in sync.
+If you have photos on your pc and on your android device you need some mechanism
+to keep photos and their properties (geo-latitude/longitude, tags, filepath/names) in sync.
 
 This page describes technical details how this could be done 
 
 See also:
 
-* [edit metadata](https://github.com/k3b/APhotoManager/wiki/Exif-Edit)
+* [edit photo properties(exif)](https://github.com/k3b/APhotoManager/wiki/Exif-Edit)
 * [find photos](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) 
 * [define Virtual ALbums](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
 * [autoprocessing](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing)
-* [supported meta data (exif,xmp,iptc)](supported meta data (exif,xmp,iptc))
-* [pc android meta sync](https://github.com/k3b/APhotoManager/wiki/sync)
+* [supported photo properties (exif,xmp,iptc)](Metadata)
+* [pc android properties (exif) sync](https://github.com/k3b/APhotoManager/wiki/sync)
 * [Example: Take photos on android, autoprocessing (rename and add exif while move), transfer to pc](https://github.com/k3b/APhotoManager/wiki/cameraworkflow) 
 
 ---
 
 # Howto sync metadata changes of jpg photos between Android and PC 
 
-* [Technical background](#background): Imagefiles, Android-Mediadatabase and meta data
+* [Technical background](#background): Imagefiles, Android-Mediadatabase and photo properties (exif meta data)
 * [Copy from pc to android](#pc2android)
 * [Copy from android to pc](#android2pc)
 * [PC software](#pcsoftware) : IrfanView, ExifTool, apmXxxx.cmd, apmXxxx.args
 
-## <a name='background'>Technical background: Imagefiles, Android-Mediadatabase and meta data</a>
+## <a name='background'>Technical background: Imagefiles, Android-Mediadatabase and photo properties (exif meta data)</a>
 
 On android images are files with the extension ".jpg" that are usually stored somewhere below 
 the folders DCIM or PICTURES. The **Mediascanner** is an android service that automatically scans
@@ -37,7 +37,7 @@ The android stock mediascanner reads data from
 Since "A Poto Manager" uses the android stock MediaDatabase it can find/sort by path/photo-date/geo without any extra media scan. 
 All work was already done by android stock media scanner.
 
-jpg files can have additional meta data in the [jpg iptc segment](https://en.wikipedia.org/wiki/International_Press_Telecommunications_Council) 
+jpg files can have additional properties (meta data) in the [jpg iptc segment](https://en.wikipedia.org/wiki/International_Press_Telecommunications_Council) 
 which is not supported by android but by "A Poto Manager": tags(keywords), Image-Title, Image-Description, Image-Rating.
 
 ## <a name='pc2android'>Copy from pc to android</a>
@@ -47,7 +47,7 @@ which is not supported by android but by "A Poto Manager": tags(keywords), Image
 ### (a) <a name='copy'>Copy reduced images from pc to android</a>
 
 Because memory and display is limited on the android device i usually create a scaled down copy of the images on the pc to 1024 x xxx or xxx x 1024 using [irfanview batch processing](https://en.wikipedia.org/wiki/IrfanView) which can be downloaded [here](http://www.irfanview.com/).
-The reduced images contain all meta data. 
+The reduced images contain all Imagefiles with their properties (exif meta data). 
 
 If you do not need to transfer the iptc-meta-data (tags(keywords), Image-Title, Image-Description, Image-Rating) to android you are done. 
 
@@ -55,11 +55,14 @@ If you do not need to transfer the iptc-meta-data (tags(keywords), Image-Title, 
 
 ### (b) <a name='createXmp'>Create xmp files</a>
 
-<strike>Currently there is no library to read/write iptc-meta-data inside jpg files for android so i </strike>"A Poto Manager" can use [external sidecar files](https://en.wikipedia.org/wiki/Sidecar_file) to store the extended metadata in [xmp file format](https://en.wikipedia.org/wiki/Extensible_Metadata_Platform) <strike>instead</strike>. You can use the **apmJpg2xmp.cmd** batch to generate one xmp file per jpg file and copy these to android. You need to run "A Poto Manager"-s mediascanner to scan all jpg/xmp files which might take a long time if you need to (re)scan many files. See [apmXxxx.cmd](sync#cmd) below.
+<strike>Currently there is no library to read/write iptc-meta-data inside jpg files for android so i </strike>"A Poto Manager" can use 
+[external sidecar files](https://en.wikipedia.org/wiki/Sidecar_file) to store the extended metadata in [xmp file format](https://en.wikipedia.org/wiki/Extensible_Metadata_Platform). 
+<strike>instead</strike>. You can use the **apmJpg2xmp.cmd** batch to generate one xmp file per jpg file and copy these to android. You need to run "A Poto Manager"-s mediascanner 
+to scan all jpg/xmp files which might take a long time if you need to (re)scan many files. See [apmXxxx.cmd](sync#cmd) below.
 
 ### (c) <a name='createCsv'>Create csv file</a>
 
-You can add all extended metadata into one csv file that "A Poto Manager" can read. This processing is much faster than rescan. The "apm2Csv.cmd" batch can generate this csv file on a pc. 
+You can add all photo properties (extended metadata) into one csv file that "A Poto Manager" can read. This processing is much faster than rescan. The "apm2Csv.cmd" batch can generate this csv file on a pc. 
 
 * Execute apm2Csv.cmd in the pc images rootfolder.
   * Example: execute `apm2Csv.cmd` in folder C:\Users\MyUserName\Pictures\managedPhotos`
@@ -105,24 +108,24 @@ If someone wants to implemnt a syncadapter for [the pc photomanager digigam](htt
 
 ## <a name='pcsoftware'>PC software</a> : IrfanView, ExifTool, apmXxxx.cmd, apmXxxx.args
 
-If you want to sync meta data between pc and android you need some pc software that generates data to be transfered to android and to apply changes received from android.
+If you want to sync photo properties (meta data) between pc and android you need some pc software that generates data to be transfered to android and to apply changes received from android.
 
 ### <a name='Irfanview'>Irfanview</a>
 
-[Irfanview](https://en.wikipedia.or/wiki/IrfanView) is a tool that can downscale images through folder hirachies and preserves the meta data. It can be downloaded [here](http://www.irfanview.com/). My android images are a scaled down version with 1024 x Xxx or Xxx x 1024 resolution which
+[Irfanview](https://en.wikipedia.or/wiki/IrfanView) is a tool that can downscale images through folder hirachies and preserves the photo properties (exif meta data). It can be downloaded [here](http://www.irfanview.com/). My android images are a scaled down version with 1024 x Xxx or Xxx x 1024 resolution which
 
 * require much less space
 * are faster to display without the need to have memory consuming precalculated miniatur images in gallery view (thumbnails)
 
 ### <a name='cmd'>apmXxxx.cmd batches</a>
 
-I have created some pc batchfiles apmXxxx.cmd for MS Windows to process jpg meta data that can be downloaded from  https://github.com/k3b/APhotoManager/blob/master/fotolib2/src/test/resources/de/k3b/media/ .
+I have created some pc batchfiles apmXxxx.cmd for MS Windows to process jpg photo properties (meta data) that can be downloaded from  https://github.com/k3b/APhotoManager/blob/master/fotolib2/src/test/resources/de/k3b/media/ .
 
 These batches needs installed commandlinetool [ExifTool](https://en.wikipedia.org/wiki/ExifTool) which can be downloaded [here](http://owl.phy.queensu.ca/~phil/exiftool/)
 Copy the batches into the ExifTool install dir and make shure that this directory is included in the seach path.
 
 * apmXmp2Jpg.cmd 
-	* transfers meta data from one xmp sidecar file back to it-s jpg
+	* transfers photo properties (meta data) from one xmp sidecar file back to it-s jpg
 	* example: `apmXmp2Jpg.cmd path/to/file.jpg` adds content of path/to/file(.jpg).xmp to file.jpg
 	* apmXmp2jpg.args define how xmp meta data are mapped to jpg exif/iptc data
 		* must be copied to the same directory as apmXmp2Jpg.cmd

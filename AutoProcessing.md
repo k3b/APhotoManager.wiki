@@ -2,7 +2,7 @@ Photomanagement for new photos usually means
 
 * move related photos to a commonon folder/album with a meaningfull name
 * optional: rename photos from their standard name to a more meaningfull name
-* optional: add metadata (tags, geodata, title, description)
+* optional: add photo properties (exif) (tags, geodata, title, description)
 * optional: fix photo date
 
 The android app ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) can do these in one 
@@ -31,7 +31,7 @@ step through autoprocessing if you define rulefiles per target folder.
 For every Folder/Album you can define a ".apm" (Auto ProcessingRule-) File that defines
 
 * a pattern for photo-file-names
-* exif meta data that every photo should get.
+* photo properties (exif) that every photo should get.
 
 In the folder contextmenu (long tap on a (sub)folder in the **list** or a button in the **path bar**) there is the command [**Edit Photo Autoprocessing**](AutoProcessing) 
 to create or modify the ".apm"-AutoProcessingRule-File for this folder.
@@ -44,7 +44,7 @@ The Photo Autoprocessing editor contain 3 areas
 * a filename pattern
 * exif data.
 
-Note: If you create a new ".apm" (Auto ProcessingRule-) File while you have selected one or more photo files the meta data of the .apm file
+Note: If you create a new ".apm" (Auto ProcessingRule-) File while you have selected one or more photo files the photo properties (exif) of the .apm file
 is prepopulated from the selected  photos
 
 Note: If you long press on the exif picker button "..." the auto-apply-exif-info is updated from the selected photos. (since 0.7.3 [#132](https://github.com/k3b/APhotoManager/issues/132))
@@ -98,13 +98,13 @@ you get the "**filename pattern menu**"
   * **Kreta-Hotel** is the current output parentfolder and folder without digits (.../0708Kreta/Hotel)
   * "001" is last used number pattern
 
-### Exif part
-The exif part contains a summary of the exif meta data that every photo will receive.
+### photo properties (exif) part
+The photo properties (exif) part contains a summary of the properties that every photo will receive.
 
 Note: Existing exif-data in jpg files will not be overwritten. 
 Example if a jpg already has exif-gps the exif-gps from the autoprocessing will not be applied.
 
-If you press the [...] button behind "exif" you can [edit the exif](Exif-Edit).
+If you press the [...] button behind "exif" you can [edit the properties (exif)](Exif-Edit).
 
 ![](apm/5-apmEditExif.png)
 
@@ -115,12 +115,12 @@ If you press the [...] button behind "exif" you can [edit the exif](Exif-Edit).
 
 See also:
 
-* [edit metadata](https://github.com/k3b/APhotoManager/wiki/Exif-Edit)
+* [edit photo properties (exif)](https://github.com/k3b/APhotoManager/wiki/Exif-Edit)
 * [find photos](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) 
 * [define Virtual ALbums](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
 * [autoprocessing](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing)
-* [supported meta data (exif,xmp,iptc)](supported meta data (exif,xmp,iptc))
-* [pc android meta sync](https://github.com/k3b/APhotoManager/wiki/sync)
+* [supported photo properties (exif,xmp,iptc)](Metadata)
+* [pc android photo properties (exif) sync](https://github.com/k3b/APhotoManager/wiki/sync)
 * [Example: Take photos on android, autoprocessing (rename and add exif while move), transfer to pc](https://github.com/k3b/APhotoManager/wiki/cameraworkflow) 
 * [#93](https://github.com/k3b/APhotoManager/issues/93) and [#132](https://github.com/k3b/APhotoManager/issues/132) implementation details.
 

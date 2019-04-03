@@ -1,6 +1,6 @@
 ## [Search/Filtering/Current Visible Photos](filterconcept)
 
-Image files have [(file-, exif-, xmp-, iptc-) metadata](https://github.com/k3b/APhotoManager/wiki/Metadata) that ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki)
+Image files have [poperties (file-, exif-, xmp-, iptc- metadata)](https://github.com/k3b/APhotoManager/wiki/Metadata) that ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki)
 can [Edit](Exif-Edit) and that can be used to [Search/Find/Filter Photos](filterconcept). This page describes the basics of _filtering_ .
 
 Both [Gallery-View](Gallery-View) and [Geographic-Map](Geographic-Map) show only 
@@ -22,7 +22,7 @@ Basefilter Example:
 
 Additionally to basefilter a Photos can be filtered (or serached or found) by one of these
 
-* Searchbar : **Any Text** that is contained in eigther folder-path, filename or metadata (tags, title, description) (the ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) symbol opens the searchbar) **New in version 0.7.0**
+* Searchbar : **Any Text** that is contained in eigther folder-path, filename, tags, title, description (the ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) symbol opens the searchbar) **New in version 0.7.0**
 * Folder-Picker: **Path** (aka "filesystem folder" or "album" or **Virtual Album**) ( "![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png)" or menu "Folder Filter")
 * Geo-Picker: **Geo Area** ( ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) or menu item "Map Area Filter")
 * Date-Picker: **Date range** when the photo was taken ( ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_date.png) or menu "Date Filter") **New in version 0.7.0**

@@ -12,7 +12,7 @@ You can reach the [Geographic-Map](Geographic-Map) via
 
 * the "map filter symbol" (or menu "Map Area Filter") in the [Gallery-View](Gallery-View)
 * menu "Show in map" in the [Gallery-View](Gallery-View) or  [Image-View](Image-View)
-* the "location picker" "..." in [Filter-View](Filter-View), [Exif Editor](Exif-Edit) and [Gallery-View-s toolbar/menu](Gallery-View) .
+* the "location picker" "..." in [Filter-View](Filter-View), [edit photo properties (exif)](Exif-Edit) and [Gallery-View-s toolbar/menu](Gallery-View) .
 * from any filemanager when opening a [virtual album file '*.album'](Bookmarks).
 * from any app that support [intents with "geo:"- uris](https://github.com/k3b/APhotoManager/wiki/intentapi) (VIEW/SEND/SENDTO/SEND_MULTIPLE/PICK)
 * opening from android-s app manager
@@ -43,7 +43,7 @@ You can reach the [Geographic-Map](Geographic-Map) via
   * return the current position (**red marker**) if called from [external app via "Pick geo:"](https://github.com/k3b/APhotoManager/wiki/intentapi)
 * The "Cancel" button or the back button closes the map without affecting the calling activitry.
 * Search commands in Menu (smartphone) or Toolbar (tablet)
-  * **Searchbar** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png): to find **Any Text** that is contained in eigther folder-path, filename or metadata (tags, title, description) **New in version 0.7.0**
+  * **Searchbar** ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png): to find **Any Text** that is contained in eigther folder-path, filename, tags, title, description) **New in version 0.7.0**
   * **Folder Filter** or ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png) opens a [Folder-Picker](Folder-Picker) to pick the current Folder.
   * **Date Filter** or ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_date.png) (or menu item "Date Filter") you can open a [Date-Picker](Folder-Picker) to pick the current Date range.
   * **Tag Filter** or ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_tag.png) (or menu item "Select Tags") you can open a [Tag picker]() to pick included/excluded tags.

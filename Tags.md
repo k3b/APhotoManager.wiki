@@ -13,7 +13,7 @@ The Tag Dialog is used in these Scenarios:
 
 * [Usage](Tags#Usage): How to use/find/mark/add/delete Tagnames
 * [Find/Filter](Tags#Filter): Example: I want to see photos of *peter* at a *harbour* at *night*
-* [Edit Photo](Tags#Photo): Example: In Selected Photos add tags *peter*, *harbour*, *night* and remove tag "winter"
+* [Edit Photo Properties (exif)](Tags#Photo): Example: In Selected Photos add tags *peter*, *harbour*, *night* and remove tag "winter"
 
 ## <a name='Usage'>Usage: How to use/find/mark/add/delete Tagnames</a>
 

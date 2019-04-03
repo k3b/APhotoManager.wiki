@@ -88,7 +88,7 @@ Verwalte lokale Photos: Suchen/Kopieren/Exif bearbeiten/Gallerie/Landkarte.
     <li>Die
     <a href="https://github.com/k3b/APhotoManager/wiki/geographic-map">geografische Karte</a> zeigt Marker an den Orten, an denen
     Fotos aufgenommen wurden</li>
-    <li>Änderungen an den Photo-Metadaten (Exif-Geo, <a href='https://github.com/k3b/APhotoManager/wiki/Tags'>Tags(Suchbegriffe)</a>, Pfad, Dateiname, ...) können
+    <li>Änderungen an den Photo Properties (Exif-Geo, <a href='https://github.com/k3b/APhotoManager/wiki/Tags'>Tags(Suchbegriffe)</a>, Pfad, Dateiname, ...) können
     zwischen MS-Windows-Pc und Android übertragen werden .
     Details siehe <a href="https://github.com/k3b/APhotoManager/wiki/sync">Sync between Android and PC</a>.</li>
     <li>Alle Dateioperationen

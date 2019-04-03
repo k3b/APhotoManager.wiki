@@ -32,7 +32,7 @@ Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/Ap
 	* Public images are visible in any Gallery-app/Photo-Picker that use the android-system-media-database.
 	* Private images are only visible in "A Photo Manager" if the in private images are enabled in the [filter](Filter-View).
 		* technically private images are filename.jpg files renamed to filename.jpg-p that get an additional TAG "PRIVATE".
-	* In the [Exif-Editor](Exif-Edit) you can make a public image private (and vice versa) by selecting Public or Private (new in version 0.6.3).
+	* In the [edit photo properties (exif)](Exif-Edit) you can make a public image private (and vice versa) by selecting Public or Private (new in version 0.6.3).
 	* "Public" or "Private" can be stored in [Virtual Album/Bookmark-filter-files](Bookmarks) and [".apm"-AutoProcessingRule-Files](AutoProcessing)
 	* See also [#100](https://github.com/k3b/APhotoManager/issues/100)
 * [Tags](Tags)
@@ -77,6 +77,6 @@ Menu commands
 See also
 
 * [Walk Through: Gallery, Filter, Map, Folder picker](example-geosearch)	
-* Use [Exif-Edit](Exif-Edit) to edit the meta data of a photo.
-* [supported meta data tags, title, description, ... from exif,xmp,iptc](https://github.com/k3b/APhotoManager/wiki/Metadata)
+* Use [edit photo properties (exif)](Exif-Edit) to edit the properties (exif) of a photo.
+* [photo properties (exif): tags, title, description, ... from exif,xmp,iptc](https://github.com/k3b/APhotoManager/wiki/Metadata)
 * [Issues related to filtering](https://github.com/k3b/APhotoManager/labels/mod%20filtering)

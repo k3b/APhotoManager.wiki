@@ -22,7 +22,7 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
   * you can move or copy images here but images in hidden folders will not be visible in the gallery.
   * when you "scan media" on a "* [...]" folder this folder will be unhidden. 
 * Foldernames that start with **"&sect;"** contain a [".apm"-AutoProcessingRule-File](AutoProcessing)
-  * If you move or copy one or more images into this folder then filename will be changed and exif-metadata (tags, gps, title, ....) will be added if neccessary.
+  * If you move or copy one or more images into this folder then filename will be changed and photo properties (exif) (tags, gps, title, ....) will be added if neccessary.
 * Foldernames that are sorounded with **{..}** are [**Virtual Albums**](https://github.com/k3b/APhotoManager/wiki/Bookmarks).
 * Note: The numers behind the folder-names indicate how many sub-folders/photos belong to the folder. Example _"AgiosNicolaus (2):(33+15)"_ has the following meaning:
   * "(2)" The folder "AgiosNicolaus" has 2 subfolders with images

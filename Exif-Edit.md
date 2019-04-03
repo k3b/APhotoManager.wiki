@@ -1,5 +1,5 @@
-The [Exif-Edit](https://github.com/k3b/APhotoManager/wiki/Exif-Edit) view is used to show and edit [meta data of photos](https://github.com/k3b/APhotoManager/wiki/Metadata).
-Meta data is used by [Filter-View](Filter-View) to find photos.
+The [Edit photo properties (exif)](https://github.com/k3b/APhotoManager/wiki/Exif-Edit) view is used to show and edit [properties of photos](https://github.com/k3b/APhotoManager/wiki/Metadata).
+These photo properties are used by [Filter-View](Filter-View) to find photos.
 
 See also:
 
@@ -10,12 +10,12 @@ See also:
 
 ---
 
-# Edit Meta Data (exif, xmp)
+# Edit photo properties (exif, xmp)
 
-You can reach the [Exif-Edit](Exif-Edit) via
+You can reach [Edit Photo Properties (Exif)](Exif-Edit) via
 * [Image-View](Image-View) via the **Edit Exif** menu.
 * [Gallery-View](Gallery-View) in multi selection mode via the **Edit Exif** menu.
-* [".apm"-AutoProcessingRule-File editor](AutoProcessing) where you can define which exif-metadata should be added to to the image.
+* [".apm"-AutoProcessingRule-File editor](AutoProcessing) where you can define which photo properties (exif-metadata) should be added to to the image.
 * Form any android app that supports "edit" jpg
 
 Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning) is active potentially harmfull operations (i.e. edit exif) are not available  
@@ -48,7 +48,7 @@ Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/Ap
 	* Note: In multi selection mode the datetime value change is relative.
 		* Example for relative datetime change (i.e. you forgot to set the camera date):
 			* you have selected 3 photos that initally have thes date values 2001-01-01T04:11:52, 2001-01-03T08:06:05, 2001-01-04T09:12:08
-			* [Exif-Edit](Exif-Edit) initially shows datetime of first selected photo: 2001-01-01T04:11:52
+			* [Edit Photo Properties (Exif)](Exif-Edit) initially shows datetime of first selected photo: 2001-01-01T04:11:52
 			* you change datetime to 2017-07-03T14:22:52. You added 16 years 6 months 2 days 10 hours and 11 minutes.
 			* after applying the changes with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) the datetime values of all selected photo will added 16 years 6 months 2 days 10 hours and 11 minutes.
 			* the new values will become 2017-07-03T14:22:52, 2017-07-05T18:17:05, 2017-07-06T19:23:08
@@ -56,7 +56,7 @@ Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/Ap
 	* Public images are visible in any Gallery-app/Photo-Picker that use the android-system-media-database.
 	* Private images are only visible in "A Photo Manager" if the in private images are enabled in the [filter](Filter-View).
 		* technically private images are filename.jpg files renamed to filename.jpg-p that get an additional TAG "PRIVATE".
-	* In the [Exif-Editor](Exif-Edit) you can make a public image private (and vice versa) by selecting Public or Private.
+	* In the [Edit Photo Properties (Exif)](Exif-Edit) you can make a public image private (and vice versa) by selecting Public or Private.
 	* "Public" or "Private" can be stored in [Virtual Albums/Bookmark-filter-files](Bookmarks) and [".apm"-AutoProcessingRule-Files](AutoProcessing).
 	* See also [#100](https://github.com/k3b/APhotoManager/issues/100)
 * **[Tags (aka keywords, categories, searchtearm)](Tags)** You can [edit tags](Tags#Filter) of the selected image(s) with the "..." button.
