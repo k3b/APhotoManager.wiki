@@ -8,7 +8,7 @@ English:
 * [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View)
 * [Geographic-Map](https://github.com/k3b/APhotoManager/wiki/geographic-map)
 * [Image-View](https://github.com/k3b/APhotoManager/wiki/Image-View)
-* [edit photo properties (exif)](Exif-Edit) of photo(s).
+* [edit properties (exif)](Exif-Edit) of photo(s).
 * [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)
 * [Tags](https://github.com/k3b/APhotoManager/wiki/Tags)
 * [Virtual Albums/Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
