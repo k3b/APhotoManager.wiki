@@ -10,8 +10,7 @@ See also [older History before 2018](History-2017)
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted
 	
-## (41) work in progress	
-
+## (42) work in progress	
 
 * #108 Zip-file export/backup (selected) photos to Zip-file
 	* concept
@@ -33,10 +32,16 @@ See also [older History before 2018](History-2017)
 		* full/incremental (based on previous lastStartDate = new last-modified-since)
 
 
-## done will be available in next release (41)
+## 0.7.3.190424 (41)
 
 * [#133](https://github.com/k3b/APhotoManager/issues/133): Additional [filtercriteria](https://github.com/k3b/APhotoManager/wiki/Filter-View) date-last-modified from ... to
 * [#132](https://github.com/k3b/APhotoManager/issues/132) Long press on Exif-Picker butten in [Autoprocessing-Editor](https://github.com/k3b/APhotoManager/wiki/AutoProcessing): get lat/lon/description/tags from selected photos
+* [#135](https://github.com/k3b/APhotoManager/issues/135): added support for mapsforge offline maps "v5 format"
+* [#21](https://github.com/k3b/APhotoManager/issues/21): Translation updates ja, nl, ru, pt-br, uk
+* Bugfix infer DateTimeTaken from exif-TAG_DATETIME if not available in exif-TAG_DATETIME_ORIGINAL
+* Bugfix: A Photo Manger is now listed as provider for "getContent" for photos
+* [#139](https://github.com/k3b/APhotoManager/issues/139): Bugfix crash after screenrotation in rename
+
 
 ## 0.7.2.181027 (40)
 
