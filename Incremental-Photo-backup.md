@@ -10,4 +10,5 @@ Currently I do my incremental photo backup with ["A Photo Manager"](https://gith
 
 The Zipfile can be easily transfered to an other computer.
 
-The next major version (0.8) of "A Photo Manger" will get a [menu: Backup to zip](https://github.com/k3b/APhotoManager/issues/108) so there will be no more need to install ToGoZip.
+The next major version (0.8) of "A Photo Manger" will get a [menu: Backup to zip](https://github.com/k3b/APhotoManager/issues/108) 
+so there will be no more need to install ToGoZip.

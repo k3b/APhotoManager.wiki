@@ -31,6 +31,7 @@ See also [older History before 2018](History-2017)
 			* new/edit/delete
 		* full/incremental (based on previous lastStartDate = new last-modified-since)
 
+    special mode export selected
 
 ## 0.7.3.190424 (41)
 
