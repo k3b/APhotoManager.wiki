@@ -58,20 +58,21 @@ You can reach the [Settings View](settings) via the **settings** menu of
 The Diagnostics group defines settings to support finding errors.
 
 A Photo Manager uses the android's [logcat system](http://developer.android.com/tools/help/logcat.html) to store debug output.
-When "A Photo Manager" crashes the content of the logcat is saved to a file for later analysis.
+When "A Photo Manager" crashes the content of the logcat is saved to a file "androFotofinder.logcat-xxxxxx.txt" to allow later analysis.
 
 There are these diagnostics settings:
 
 * <a name='logfolder'>**Error Log Folder**</a>: Defines the filesystem's directory where logcat infos or crash reports are written to.
 * **LogCat SQL**: If enabled: Write Database activity to logcat.
 * **LogCat Grid/Listview**: If enabled: Writes infos about "Grid View Items" of Gallery and other lists to logcat.
-* **LogCat Memory Consumption**: If enabled: Writes infos about Memory Consumption to logcat.
-* **LogCat jpg**: If enabled: trace photo file operations (copy/move/delete). (since 0.6.4)
-* **LogCat jpg/xmp metadata**: If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat. (since 0.6.1)
+* **LogCat Memory Consumption**: If enabled: Writes infos about memory consumption to logcat.
+* **LogCat jpg**: If enabled: trace photo file operations (copy/move/delete). 
+* **LogCat jpg/xmp metadata**: If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat.
 	* Note: if enabled meta data is re-read after write so this can slow down internal mediascanner.
-* **LogCat zip-file**: If enabled: Writes infos about reading/writing zip-file or backup to logcat. (since 0.7.1)
+* **LogCat zip-file**: If enabled: Writes infos about reading/writing zip-file or backup to logcat. (since 0.7.5)
 * **LogCat libs**: If enabled: Writes infos about 3rd paty libs to logcat.
-* **LogCat Misc.**: If enabled: Writes infos about other components to logcat.
+* **LogCat Misc.**: If enabled: Writes detailed infos about other components to logcat.
+* **Record Activity Callstack**: crashlog will get parent activity history (since 0.7.5)
 * **Clear LogCat** clears the current logcat of the app.
 * **Save LogCat to file** writes the current logcat to a file.
 

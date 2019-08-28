@@ -79,4 +79,6 @@ See also
 * [Walk Through: Gallery, Filter, Map, Folder picker](example-geosearch)	
 * Use [edit photo properties (exif)](Exif-Edit) to edit the properties (exif) of a photo.
 * [photo properties (exif): tags, title, description, ... from exif,xmp,iptc](https://github.com/k3b/APhotoManager/wiki/Metadata)
+* [Filterconcept: Working with Base-filter plus Sub-filter](filterconcept)
+* Walkthrough Filter Drill Down: Working with [Picker Show-In-New](Howto-filter-drill-down)
 * [Issues related to filtering](https://github.com/k3b/APhotoManager/labels/mod%20filtering)

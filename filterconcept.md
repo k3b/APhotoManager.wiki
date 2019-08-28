@@ -1,4 +1,4 @@
-## [Search/Filtering/Current Visible Photos](filterconcept)
+## [Filterconcept: Search/Filtering/Current Visible Photos: Working with Base-filter plus Sub-filter](filterconcept)
 
 Image files have [poperties (file-, exif-, xmp-, iptc- metadata)](https://github.com/k3b/APhotoManager/wiki/Metadata) that ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki)
 can [Edit](Exif-Edit) and that can be used to [Search/Find/Filter Photos](filterconcept). This page describes the basics of _filtering_ .
@@ -49,3 +49,12 @@ in the [Image-View](Image-View). Pphotos can be sorted by
   * ^ means assending (from smaller to bigger)
   * v decending (from bigger to bigger)
 
+See also
+
+* [Walk Through: Gallery, Filter, Map, Folder picker](example-geosearch)	
+* [Filter-View](Filter-View)
+* Use [edit photo properties (exif)](Exif-Edit) to edit the properties (exif) of a photo.
+* [photo properties (exif): tags, title, description, ... from exif,xmp,iptc](https://github.com/k3b/APhotoManager/wiki/Metadata)
+* [Folder-Picker](Folder-Picker)
+* [Filterconcept: Working with Base-filter plus Sub-filter](filterconcept)
+* Howto Filter Drill Down: Working with [Picker Show-In-New](Howto-filter-drill-down)

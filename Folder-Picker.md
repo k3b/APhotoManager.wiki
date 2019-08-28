@@ -20,7 +20,7 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
 
 * Foldernames surrounded by "[...]" or "* [...]" are **hidden folders** (i.e. contain a ".nomedia" file or folder name starts with ".").
   * you can move or copy images here but images in hidden folders will not be visible in the gallery.
-  * when you "scan media" on a "* [...]" folder this folder will be unhidden. 
+  * when you "scan media" on a "* [...]" folder this folder will be unhidden. (i.e. the ".nomedia" is deleted)
 * Foldernames that start with **"&sect;"** contain a [".apm"-AutoProcessingRule-File](AutoProcessing)
   * If you move or copy one or more images into this folder then filename will be changed and photo properties (exif) (tags, gps, title, ....) will be added if neccessary.
 * Foldernames that are sorounded with **{..}** are [**Virtual Albums**](https://github.com/k3b/APhotoManager/wiki/Bookmarks).
@@ -32,13 +32,18 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
   * the folder picker navigates to that path 
   * and a photo belonging to the folder is displayed in the lower right corner.
 * If you long tap on a (sub)folder in the **list** or a button in the **path bar** you get a context menu for the folder
+  * Note: You may need to scroll down the contextmenu to see all menu items.
   * **Copy** copy current folderpath to clipboard
     * You can **Paste** the path when you _Create a new Folder_ or when you [Edit a ".apm"-AutoProcessingRule-File](AutoProcessing).
   * **Create Folder** to create a folder when copying/moving files.
   * **Rename** Folder   
   * [**Edit Photo Autoprocessing**](AutoProcessing) to create or modify the ".apm"-AutoProcessingRule-File for this folder.
-  * **"Show Photo(s)"** opens the [Image-View](Image-View) filtered by selected folder (or date)
-  * **"Show in new Gallery"** opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) filtered by selected folder (or date)
+  * **"Show in ..."** (improved in 0.7.5) displays a submenu
+	  * **"Show in new Gallery"** opens a new [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View) filtered by selected folder.
+		* The number behind the text indicate how many photos will be visible in the new gallery.
+		* If you have an active [base-filter](Filter-View) then you may see the menu-item twice with different photo counts: "show" can be invoked either with filter selected-directory-only or with [base-filter](Filter-View)+selected-directory. See ["Filter Drill Down: Working with Picker Show-In-New"](Howto-filter-drill-down)" for details.
+	  * **"Show in map"** opens a new [Geographic-Map](geographic-map) filtered by selected folder
+	  * **"Show Photo(s)"** opens the [Image-View](Image-View) to show only those photos belonging to selected folder.
   * **[Open in Filemanager](https://github.com/k3b/APhotoManager/issues/99)**: open this directory in a filemanager app.
 	  * only available if at least one filemanager is installed that supports ACTION_VIEW with mime either "resource/folder" or "vnd.android.document/directory".
 	  * (i.e. Simple filemanager)
@@ -65,4 +70,9 @@ For details see [Settings View](settings) under **Date Picker as decades**.
 See also
 
 * [Walk Through: Gallery, Filter, Map, Folder picker](example-geosearch)	
-* [Issues related to folder picker](https://github.com/k3b/APhotoManager/labels/mod%20folder%20picker)
+* [Filter-View](Filter-View)
+* Use [edit photo properties (exif)](Exif-Edit) to edit the properties (exif) of a photo.
+* [photo properties (exif): tags, title, description, ... from exif,xmp,iptc](https://github.com/k3b/APhotoManager/wiki/Metadata)
+* [Folder-Picker](Folder-Picker)
+* [Filterconcept: Working with Base-filter plus Sub-filter](filterconcept)
+* Howto Filter Drill Down: Working with [Picker Show-In-New](Howto-filter-drill-down)
