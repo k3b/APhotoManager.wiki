@@ -10,7 +10,7 @@ See also [older History before 2018](History-2017)
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted
 	
-## (42) work in progress	
+## (43) work in progress	
 
 * #108 Zip-file export/backup (selected) photos to Zip-file
 	* concept
@@ -33,6 +33,11 @@ See also [older History before 2018](History-2017)
 
     special mode export selected
 
+* #147: picker-contextmenu: show-in-new redesign
+* show-Details dialog displays quantity and total megabytes of current selected photos
+* Improved crash log file androFotofinder.logcat-xxxxxx.txt
+* Translation updates: pt-BR
+	
 ## 0.7.3.190424 (41)
 
 * [#133](https://github.com/k3b/APhotoManager/issues/133): Additional [filtercriteria](https://github.com/k3b/APhotoManager/wiki/Filter-View) date-last-modified from ... to

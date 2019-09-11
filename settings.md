@@ -72,7 +72,6 @@ There are these diagnostics settings:
 * **LogCat zip-file**: If enabled: Writes infos about reading/writing zip-file or backup to logcat. (since 0.7.5)
 * **LogCat libs**: If enabled: Writes infos about 3rd paty libs to logcat.
 * **LogCat Misc.**: If enabled: Writes detailed infos about other components to logcat.
-* **Record Activity Callstack**: crashlog will get parent activity history (since 0.7.5)
 * **Clear LogCat** clears the current logcat of the app.
 * **Save LogCat to file** writes the current logcat to a file.
 
