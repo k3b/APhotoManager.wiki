@@ -33,12 +33,15 @@ See also [older History before 2018](History-2017)
 
     special mode export selected
 
-## (43) work in progress	
+## 0.7.5.190916 (43)    Drill Down Search via Picker context-show-in-new
 
 * #147: picker-contextmenu: Drill Down Search via Picker context-show-in-new
 * show-Details dialog displays quantity and total megabytes of current selected photos
 * Improved crash log file androFotofinder.logcat-xxxxxx.txt
 * Translation updates: pt-BR
+* #145: fixed potential memory leaks in AsyncTask
+
+## 0.7.4.190801 (42)    hotfix to reallow openstreetmap online map download
 	
 ## 0.7.3.190424 (41)
 
