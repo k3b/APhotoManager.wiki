@@ -38,6 +38,7 @@ Other languages:
 * [it Italian Italianio](https://github.com/k3b/APhotoManager/wiki/it-home)
 * [ja Japanese 日本人](https://github.com/k3b/APhotoManager/wiki/ja-home)
 * [ja Dutch Nederlands](https://github.com/k3b/APhotoManager/wiki/nl-Home)
+* [pt Portuguese Português, Brasil](https://github.com/k3b/APhotoManager/wiki/pt-home)
 * [ro Romanian Român](https://github.com/k3b/APhotoManager/wiki/ro-Home)
     * [Caracteristici](https://github.com/k3b/APhotoManager/wiki/ro-features)
     * [Filtru de Vizualizare](https://github.com/k3b/APhotoManager/wiki/ro-Filter-View)

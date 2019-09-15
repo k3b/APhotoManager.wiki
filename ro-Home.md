@@ -6,19 +6,7 @@ Harta aplicatiei Android pentru organizarea fotografiilor , Aplicatie Android pe
 * [<img src="https://img.shields.io/github/license/k3b/APhotoManager.svg"></img>](https://github.com/k3b/APhotoManager/blob/master/LICENSE)
 
 App and internet homepage available in these languages:<ul>
-		<li>ar,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/id-home">id</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/nl-Home">nl</a>,&nbsp;
-pl,&nbsp;
-<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru&nbsp;
-  <a href="https://github.com/k3b/APhotoManager/wiki/tr-home">tr</a>
-  &nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-CN-home">zh-CN</a>&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-TW-home">zh-TW</a>
-        </li>
-		<li><a href="https://github.com/k3b/APhotoManager/issues/21">Help us to translate into other languages.</a></li>
+		<li><a href="https://github.com/k3b/APhotoManager/wiki/ar-home">ar</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/nl-Home">nl</a>,&nbsp;pl,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/pt-home">pt</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/tr-home">tr</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/uk-home">uk</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-CN-home">zh-CN</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-TW-home">zh-TW</a></li>
 		</ul>
 
 ---

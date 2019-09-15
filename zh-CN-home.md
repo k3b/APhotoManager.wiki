@@ -8,13 +8,7 @@
     <li>应用程序和网页支持以下语言：
     <ul>
       <li>
-      <a href="https://github.com/k3b/APhotoManager/wiki/de-home">德语</a>，
-      <a href="https://github.com/k3b/APhotoManager/wiki/home">英语</a>，
-      <a href="https://github.com/k3b/APhotoManager/wiki/fr-home">法语</a>，
-      <a href="https://github.com/k3b/APhotoManager/wiki/it-home">意大利语</a>，
-      <a href="https://github.com/k3b/APhotoManager/wiki/ja-home">日语</a>、 nl、 pl，
-      <a href="https://github.com/k3b/APhotoManager/wiki/ro-home">罗马尼亚语</a>，俄语
-	  &nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-CN-home">zh-CN</a>&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-TW-home">zh-TW</a>
+      <a href="https://github.com/k3b/APhotoManager/wiki/ar-home">ar</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/de-home">de</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/home"   >en</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/it-home">it</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/fr-home">fr</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ja-home">ja</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/nl-Home">nl</a>,&nbsp;pl,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/pt-home">pt</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/ro-home">ro</a>,&nbsp;ru&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/tr-home">tr</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/uk-home">uk</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-CN-home">zh-CN</a>,&nbsp;<a href="https://github.com/k3b/APhotoManager/wiki/zh-TW-home">zh-TW</a>
 	  </li>
       </ul>
       <li>
