@@ -9,6 +9,7 @@ can be attached to photos.
 
 Keywords, Categories, Searchterms, Descriptionelements or Virtual-Albums are synonyms for TAG-s.
 
+<a name='hirachy'></a>
 ## Question: Why are TAG-s are grouped in hirachies?
 
 The TAG-s are grouped in hirachies to make it easier to find TAG-s that belong together.

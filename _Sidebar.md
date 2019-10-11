@@ -15,6 +15,7 @@ English:
 * [Folder-Picker](https://github.com/k3b/APhotoManager/wiki/Folder-Picker)
 * [AutoProcessing](https://github.com/k3b/APhotoManager/wiki/AutoProcessing) Automatic rename/apply exif on move/copy
 * [Settings](https://github.com/k3b/APhotoManager/wiki/settings)
+* [Backup to zip](https://github.com/k3b/APhotoManager/wiki/Backup-to-zip)
 * [History](https://github.com/k3b/APhotoManager/wiki/History)
 * Technical infos
   * [supported photo properties (exif,xmp,iptc)](https://github.com/k3b/APhotoManager/wiki/Metadata)
