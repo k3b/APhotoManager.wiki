@@ -99,6 +99,7 @@ you get the "**filename pattern menu**"
   * "001" is last used number pattern
 
 ### photo properties (exif) part
+
 The photo properties (exif) part contains a summary of the properties that every photo will receive.
 
 Note: Existing exif-data in jpg files will not be overwritten. 
@@ -112,8 +113,12 @@ If you press the [...] button behind "exif" you can [edit the properties (exif)]
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_cancel.png) or "Cancel" button or the back button closes the editor without affecting the caller.
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_undo.png) or "Delete/Clear Filter" sets all to empty which means "no autoprocessing".
 
+<a name='TechnicalDetails'>-</a>
 
-See also:
+## Technical Details:
+
+
+## See also:
 
 * [edit photo properties (exif)](https://github.com/k3b/APhotoManager/wiki/Exif-Edit)
 * [find photos](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) 

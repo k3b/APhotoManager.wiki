@@ -9,6 +9,11 @@ See also [older History before 2018](History-2017)
 * [Subproject Maintenance](https://github.com/k3b/APhotoManager/projects/2)
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted
+
+## Done (44) 
+
+* The [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View) shows additional filter parameters if loaded from a [virtual album file '*.album'](Bookmarks)
+
 	
 ## (44) work in progress	
 

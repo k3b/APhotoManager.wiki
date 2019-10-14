@@ -8,6 +8,7 @@ See also:
 * [edit photo properties (exif)](https://github.com/k3b/APhotoManager/wiki/Exif-Edit)
 * [find photos](https://github.com/k3b/AndroFotoFinder/wiki/Filter-View) 
 * [define Virtual ALbums](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
+* [Export properties as csv in a Backup/Zip](Backup-to-zip#csv)
 * [autoprocessing](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing)
 * [supported photo properties (exif,xmp,iptc)](Metadata)
 * [pc android photo properties sync](https://github.com/k3b/APhotoManager/wiki/sync)
@@ -51,7 +52,7 @@ There are different standards to store properties for jpg images
   * may be stored in seperate [external sidecar files](https://en.wikipedia.org/wiki/Sidecar_file)
     * APhotoManager can read and write this since version 0.6.0
 * csv format compatible with [ExifTool](https://en.wikipedia.org/wiki/ExifTool) is used for mass update of several images (importing/exporting) 
-  * for details see [pc android photo properties sync](https://github.com/k3b/AndroFotoFinder/wiki/sync) for details.
+  * for details see [pc android photo properties sync](https://github.com/k3b/AndroFotoFinder/wiki/sync).
 
 ## <a name='Mapping'>Mapping:</a> 
 

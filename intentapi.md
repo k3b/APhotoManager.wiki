@@ -15,9 +15,24 @@ Other Android apps can use [Gallery](https://github.com/k3b/APhotoManager/wiki/G
   * action="PICK" or "GET_CONTENT"
   * if mimeType="image/*" 
   * returns null (cancel) or intent with content-uri for the selected photo in the callers onActivityResult()
-* Edit Exif of a jpg
+* Edit Exif-properties of a jpg file in [Edit Properties (Exif) View](Exif-Edit)
 	* action=EDIT
 	* mime="image/*"
+* Open a **Virtual Album** or .album-file in the [Gallery-View](https://github.com/k3b/APhotoManager/wiki/Gallery-View)
+	* action=VIEW
+	* if uri ends with ".album" or ".query"
+* Edit a **[Virtual Album](https://github.com/k3b/APhotoManager/wiki/Bookmarks)** or .album-file in the [Filter-View](Filter-View)
+	* action=Edit
+	* if uri ends with ".album" or ".query"
+* Edit and Execute a [Backup to zip](https://github.com/k3b/APhotoManager/wiki/Backup-to-zip) through a backup configuration file .zip.apm.config
+	* action=VIEW or EDIT
+	* if uri ends with ".zip.apm.config"
+* Show points from a gpx/kml or poi file in a [Geographic-Map](https://github.com/k3b/AndroFotoFinder/wiki/geographic-map)
+	* action=VIEW
+	* if uri ends with ".gpx", ".poi" or ".kml"
+* import photo properties from a csv file
+.csv					
+	
 * [extra[android.intent.extra.TITLE string]](intentapi#EXTRA_TITLE)
 * data=file:{/path/path/.../file.ext} or extra[android.intent.extra.STREAM]=file:{/path/path/.../file.ext}
   * example file:/storage/sdcard0/copy/hello.jpg

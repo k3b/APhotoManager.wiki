@@ -39,6 +39,7 @@ Generated on Wed Dec 27 20:24:28 CET 2017 with fotolib2/src/tests/de.k3b.media.M
 | Tags | xmp.Tags | Exif.XPKEYWORDS | 
 | Rating | xmp.Rating | Exif.XPRATING | 
 | Visibility | Exif.XPKEYWORDS(PRIVATE)='PUBLIC' | xmp.apm.visibility
+
 **de.k3b.media.MediaXmpSegment**
 
 | property | #1 | #2 | #3 | #4 | #5 | #6 | #7 | #8 | #9 |

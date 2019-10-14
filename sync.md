@@ -10,6 +10,7 @@ See also:
 * [define Virtual ALbums](https://github.com/k3b/APhotoManager/wiki/Bookmarks)
 * [autoprocessing](https://github.com/k3b/AndroFotoFinder/wiki/AutoProcessing)
 * [supported photo properties (exif,xmp,iptc)](Metadata)
+* [Backup csv data to zip](Backup-to-zip#csv)
 * [pc android properties (exif) sync](https://github.com/k3b/APhotoManager/wiki/sync)
 * [Example: Take photos on android, autoprocessing (rename and add exif while move), transfer to pc](https://github.com/k3b/APhotoManager/wiki/cameraworkflow) 
 
