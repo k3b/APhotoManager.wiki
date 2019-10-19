@@ -10,34 +10,15 @@ See also [older History before 2018](History-2017)
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted
 
-## Done (44) 
-
-* The [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View) shows additional filter parameters if loaded from a [virtual album file '*.album'](Bookmarks)
-
 	
-## (44) work in progress	
+## [v0.8.0.191021 (44) ](https://github.com/k3b/APhotoManager/releases/tag/v0.8.0.191021) 
 
-* #108 Zip-file export/backup (selected) photos to Zip-file
-	* concept
-		* where zip (folder + file)
-		* which lastModifiedSince + filter 
-		* what xmp/jpg + .apm + csv
-			
-	* ".apmZipConfig" file containing similar to ".apm" file
-		* lastModifiedSince [startdate for backup] 
-		* lastStartDate [previous execution date will become new lastModifiedSince]
-		* current album filter filter
-		* zip output dir
-		* zip file name from rule with datePattern+text+numberPattern
-		* files relative to directory
-		* zip-options: jpg/jpg+xmp/xmp-only/changelog-only/...?...		
-	* Zip-Export
-		* chooser with names of *.apmZipConfig files of one dir
-			* new/edit/delete
-		* full/incremental (based on previous lastStartDate = new last-modified-since)
-
-    special mode export selected
-
+* #108 new: Incremental Backup of Photos to a Zip File
+* #129 Bugfix: Show images with wrong rotation (Exif-Orientation-Flag)
+* #152 Bugfix: Tag-Picker-ShowInNew set wrong tag filter parameters
+* The [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View) shows additional filter parameters if loaded from a [virtual album file '*.album'](Bookmarks)
+* Translation updates: de, ja, nl, ru
+	
 ## 0.7.5.190916 (43)    Drill Down Search via Picker context-show-in-new
 
 * #147: picker-contextmenu: Drill Down Search via Picker context-show-in-new
