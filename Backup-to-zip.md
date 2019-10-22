@@ -1,10 +1,12 @@
 # **Backup To Zip**
 
-[Backup to zip](https://github.com/k3b/APhotoManager/wiki/Backup-to-zip) : copy local fotos into a zipfile
+[Backup to zip](https://github.com/k3b/APhotoManager/wiki/Backup-to-zip) : copy local fotos to a zipfile on attached usb-stick.
+
+![](https://github.com/k3b/APhotoManager/wiki/Apm-BackupToZipOnUsbstick.jpg)
 
 ## Features
 
-* the zipfile can be diretly generated on every storage provider that your android device supports: (internal memory, external sd-card, usb-stick, network drive, cloudservices)
+* the zipfile can be generated on every storage provider that your android device supports: (internal memory, external sd-card, usb-stick, network drive, cloudservices). 
 * you can control, which files should be copied to zip 
   * example: In Gallery view [multi select](Gallery-View#Multiselection) 5 Photos and then press menu [Backup to zip](Backup-to-zip): 
     * ==> these 5 photos can be copied to one zip file "photos-xxxx.zip"
@@ -54,7 +56,7 @@ After starting the backup with ![](https://raw.githubusercontent.com/k3b/APhotoM
 * "content://com.android.externalstorage.documents/tree/A024-0FFC:toPc/0709Kreta.20010901-220500.20191009-040704.zip"
   * this is the zip file that will be generated:
   * 0709Kreta is the choosen basename
-  * "A024-0FFC:toPc/" this is zip outpuzt folder /toPc/ on usbstick with id A024-0FFC
+  * "A024-0FFC:toPc/" this is zip output folder /toPc/ on usbstick with id A024-0FFC
   * 0709Kreta.20010901-220500.20191009-040704.zip the generated zip file
     * 20010901-220500 backup starts with last modified 2001-09-01 at 22:05:00 (when previous backup took place)
     * 20191009-040704 backup ends with last modified 2019-10 at 04:07:04 (when we started the current backup)
@@ -64,10 +66,10 @@ After starting the backup with ![](https://raw.githubusercontent.com/k3b/APhotoM
 
 ## Limitations
 
-* For backup to usb-stick you need an android-device that supports this (aka android-usb-host or "OTR-USB") and you need an adapter cable.
+* For backup to usb-stick you need an android-device that supports "android-usb-host" (aka "OTR-USB") and you need an adapter cable.
 * The backup of 2417 photos (2619 Megabytes) on my android-7.1 mobile-phone to a 32 GB USB-Stick took about 40 minutes.
-* I Have tested Backup to external sd-card with my android-7.0 tablet
-* You must have enough free memory to store the data. (i.e 2417 photos, each 2400*3200 pixel need 2.6 Gigabyte on usb-stick)
+* Backup to usbstick also works on my old android-4.1 tablet. Backup to networt or cloud requires at least Android-5.0.
+* You must have enough free memory on storage provider to store the data. (i.e 2417 photos, each 2400*3200 pixel need 2.6 Gigabyte on usb-stick)
 
 <a name='TechnicalDetails'>-</a>
 
