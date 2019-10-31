@@ -46,6 +46,7 @@ In Backup-Configuration you have these commands:
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) **start** doing the "Backup to zip".
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_cancel.png) is the **"Cancel"** which closes the "Backup to zip" witout executing the zip.
 * ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_undo.png) is the **"Delete/Clear Filter"** command which sets all fields.
+* Menu "Show in new gallery": Backup preview: shows photos that would go into the new incremental back
 
 ## Backup Progress 
 
