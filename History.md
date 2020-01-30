@@ -10,6 +10,17 @@ See also [older History before 2018](History-2017)
 	* [todo #61](https://github.com/k3b/APhotoManager/issues/61) Move file to path on different mountpoint may be prevented by android-4.4 and up
 	* [todo #102](https://github.com/k3b/APhotoManager/issues/102) Mediascanner should also remove items if files in scan-directory where deleted
 
+* #162 In the settings under "Theme" you can change the app-s look and feel: dark background with white text or vice versa.
+* #153 Multi-Select Rename with autoporcessing rules (Partial implementation currently suspended/disabled
+* #155 Android10-incomatibility 
+  * Partial implementation currently suspended/disabled
+  * You currentl cannot install the app on Android10(api29) or newer: maxSdkVersion=28
+* ImageDetail+menu"show in new gallery" will open a gallery where only images of the same folder but not form subfolders can be seen  
+  
+
+##
+
+*
 	
 ## [v0.8.0.191021 (44) ](https://github.com/k3b/APhotoManager/releases/tag/v0.8.0.191021) 
 
