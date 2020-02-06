@@ -13,9 +13,9 @@ You can reach the [Settings View](settings) via the **settings** menu of
 
 * **Language**: Allows to set gui language. Default is (device language).
 * **Translate**: Starts the [Stringlate app](https://github.com/LonamiWebs/Stringlate/) to translate "A Photo Manager" to other languages. Option to automatically install Stringlate from [F-Droid app store](https://f-droid.org) if not found.
-* **Theme**: Allows to change colors (Look&Feel) of the app
-    * **Holo light** black text on white background.
-    * **Holo dark** white text on black background.
+* **Appearance**: Allows to change colors (Look&Feel) of the app
+    * **Light** black text on white background.
+    * **Dark** white text on black background.
 * Photos
 	* **Slide Show Interval in millisecs**: defines the [Image-View's](Image-View) timing of menu command **slideshow**
 	* **Auto Hide Actionbar after millisecs**: After this time the actionbar of the [Image-View](Image-View) is automaticaly hidden. "0" means do not hide.
