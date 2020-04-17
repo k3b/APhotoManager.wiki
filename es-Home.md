@@ -1,5 +1,5 @@
 <!--!!generated from .../values-es/fdroid.xml!!-->
-## ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png) Manejador de foto
+## ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png) A Photo Manager (Manejador de foto)
 
 Gestiona fotos locales: Encontrar/Copiar/Editar-Exif y mostrar en Galería o Mapa.
 

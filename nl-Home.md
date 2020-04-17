@@ -1,5 +1,5 @@
 <!--!!generated from .../values-nl/fdroid.xml!!-->
-## ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png) Een Foto Beheerder
+## ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png) A Photo Manager (Een Foto Beheerder)
 
 Lokale foto's beheren: zoeken/kopieren/Exif bewerken en weergeven in galerij of op kaart.
 

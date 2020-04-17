@@ -1,5 +1,5 @@
 <!--!!generated from .../values-eu/fdroid.xml!!-->
-## ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png) Argazki kudeatzailea
+## ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png) A Photo Manager (Argazki kudeatzailea)
 
 Kudeatu argazki lokalak: Aurkitu/kopiatu/Editatu-Exif eta erakutsi galerian edo mapan.
 
