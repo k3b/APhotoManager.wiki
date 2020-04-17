@@ -1,11 +1,8 @@
-<h1>A Photo Manager</h1>
-  <br />
+<!--!!generated from .../values-nl/fdroid.xml!!-->
+## ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/app/src/main/res/drawable-hdpi/foto_gallery.png) Een Foto Beheerder
 
-* <img src="https://img.shields.io/github/release/k3b/APhotoManager.svg?maxAge=3600" />
-* [<img src="uptodown.png" alt="available on upToDown store" height="82" width="324">](https://a-photo-manager.de.uptodown.com/android) [<img src="fdroid.png" alt="available on F-Droid app store" height="82" width="324">](https://f-droid.org/app/de.k3b.android.androFotoFinder) 
-* [<img src="https://img.shields.io/github/license/k3b/APhotoManager.svg"></img>](https://github.com/k3b/APhotoManager/blob/master/LICENSE)
+Lokale foto's beheren: zoeken/kopieren/Exif bewerken en weergeven in galerij of op kaart.
 
-Beheer van lokale foto's: zoeken/kopieren/Exif-bewerken en weergave in galerij of op kaart. 
 
 Beschikt over:
 
@@ -27,3 +24,10 @@ Vereiste Android machtigingen:
 * ACCESS_NETWORK_STATE en ACCESS_WIFI_STATE: controleren of wifi/internet online is om download geodata te starten
 * WRITE_EXTERNAL_STORAGE cache voor gedownloade kaartdata  en voor foto behandeling
 * READ_LOGS voor lezen en opslaan mogelijke crash-logs in een tekstbestand.
+.
+ 
+
+![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/SelectArea.png)
+
+![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/Gallery.png)
+
