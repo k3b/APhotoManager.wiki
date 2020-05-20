@@ -72,6 +72,7 @@ There are these diagnostics settings:
 * **LogCat jpg**: If enabled: trace photo file operations (copy/move/delete). 
 * **LogCat jpg/xmp metadata**: If enabled: Writes infos about reading/writing metadata of jpg/xmp to logcat.
 	* Note: if enabled meta data is re-read after write so this can slow down internal mediascanner.
+* **Logcat SAF File handling**: If enabled: Writes infos related to Android-s Storage Access Framework (SAF) (i.e. Files on SD and USB to logcat). (since 0.8.4)
 * **LogCat zip-file**: If enabled: Writes infos about reading/writing zip-file or backup to logcat. (since 0.7.5)
 * **LogCat libs**: If enabled: Writes infos about 3rd paty libs to logcat.
 * **LogCat Misc.**: If enabled: Writes detailed infos about other components to logcat.

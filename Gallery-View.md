@@ -52,7 +52,11 @@ The [Gallery-View](Gallery-View) has these elements:
 * the Menu **Settings** opens the [Settings View](settings).
 * the Menu **More ...** show more menu options because some menuoptions do not fit into current menu.
 	* "Selection: Add all visible": add items to [selection](Gallery-View#Multiselection)
-	* the Menu **Media Scanner** is used to scan the filesystem for new or modified photo properties (exif).
+	* the Menu **Media Scanner** is used to scan the filesystem for new or modified photo properties (exif). 
+		* You have to choose a directory where the scan should start.
+		* Checkbox **New Photos only**: 
+		  * checked: scan photos that where never scanned by A Photo Manager before (faster)
+		  * unchecked: all photos are (re-)scanned (slower)
 	* the Menu **Details** show infos about the current gallery selection.
 	* the Menu **[App protected/pinned)](https://github.com/k3b/APhotoManager/wiki/AppPinning)** will disable potentially harmfull operations (copy/move/delete/edit/change Basefilter/...)* the Menu **About** opens the [](https://github.com/k3b/APhotoManager/wiki/) where you can
 		
