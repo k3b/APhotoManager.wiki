@@ -18,7 +18,7 @@ You can reach [Edit Photo Properties (Exif)](Exif-Edit) via
 * [".apm"-AutoProcessingRule-File editor](AutoProcessing) where you can define which photo properties (exif-metadata) should be added to to the image.
 * Form any android app that supports "edit" jpg
 
-Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning) is active potentially harmfull operations (i.e. edit exif) are not available  
+Note: While [Extended App Pinning](https://github.com/k3b/APhotoManager/wiki/AppPinning) is active potentially harmfull operations (i.e. edit exif) are not available  
 
 ## Features:
 
@@ -47,7 +47,7 @@ Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/Ap
 		* "2007-12-24T12:34:56" means december 24th, 2007 34 minutes and 56 seconds past 12 o'clock (noon).
 	* Note: In multi selection mode the datetime value change is relative.
 		* Example for relative datetime change (i.e. you forgot to set the camera date):
-			* you have selected 3 photos that initally have thes date values 2001-01-01T04:11:52, 2001-01-03T08:06:05, 2001-01-04T09:12:08
+			* you have selected 3 photos that initally have these date values: 2001-01-01T04:11:52, 2001-01-03T08:06:05, 2001-01-04T09:12:08
 			* [Edit Photo Properties (Exif)](Exif-Edit) initially shows datetime of first selected photo: 2001-01-01T04:11:52
 			* you change datetime to 2017-07-03T14:22:52. You added 16 years 6 months 2 days 10 hours and 11 minutes.
 			* after applying the changes with ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_accept.png) the datetime values of all selected photo will added 16 years 6 months 2 days 10 hours and 11 minutes.

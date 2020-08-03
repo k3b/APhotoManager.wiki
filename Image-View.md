@@ -14,6 +14,10 @@ You can reach the [Image-View](Image-View) via
 * Shows one current photo.
 	* Guestures: Two finger to zoom image; scroll left,right,up,down
 	* swiping for next/previous image
+* symbols in the Actionbar (or overflow menu):
+	* ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_share.png) send/share the current photo via email, blue tooth, ....
+	* ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_edit.png) open current photo in image editor if one is installed
+	
 * Optioal [Context Display](Image-View#context): (new in version 0.6.1)
 	* Shows additional text that relates to last menucommand and a button to execute the command again
 * file operations edit/copy/rename/move/delete/set-geo/set-tags

@@ -29,7 +29,7 @@ You can reach the [Gallery-View](Gallery-View) via
 
 Note: [Gallery-View](Gallery-View) is started with the [last used filter-settings](filterconcept) if it was started without [intent-extra-de.k3b.extra.FILTER parameter](intentapi#filter) and without [de.k3b.extra.SQL string string](intentapi#EXTRA_SQL).
 
-Note: While [Extended App Pinning)](https://github.com/k3b/APhotoManager/wiki/AppPinning) is active potentially harmfull operations (copy/move/delete/edit/change Basefilter/...) are not available  
+Note: While [Extended App Pinning](https://github.com/k3b/APhotoManager/wiki/AppPinning) is active potentially harmfull operations (copy/move/delete/edit/change Basefilter/...) are not available  
 
 ### <a name='Navigation'>Navigation</a>
 

@@ -1,6 +1,6 @@
 # **Virtual Albums** (former known as [Filter-Bookmarks](https://github.com/k3b/APhotoManager/wiki/Bookmarks))
 
-The android app ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) can supports virtual albums 
+The android app ["A Photo Manager"](https://github.com/k3b/APhotoManager/wiki) supports virtual albums 
 that are independant of locaton in the physical-filesystem.
 
 ## Background
