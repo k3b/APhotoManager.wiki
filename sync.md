@@ -123,7 +123,7 @@ If you want to sync photo properties (meta data) between pc and android you need
 I have created some pc batchfiles apmXxxx.cmd for MS Windows to process jpg photo properties (meta data) that can be downloaded from  https://github.com/k3b/APhotoManager/blob/master/fotolib2/src/test/resources/de/k3b/media/ .
 
 These batches needs installed commandlinetool [ExifTool](https://en.wikipedia.org/wiki/ExifTool) which can be downloaded [here](http://owl.phy.queensu.ca/~phil/exiftool/)
-Copy the batches into the ExifTool install dir and make shure that this directory is included in the seach path.
+Copy the batches into the ExifTool install dir and make shure that this directory is included in the search path.
 
 * apmXmp2Jpg.cmd 
 	* transfers photo properties (meta data) from one xmp sidecar file back to it-s jpg
