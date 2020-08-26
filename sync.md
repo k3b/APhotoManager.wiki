@@ -35,11 +35,11 @@ The android stock mediascanner reads data from
 * the [jpg exif segment](https://en.wikipedia.org/wiki/Exif) that contains CreateDate (when photo was taken) and geo location (latitude/longitude) 
 * and data from the filesystem (filename with full path, date when the file was last modified)
 
-Since "A Poto Manager" uses the android stock MediaDatabase it can find/sort by path/photo-date/geo without any extra media scan. 
+Since "A Photo Manager" uses the android stock MediaDatabase it can find/sort by path/photo-date/geo without any extra media scan. 
 All work was already done by android stock media scanner.
 
 jpg files can have additional properties (meta data) in the [jpg iptc segment](https://en.wikipedia.org/wiki/International_Press_Telecommunications_Council) 
-which is not supported by android but by "A Poto Manager": tags(keywords), Image-Title, Image-Description, Image-Rating.
+which is not supported by android but by "A Photo Manager": tags(keywords), Image-Title, Image-Description, Image-Rating.
 
 ## <a name='pc2android'>Copy from pc to android</a>
 
@@ -56,14 +56,14 @@ If you do not need to transfer the iptc-meta-data (tags(keywords), Image-Title, 
 
 ### (b) <a name='createXmp'>Create xmp files</a>
 
-<strike>Currently there is no library to read/write iptc-meta-data inside jpg files for android so i </strike>"A Poto Manager" can use 
+<strike>Currently there is no library to read/write iptc-meta-data inside jpg files for android so i </strike>"A Photo Manager" can use 
 [external sidecar files](https://en.wikipedia.org/wiki/Sidecar_file) to store the extended metadata in [xmp file format](https://en.wikipedia.org/wiki/Extensible_Metadata_Platform). 
-<strike>instead</strike>. You can use the **apmJpg2xmp.cmd** batch to generate one xmp file per jpg file and copy these to android. You need to run "A Poto Manager"-s mediascanner 
+<strike>instead</strike>. You can use the **apmJpg2xmp.cmd** batch to generate one xmp file per jpg file and copy these to android. You need to run "A Photo Manager"-s mediascanner 
 to scan all jpg/xmp files which might take a long time if you need to (re)scan many files. See [apmXxxx.cmd](sync#cmd) below.
 
 ### (c) <a name='createCsv'>Create csv file</a>
 
-You can add all photo properties (extended metadata) into one csv file that "A Poto Manager" can read. This processing is much faster than rescan. The "apm2Csv.cmd" batch can generate this csv file on a pc. 
+You can add all photo properties (extended metadata) into one csv file that "A Photo Manager" can read. This processing is much faster than rescan. The "apm2Csv.cmd" batch can generate this csv file on a pc. 
 
 * Execute apm2Csv.cmd in the pc images rootfolder.
   * Example: execute `apm2Csv.cmd` in folder C:\Users\MyUserName\Pictures\managedPhotos`
