@@ -10,7 +10,7 @@ Definition: **Current visiblity** = _(Base-)Filter_ + _xxx-Filter_ + _Sort-Order
 
 ### <a name='Base-Filter'>(Base-)Filter</a>
 
-The **Filter** (aka Basefilter)  can combinde multible search/filter criteria ( menu "Filter" opens the [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)) .
+The **Filter** (aka Basefilter)  can combine multible search/filter criteria ( menu "Filter" opens the [Filter-View](https://github.com/k3b/APhotoManager/wiki/Filter-View)) .
 
 Basefilter Example:  
 
@@ -20,9 +20,9 @@ Basefilter Example:
 
 ### <a name='Filter'>xxx-Filter</a> (or "search by xxx")
 
-Additionally to basefilter a Photos can be filtered (or serached or found) by one of these
+Additionally to basefilter a Photo can be filtered (or searched or found) by one of these
 
-* Searchbar : **Any Text** that is contained in eigther folder-path, filename, tags, title, description (the ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) symbol opens the searchbar) **New in version 0.7.0**
+* Searchbar : **Any Text** that is contained in either folder-path, filename, tags, title, description (the ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_filter.png) symbol opens the searchbar) **New in version 0.7.0**
 * Folder-Picker: **Path** (aka "filesystem folder" or "album" or **Virtual Album**) ( "![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_folder.png)" or menu "Folder Filter")
 * Geo-Picker: **Geo Area** ( ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_map.png) or menu item "Map Area Filter")
 * Date-Picker: **Date range** when the photo was taken ( ![](https://raw.githubusercontent.com/k3b/APhotoManager/master/wiki/png/s_date.png) or menu "Date Filter") **New in version 0.7.0**
@@ -36,7 +36,7 @@ Only photos that match "xxx-Filter" are shown.
 
 The **Sorter** determines the order in which the 
 result photos are presented in the [Gallery-View](Gallery-View) and 
-in the [Image-View](Image-View). Pphotos can be sorted by
+in the [Image-View](Image-View). Photos can be sorted by
 
 * Name (folder path plus filename)
 * Date (with time when the photo was taken) 
@@ -46,8 +46,8 @@ in the [Image-View](Image-View). Pphotos can be sorted by
 * Width (of the photo in pixel)
 * Size (of the jpg photo file in bytes)
 * Sortorder
-  * ^ means assending (from smaller to bigger)
-  * v decending (from bigger to bigger)
+  * ^ means ascending (from smaller to bigger)
+  * v descending (from bigger to bigger)
 
 See also
 
