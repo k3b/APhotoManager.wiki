@@ -10,7 +10,7 @@ can be attached to photos.
 Keywords, Categories, Searchterms, Descriptionelements or Virtual-Albums are synonyms for TAG-s.
 
 <a name='hirachy'></a>
-## Question: Why are TAG-s are grouped in hirachies?
+## Question: Why are TAG-s grouped in hirachies?
 
 The TAG-s are grouped in hirachies to make it easier to find TAG-s that belong together.
 
@@ -20,7 +20,7 @@ Example
 * The list displays "/people/family/peter"
 * If you short-tap on the "+" button only "peter" is added to the added TAG-s
 * If you long-tap on the "+" button "people", "family" and "peter" are added to to the TAG-s
-* with one search gets three tags which is usefull if you have many potential tags.
+* with one search you get three tags which is usefull if you have many potential tags.
 
 ## Where are TAG-s in the app?
 
