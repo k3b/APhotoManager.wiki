@@ -53,7 +53,7 @@ In the button area you have buttons **OK**, **Cancel** and a **preview image**
   * **Hide Images**: Make all images and video below this folder invisible: Remove files from media-db and add ".nomedia" file that prevents the media scanner from re-adding them.
     * the hidden folder will be displayed as "*[...]"
 	* Hide is blocked while Media Scanner is active to avoid conflicts/inconsistent data.
-	* you can undo "hiding images" if you select a hidden folder "*[...]" and select **Media Scanner**.
+	* you can undo "hiding images" if you select a hidden folder "*[...]" and select **Mediadatabase.../Mediafile Scanner**.
 * The "Ok" button takes the current folder-path and updates the caller:
   * [Gallery-View](Gallery-View): to update which photos are visible.
   * [Filter-View](Filter-View): set the path value.

@@ -28,6 +28,7 @@ English:
   * [pc android photo properties (exif) sync](https://github.com/k3b/APhotoManager/wiki/sync)
   * Remote Problem Analysis [Create a Logfile](https://github.com/k3b/APhotoManager/wiki/Problem-Reporting-Logfile-Howto)
   * Filter Drill Down: Working with [Picker Show-In-New](Walkthrough-filter-drill-down)
+  * [Android 10](android-10-howto)
 
 Other languages:
 
