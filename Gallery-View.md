@@ -49,9 +49,6 @@ The [Gallery-View](Gallery-View) has these elements:
 	* Note: **Sort by Date** is the date when the photo was taken. This date should never change. 
 	* Note: **Sort by Last Modified**: This Date changes every time you modify the image (i.e. if you modify exif).
 * the Menu **[Load Virtual Album/Bookmark from](Bookmarks)** opens a file chooser to load a previously saved filter or bookmark file.
-* (Android-10 and later only: )
-    * the Menu **Mediadatabase.../(Re)Load Mediadatabase** deletes the local mediadatabase and reloads it from android-system-media-database. On Android 10 and later you will loose all photo geo and tag data. 
-    * the Menu **Mediadatabase.../Update Mediadatabase** fast transfer new android-system-media-database photos to local mediadatabase and trigger slow incremental scan new photos for missing geo- and tag infos. 
 * the Menu **Mediadatabase.../Mediafile scanner** is used to scan the filesystem for new or modified photo properties (exif). 
     * You have to choose a directory where the scan should start.
     * Checkbox **Full Scan** if checked:  
@@ -60,6 +57,10 @@ The [Gallery-View](Gallery-View) has these elements:
         * Every photo-entry in database that match current selected path is scanned if it was never scanned before by A Photo Manager's internal scanner. 
     * Checkbox **Scan for deleted** if checked: 
         * Every photo-entry in database that match current selected path is checked if it exists. If not the photo-entry in database is deleted  
+* (Android-10 and later only: )
+    * the Menu **Mediadatabase.../(Re)Load Mediadatabase** deletes the local mediadatabase and reloads it from android-system-media-database.  
+    * Menu **Mediadatabase.../Update Mediadatabase** : fast transfer new android-system-media-database photos to local mediadatabase and trigger slow incremental scan new photos for missing geo- and tag infos. 
+    * Menu **Mediadatabase.../Backup lat/lon/tags... in MediaDB** : Save the photo properties that are not supported by AO10+ any more to a seperate Database Table. If something wents wrong the local Mediadatabase can be recreated from it.  
 * the Menu **Settings** opens the [Settings View](settings).
 * the Menu **More ...** show more menu options because some menuoptions do not fit into current menu.
 	* "Selection: Add all visible": add items to [selection](Gallery-View#Multiselection)
